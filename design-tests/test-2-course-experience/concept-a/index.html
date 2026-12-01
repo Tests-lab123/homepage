@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Course experience — Concept A · The TEFL Org</title>
+<link rel="stylesheet" href="../../design-system.css">
+<link rel="stylesheet" href="../shared.css">
+<style>
+  .ce-a{background:var(--co-cream);position:relative;overflow:hidden}
+  .ce-a::before{content:"";position:absolute;width:620px;height:620px;border-radius:50%;right:-220px;top:-260px;background:radial-gradient(circle,rgba(46,161,139,.13),rgba(46,161,139,0) 68%);pointer-events:none}
+  .ce-a .co-container{position:relative;z-index:1}
+  .ce-a-intro{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(300px,.6fr);gap:64px;align-items:end;margin-bottom:44px}
+  .ce-a-intro .co-lede{max-width:580px}
+  .ce-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;border-left:1px solid rgba(51,101,89,.18);padding-left:26px}
+  .ce-stat strong{display:block;font-size:25px;line-height:1;letter-spacing:-.02em;font-weight:700;color:var(--co-green-deep)}
+  .ce-stat span{display:block;margin-top:7px;font-size:11px;line-height:1.35;color:#74807b}
+  .ce-grid{display:grid;grid-template-columns:minmax(0,1.42fr) minmax(0,1fr);gap:30px;align-items:stretch}
+  .ce-a .player-card{display:flex;flex-direction:column}
+  .ce-a .player-stage{flex:0 0 auto;aspect-ratio:16/9;min-height:0}
+  .ce-a .player-meta{background:#fff;border-bottom:1px solid #edf1ef}
+  .player-playlist{padding:11px 18px 8px;background:#fff}
+  .player-playlist .pl-head{display:flex;align-items:center;justify-content:space-between;padding:0 0 6px;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#8a9692;font-weight:700}
+  .player-playlist .pl-head span{letter-spacing:0;text-transform:none;font-weight:400;color:#a0aaa6;font-size:11px}
+  .player-playlist ul{margin:0;padding:0;list-style:none}
+  .player-playlist li{display:flex;align-items:center;gap:10px;padding:8px 0;border-top:1px solid #f0f3f2;font-size:12px;color:#5b6865}
+  .player-playlist .pl-num{font-size:10px;color:#a2aca8;width:16px;flex:0 0 auto}
+  .player-playlist li.is-current{color:#223037;font-weight:700}
+  .player-playlist li.is-current .pl-num{color:var(--co-teal)}
+  .player-playlist .pl-time{margin-left:auto;font-size:10px;color:#9aa5a1;font-weight:400}
+  .sample-card{background:#fff;border-radius:24px;padding:29px 30px 26px;border:1px solid #eee6d7;box-shadow:0 20px 48px rgba(68,55,34,.08);display:flex;flex-direction:column}
+  .sample-card h3{margin:10px 0 0;font-size:29px;line-height:1.08;letter-spacing:-.03em;font-weight:700}
+  .sample-objective{margin:16px 0 0;font-size:14px;line-height:1.5;color:#5d696d}
+  .sample-objective strong{color:#2c3a38}
+  .sample-list{margin:20px 0 0;padding:0;list-style:none;border-top:1px solid #ece6da}
+  .sample-list li{display:flex;align-items:center;gap:12px;padding:11px 0;border-bottom:1px solid #ece6da;font-size:13px;color:#526160}
+  .sample-list .num{width:25px;height:25px;border-radius:50%;display:grid;place-items:center;background:#f4efe5;color:#786a51;font-size:10px;font-weight:700;flex:0 0 auto}
+  .sample-list li.is-active{color:#223037;font-weight:700}
+  .sample-list li.is-active .num{background:var(--co-teal);color:#fff}
+  .sample-list .dur{margin-left:auto;font-size:11px;color:#939d99;font-weight:400}
+  .sample-list li.is-active .dur{color:#5f8f83}
+  .try-box{margin-top:18px;background:#f4f9f7;border:1px dashed #b9d8ce;border-radius:14px;padding:15px 16px}
+  .try-box .co-kicker{font-size:10px;color:#2e7d6d}
+  .try-box p{margin:6px 0 0;font-size:12.5px;line-height:1.45;color:#4f625d}
+  .sample-foot{margin-top:auto;padding-top:18px;display:flex;align-items:center;gap:8px;font-size:11px;color:#89918d}
+  .sample-foot .dot{width:4px;height:4px;border-radius:50%;background:#c2cac6}
+  .ce-a-loop{margin-top:52px;padding-top:38px;border-top:1px solid rgba(51,101,89,.16);display:grid;grid-template-columns:290px minmax(0,1fr);gap:48px;align-items:start}
+  .ce-a-loop h3{margin:8px 0 0;font-size:25px;line-height:1.12;letter-spacing:-.025em}
+  .ce-a-loop p{margin:12px 0 0;font-size:13.5px;line-height:1.5;color:#6a7672}
+  .loop-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin:0;padding:0;list-style:none;counter-reset:step}
+  .loop-steps li{position:relative;background:rgba(255,255,255,.64);border:1px solid rgba(51,101,89,.14);border-radius:16px;padding:17px 16px 16px;min-height:150px}
+  .loop-steps .step-num{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--co-green);color:#fff;font-size:11px;font-weight:700;margin-bottom:16px}
+  .loop-steps strong{display:block;font-size:14px;line-height:1.2}
+  .loop-steps p{margin:7px 0 0;font-size:12px;line-height:1.45;color:#68746f}
+  .loop-steps .time{display:inline-block;margin-top:12px;font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:#2e7d6d;font-weight:700}
+  .ce-a .co-cta{margin-top:42px}
+  @media (max-width:1000px){
+    .ce-a-intro{grid-template-columns:1fr;gap:26px}
+    .ce-stats{border-left:0;padding-left:0;max-width:520px;border-top:1px solid rgba(51,101,89,.18);padding-top:18px}
+    .ce-grid{grid-template-columns:1fr}
+    .ce-a .player-stage{min-height:0;aspect-ratio:16/9}
+    .ce-a-loop{grid-template-columns:1fr;gap:24px}
+    .loop-steps{grid-template-columns:repeat(2,1fr)}
+  }
+  @media (max-width:620px){
+    .ce-a .co-h2{font-size:40px}
+    .ce-stats{gap:14px}
+    .ce-stat strong{font-size:22px}
+    .sample-card{padding:23px 20px;border-radius:18px}
+    .sample-card h3{font-size:25px}
+    .loop-steps{grid-template-columns:1fr;gap:12px}
+    .loop-steps li{min-height:0;padding:15px}
+    .loop-steps .step-num{margin-bottom:10px}
+  }
+</style>
+</head>
+<body>
+<course-context concept="Concept A — Editorial split" asset-base="/homepage"></course-context>
+
+<section class="co-section ce-a">
+  <div class="co-container">
+    <div class="ce-a-intro">
+      <div>
+        <p class="co-eyebrow">Inside the course</p>
+        <h2 class="co-h2">See what learning with us actually looks like.</h2>
+        <p class="co-lede">Not a brochure promise — a real lesson, the player you'll use, and the feedback loop that gets you classroom-ready.</p>
+      </div>
+      <div class="ce-stats" aria-label="Course at a glance">
+        <div class="ce-stat"><strong>10–12</strong><span>weeks on average</span></div>
+        <div class="ce-stat"><strong>4–6</strong><span>hours per week</span></div>
+        <div class="ce-stat"><strong>6</strong><span>months' access</span></div>
+      </div>
+    </div>
+
+    <div class="ce-grid">
+      <div class="player-card">
+        <div class="player-stage">
+          <img src="/homepage/_nuxt/images/slider-female-wfh-hq-1ad079.webp" alt="A TEFL tutor recording a lesson at her desk">
+          <div class="player-topline">
+            <span class="player-pill"><span class="dot"></span> Course preview</span>
+            <span class="player-pill">2:14</span>
+          </div>
+          <button class="player-play" type="button" aria-label="Play course preview">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+          </button>
+          <div class="player-caption">
+            <p>Module 1 · Classroom management</p>
+            <span>Lesson 3 of 12 · Setting up pair work</span>
+            <div class="player-progress"><i></i></div>
+          </div>
+        </div>
+        <div class="player-meta">
+          <div class="avatar">DB</div>
+          <div><strong>Debbie — your tutor</strong><span>Senior TEFL tutor · 14 years' experience</span></div>
+          <a class="player-link" href="#">Open lesson plan →</a>
+        </div>
+        <div class="player-playlist">
+          <div class="pl-head">Module 1 playlist <span>3 of 12 lessons</span></div>
+          <ul>
+            <li><span class="pl-num">01</span>Understanding teacher and student roles <span class="pl-time">5:48</span></li>
+            <li><span class="pl-num">02</span>Giving clear instructions <span class="pl-time">8:12</span></li>
+            <li class="is-current"><span class="pl-num">03</span>Setting up pair work <span class="pl-time">6:03</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <article class="sample-card">
+        <p class="co-kicker">Example lesson · Module 1, Unit 3</p>
+        <h3>Setting up pair work that actually works</h3>
+        <p class="sample-objective"><strong>By the end you'll be able to</strong> set up pair work so every learner speaks — not just the confident ones.</p>
+        <ul class="sample-list">
+          <li class="is-active"><span class="num">01</span>Watch the technique <span class="dur">6 min</span></li>
+          <li><span class="num">02</span>Read the classroom example <span class="dur">4 min</span></li>
+          <li><span class="num">03</span>Plan your own activity <span class="dur">10 min</span></li>
+        </ul>
+        <div class="try-box">
+          <p class="co-kicker">Try it yourself</p>
+          <p>You have a class of 12 intermediate learners. How would you pair them for a 5-minute speaking warmer — and why?</p>
+        </div>
+        <div class="sample-foot"><span>12 min lesson</span><span class="dot"></span><span>1 activity</span><span class="dot"></span><span>Tutor feedback included</span></div>
+      </article>
+    </div>
+
+    <div class="ce-a-loop">
+      <div>
+        <p class="co-kicker">Your learning loop</p>
+        <h3>Learn. Practise. Submit. Get feedback.</h3>
+        <p>Every module follows the same rhythm, so you always know what you're doing and why.</p>
+      </div>
+      <ol class="loop-steps">
+        <li><span class="step-num">1</span><strong>Watch</strong><p>Short, practical videos from experienced EFL teachers.</p><span class="time">6–10 min</span></li>
+        <li><span class="step-num">2</span><strong>Practise</strong><p>Apply the technique to a real classroom scenario.</p><span class="time">15–20 min</span></li>
+        <li><span class="step-num">3</span><strong>Submit</strong><p>Upload your plan or written answer for marking.</p><span class="time">1 assignment</span></li>
+        <li><span class="step-num">4</span><strong>Feedback</strong><p>Your personal tutor replies with notes you can use.</p><span class="time">Within 48h</span></li>
+      </ol>
+    </div>
+
+    <div class="co-cta">
+      <div><h3>Ready to see the rest of the course?</h3><p>Start today and work through it at your own pace.</p></div>
+      <div class="co-actions"><span class="co-price">£151.60</span><a class="co-btn co-btn--light" href="#">Book the course</a></div>
+    </div>
+  </div>
+</section>
+
+<co-footer asset-base="/homepage"></co-footer>
+<script src="../frame.js"></script>
+</body>
+</html>

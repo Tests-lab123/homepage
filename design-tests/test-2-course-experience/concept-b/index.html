@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Course experience — Concept B · The TEFL Org</title>
+<link rel="stylesheet" href="../../design-system.css">
+<link rel="stylesheet" href="../shared.css">
+<style>
+  .ce-b{background:var(--co-navy);color:#fff;position:relative;overflow:hidden}
+  .ce-b::before{content:"";position:absolute;inset:0;background:
+    radial-gradient(620px 400px at 82% 6%,rgba(48,157,182,.22),transparent 65%),
+    radial-gradient(520px 420px at 4% 90%,rgba(46,161,139,.18),transparent 68%);pointer-events:none}
+  .ce-b .co-container{position:relative;z-index:1}
+  .ce-b .co-eyebrow{color:#7ed3bf}
+  .ce-b-head{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(280px,.65fr);gap:60px;align-items:end;margin-bottom:50px}
+  .ce-b .co-h2{color:#fff;max-width:760px}
+  .ce-b .co-lede{color:rgba(255,255,255,.72);max-width:520px}
+  .ce-b-aside{border-left:1px solid rgba(255,255,255,.18);padding-left:26px}
+  .ce-b-aside strong{display:block;font-size:44px;line-height:1;letter-spacing:-.035em;color:var(--co-gold);font-weight:700}
+  .ce-b-aside span{display:block;margin-top:9px;font-size:12px;line-height:1.45;color:rgba(255,255,255,.62);max-width:190px}
+  .ce-b-grid{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:38px;align-items:start}
+  .ce-b .player-card{box-shadow:0 26px 70px rgba(0,0,0,.35)}
+  .ce-b .player-stage{aspect-ratio:16/9}
+  .week-strip{display:flex;align-items:center;justify-content:space-between;gap:4px;padding:13px 18px 15px;background:#fff;border-top:1px solid #edf1ef}
+  .week-strip .wk{display:flex;align-items:center;gap:6px;font-size:10px;color:#8d9995}
+  .week-strip .wk i{width:7px;height:7px;border-radius:50%;background:#dbe3e0;display:block}
+  .week-strip .wk.done i{background:var(--co-teal)}
+  .week-strip .wk.now{color:#243137;font-weight:700}
+  .week-strip .wk.now i{background:var(--co-gold);box-shadow:0 0 0 3px rgba(241,194,101,.25)}
+  .timeline{position:relative;padding:4px 0 0}
+  .timeline::before{content:"";position:absolute;left:61px;top:19px;bottom:24px;width:1px;background:rgba(255,255,255,.18)}
+  .tl-item{display:grid;grid-template-columns:48px 24px minmax(0,1fr);gap:14px;position:relative;padding:0 0 31px}
+  .tl-item:last-child{padding-bottom:0}
+  .tl-day{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.48);font-weight:700;padding-top:8px}
+  .tl-dot{width:11px;height:11px;border-radius:50%;background:var(--co-navy);border:2px solid rgba(255,255,255,.45);margin:6px auto 0;position:relative;z-index:1}
+  .tl-item.is-now .tl-dot{background:var(--co-gold);border-color:var(--co-gold);box-shadow:0 0 0 4px rgba(241,194,101,.18)}
+  .tl-body h3{margin:0;font-size:18px;line-height:1.2;letter-spacing:-.01em;color:#fff}
+  .tl-body p{margin:7px 0 0;font-size:13px;line-height:1.5;color:rgba(255,255,255,.62)}
+  .tl-meta{display:inline-flex;align-items:center;gap:7px;margin-top:10px;font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:#88d8c6;font-weight:700}
+  .tl-meta::before{content:"";width:4px;height:4px;border-radius:50%;background:currentColor}
+  .lesson-feature{margin-top:52px;background:#fff;border-radius:26px;padding:34px;display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:34px;color:var(--co-ink);box-shadow:0 24px 70px rgba(0,0,0,.22)}
+  .lf-copy .co-kicker{color:#2e7d6d}
+  .lf-copy h3{margin:9px 0 0;font-size:32px;line-height:1.08;letter-spacing:-.03em;max-width:480px}
+  .lf-copy p{margin:14px 0 0;font-size:14px;line-height:1.55;color:#5f6c68;max-width:500px}
+  .lf-checks{display:flex;flex-wrap:wrap;gap:8px 18px;margin:20px 0 0;padding:0;list-style:none}
+  .lf-checks li{display:flex;align-items:center;gap:7px;font-size:11.5px;color:#4e5f5a}
+  .lf-checks svg{width:14px;height:14px;stroke:var(--co-teal);fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;flex:0 0 auto}
+  .feedback-card{background:#f5f8f6;border:1px solid #e3ebe7;border-radius:18px;padding:20px;align-self:stretch;display:flex;flex-direction:column}
+  .fb-top{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-bottom:13px;border-bottom:1px solid #e1e9e5;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#8b9793;font-weight:700}
+  .fb-status{display:inline-flex;align-items:center;gap:5px;color:#237a67;letter-spacing:.04em}
+  .fb-status::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--co-teal)}
+  .fb-quote{margin:16px 0 0;font-size:15px;line-height:1.5;color:#32423e;letter-spacing:-.005em}
+  .fb-quote span{color:#83908b}
+  .fb-foot{margin-top:auto;padding-top:18px;display:flex;align-items:center;gap:10px}
+  .fb-foot strong{display:block;font-size:12px;line-height:1.2}
+  .fb-foot span{display:block;margin-top:2px;font-size:10.5px;color:#8b9793}
+  .fb-time{margin-left:auto;font-size:10px;color:#6b7d77;background:#fff;border:1px solid #dfe8e4;border-radius:999px;padding:5px 8px}
+  .ce-b-cta{margin-top:42px;display:flex;align-items:center;justify-content:space-between;gap:28px;padding:26px 4px 0;border-top:1px solid rgba(255,255,255,.16)}
+  .ce-b-cta h3{margin:0;font-size:24px;line-height:1.15;letter-spacing:-.02em}
+  .ce-b-cta p{margin:6px 0 0;font-size:13px;color:rgba(255,255,255,.6)}
+  .ce-b-cta .actions{display:flex;align-items:center;gap:18px;flex:0 0 auto}
+  .ce-b-cta .price{font-size:24px;font-weight:700;white-space:nowrap}
+  @media (max-width:1000px){
+    .ce-b-head{grid-template-columns:1fr;gap:24px}
+    .ce-b-aside{border-left:0;padding-left:0;display:flex;align-items:center;gap:16px}
+    .ce-b-aside strong{font-size:36px}
+    .ce-b-aside span{margin-top:0;max-width:320px}
+    .ce-b-grid{grid-template-columns:1fr}
+    .lesson-feature{grid-template-columns:1fr;gap:24px}
+  }
+  @media (max-width:620px){
+    .ce-b .co-h2{font-size:40px}
+    .ce-b-grid{gap:28px}
+    .week-strip{padding:11px 12px 13px}
+    .week-strip .wk{font-size:9px;gap:4px}
+    .ce-b .player-meta{padding:13px 14px}
+    .timeline::before{left:53px}
+    .tl-item{grid-template-columns:40px 20px minmax(0,1fr);gap:10px;padding-bottom:24px}
+    .tl-body h3{font-size:16px}
+    .tl-body p{font-size:12px}
+    .lesson-feature{padding:22px;border-radius:18px}
+    .lf-copy h3{font-size:26px}
+    .feedback-card{padding:16px}
+    .ce-b-cta{flex-direction:column;align-items:flex-start;gap:18px}
+    .ce-b-cta .actions{width:100%;justify-content:space-between}
+  }
+</style>
+</head>
+<body>
+<course-context concept="Concept B — Week in the life" asset-base="/homepage"></course-context>
+
+<section class="co-section ce-b">
+  <div class="co-container">
+    <div class="ce-b-head">
+      <div>
+        <p class="co-eyebrow">A week in the life</p>
+        <h2 class="co-h2">What studying actually feels like, week by week.</h2>
+        <p class="co-lede">A real lesson, a realistic weekly rhythm and the feedback you'll get — before you enrol.</p>
+      </div>
+      <div class="ce-b-aside">
+        <strong>4–6 hrs</strong>
+        <span>is all it takes per week. Study around work, travel or a full-time life.</span>
+      </div>
+    </div>
+
+    <div class="ce-b-grid">
+      <div class="player-card">
+        <div class="player-stage">
+          <img src="/homepage/_nuxt/images/slider-female-wfh-hq-1ad079.webp" alt="A TEFL tutor recording a lesson at her desk">
+          <div class="player-topline">
+            <span class="player-pill"><span class="dot"></span> Lesson preview</span>
+            <span class="player-pill">6:03</span>
+          </div>
+          <button class="player-play" type="button" aria-label="Play lesson preview">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+          </button>
+          <div class="player-caption">
+            <p>Module 1 · Setting up pair work</p>
+            <span>Watch the technique, then try it in your own classroom plan.</span>
+            <div class="player-progress"><i style="width:48%"></i></div>
+          </div>
+        </div>
+        <div class="player-meta">
+          <div class="avatar">DB</div>
+          <div><strong>Debbie · Senior TEFL tutor</strong><span>Your personal tutor for the whole course</span></div>
+          <a class="player-link" href="#">Preview lesson →</a>
+        </div>
+        <div class="week-strip" aria-label="Your week">
+          <span class="wk done"><i></i>Mon · Learn</span>
+          <span class="wk done"><i></i>Wed · Practise</span>
+          <span class="wk now"><i></i>Fri · Submit</span>
+          <span class="wk"><i></i>Mon · Feedback</span>
+        </div>
+      </div>
+
+      <div class="timeline" aria-label="A typical week">
+        <article class="tl-item">
+          <span class="tl-day">Mon</span><span class="tl-dot"></span>
+          <div class="tl-body"><h3>Watch one practical lesson</h3><p>Short videos show the technique in a real classroom — no long lectures.</p><span class="tl-meta">25 minutes</span></div>
+        </article>
+        <article class="tl-item">
+          <span class="tl-day">Wed</span><span class="tl-dot"></span>
+          <div class="tl-body"><h3>Try it in a lesson plan</h3><p>Apply the idea to a class you could realistically teach.</p><span class="tl-meta">30 minutes</span></div>
+        </article>
+        <article class="tl-item is-now">
+          <span class="tl-day">Fri</span><span class="tl-dot"></span>
+          <div class="tl-body"><h3>Submit your assignment</h3><p>Upload your plan. No exam hall, no fixed deadline — just a clear brief.</p><span class="tl-meta">45 minutes</span></div>
+        </article>
+        <article class="tl-item">
+          <span class="tl-day">Next Mon</span><span class="tl-dot"></span>
+          <div class="tl-body"><h3>Read your tutor's feedback</h3><p>Specific, practical notes from an experienced EFL teacher — within 48 hours.</p><span class="tl-meta">10 minutes</span></div>
+        </article>
+      </div>
+    </div>
+
+    <article class="lesson-feature">
+      <div class="lf-copy">
+        <p class="co-kicker">The lesson behind the player</p>
+        <h3>“Give clear instructions — the 3-step method”</h3>
+        <p>You'll watch a teacher set up a speaking activity, then break down what made it work: demonstration, instruction checking, and nomination. Your assignment asks you to plan the same sequence for your own class.</p>
+        <ul class="lf-checks">
+          <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>6-minute video</li>
+          <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Real classroom example</li>
+          <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>One written assignment</li>
+        </ul>
+      </div>
+      <div class="feedback-card">
+        <div class="fb-top"><span>Assignment 1 · Lesson plan</span><span class="fb-status">Marked</span></div>
+        <p class="fb-quote">“Your instruction-checking step is strong. Next time, nominate two learners by name before you demonstrate — it keeps everyone listening.” <span>— Debbie, your tutor</span></p>
+        <div class="fb-foot"><div class="avatar">DB</div><div><strong>Personal feedback</strong><span>Every assignment, every time</span></div><span class="fb-time">Within 48h</span></div>
+      </div>
+    </article>
+
+    <div class="ce-b-cta">
+      <div><h3>Your next week could look like this.</h3><p>Start today — no fixed start date, no prior experience needed.</p></div>
+      <div class="actions"><span class="price">£151.60</span><a class="co-btn co-btn--light" href="#">Start the course</a></div>
+    </div>
+  </div>
+</section>
+
+<co-footer asset-base="/homepage"></co-footer>
+<script src="../frame.js"></script>
+</body>
+</html>
