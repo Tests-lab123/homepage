@@ -1,0 +1,22 @@
+@font-face{font-family:"Runda";src:url("https://use.typekit.net/af/2e47e7/000000000000000077359bec/30/l?fvd=n4&primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&v=3") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Runda";src:url("https://use.typekit.net/af/91a73d/000000000000000077359c09/30/l?fvd=n7&primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&v=3") format("woff2");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:"Runda";src:url("https://use.typekit.net/af/c5440d/000000000000000077359c37/30/l?fvd=n3&primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&v=3") format("woff2");font-weight:300;font-style:normal;font-display:swap}
+:root{
+  --tf-green:#336559;
+  --tf-green-deep:#2a554b;
+  --tf-teal:#2ea18b;
+  --tf-blue:#309db6;
+  --tf-navy:#395674;
+  --tf-ink:#243137;
+  --tf-slate:#50565b;
+  --tf-gold:#f1c265;
+  --tf-paper:#fbfaf7;
+  --tf-mist:#f2f6f4;
+  --tf-line:rgba(255,255,255,.16);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:"Runda","Omnes",system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--tf-ink);background:#fff;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+.tf-container{width:min(1200px,calc(100% - 48px));margin-inline:auto}
