@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Footer component — TEFL Org design test</title>
+<link rel="stylesheet" href="../design-system.css">
+<link rel="stylesheet" href="../components/tefl-footer.css">
+<style>
+  .demo-head{background:#fbfaf7;border-bottom:1px solid #e6ece9;padding:54px 0 50px}
+  .demo-head .tf-container{display:flex;align-items:flex-end;justify-content:space-between;gap:40px}
+  .demo-kicker{display:inline-flex;align-items:center;gap:8px;margin:0 0 16px;color:#2e7d6d;font-size:12px;font-weight:700;letter-spacing:.13em;text-transform:uppercase}
+  .demo-kicker::before{content:"";width:22px;height:1px;background:currentColor}
+  .demo-head h1{margin:0;font-size:clamp(34px,4vw,54px);line-height:1.05;letter-spacing:-.035em;font-weight:700;color:#243137;max-width:760px}
+  .demo-head p{margin:16px 0 0;max-width:620px;font-size:17px;line-height:1.5;color:#5b6668}
+  .demo-meta{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end;flex:0 0 auto;padding-bottom:4px}
+  .demo-meta span{border:1px solid #d9e3df;border-radius:999px;padding:7px 12px;font-size:12px;line-height:1;color:#4d5b58;background:#fff;white-space:nowrap}
+  .demo-note{padding:22px 0;background:#fff;border-bottom:1px solid #edf1ef}
+  .demo-note p{margin:0;color:#6b7776;font-size:13px;line-height:1.5}
+  .demo-note strong{color:#243137;font-weight:700}
+  @media (max-width:760px){
+    .demo-head{padding:38px 0 34px}
+    .demo-head .tf-container{display:block}
+    .demo-head h1{font-size:38px}
+    .demo-head p{font-size:16px}
+    .demo-meta{justify-content:flex-start;margin-top:22px}
+    .demo-note{padding:18px 0}
+  }
+</style>
+</head>
+<body>
+<header class="demo-head">
+  <div class="tf-container">
+    <div>
+      <p class="demo-kicker">Design test 01</p>
+      <h1>Footer component</h1>
+      <p>A reusable site footer built from the supplied visual reference — same content, grid and responsive behaviour, implemented as a drop-in web component.</p>
+    </div>
+    <div class="demo-meta" aria-label="Test details">
+      <span>Component</span><span>Desktop + mobile</span><span>Branch: design-test-1-footer</span>
+    </div>
+  </div>
+</header>
+<div class="demo-note">
+  <div class="tf-container"><p><strong>Implementation note.</strong> One custom element, one stylesheet. The footer is rendered in light DOM so it inherits the site's Runda typeface and can be dropped into any page with <code>&lt;tefl-footer asset-base="/homepage"&gt;&lt;/tefl-footer&gt;</code>.</p></div>
+</div>
+<tefl-footer asset-base="/homepage"></tefl-footer>
+<script src="../components/tefl-footer.js"></script>
+</body>
+</html>
