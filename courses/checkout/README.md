@@ -19,3 +19,14 @@ HTML structure, class names and the original compiled CSS (assets/css/*, unchang
 
 ## Refreshing from the prototype
 The Netlify build changes often. Re-run the capture and build scripts in the OpenClaw workspace (_checkout_clone_capture.js, _checkout_clone_states.js, _build_checkout_clone.py) or ask OpenClaw to refresh it.
+
+## CRO variant (branch `design-checkout-cro`)
+This branch applies the checkout recommendations from the survey analysis (9 Dec 2026):
+- Accreditation/trust bar under the page title (DEAC, BAC, Ofqual, SQA, CPD; 205,000+ graduates).
+- "Your course includes" checklist in the order summary (tutor, certificate/hard copy, Jobs Centre, instant access).
+- "Pay in 3" line with Clearpay/Klarna logos in the order summary.
+- Payment step shows accepted methods, instalment copy, instant access and the 14-day cooling-off reassurance.
+- GBP conversion note under the country field.
+- Mobile mini-summary gains a one-line inclusions note.
+
+The original clone is at commit e89cc8b / branch `design-checkout-clone`; the CRO variant is additive CSS (`assets/css/cro.css`) plus copy and small structural additions, so the original base CSS remains untouched.

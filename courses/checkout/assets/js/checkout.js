@@ -46,7 +46,8 @@
         if (i === k) { d.setAttribute('aria-disabled', 'true'); } else { d.removeAttribute('aria-disabled'); }
       });
       if (live) { live.textContent = 'Page ' + (k + 1) + ' of ' + total; }
-      if (track && track.animate) {
+      var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (track && track.animate && !reduceMotion) {
         track.animate([{ transform: 'translateX(24px)', opacity: 0.2 }, { transform: 'none', opacity: 1 }], { duration: 280, easing: 'ease-out' });
       }
     };

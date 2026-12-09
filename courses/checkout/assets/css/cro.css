@@ -1,0 +1,61 @@
+/* Checkout CRO layer — deliberate, minimal additions on top of the prototype CSS. */
+:root {
+  --cro-ink: #395674;
+  --cro-body: #595C61;
+  --cro-muted: #6B7280;
+  --cro-line: #E5E7EB;
+  --cro-wash: #F6F8FA;
+  --cro-teal: #439FB6;
+  --cro-green: #40A38E;
+  --cro-green-deep: #2F5D53;
+}
+.cro-accred {
+  display: flex; align-items: flex-start; gap: 10px;
+  padding: 12px 14px; margin-top: 12px;
+  background: #fff; border: 1px solid var(--cro-line);
+  border-left: 3px solid var(--cro-teal); border-radius: 12px;
+  font-family: runda, roboto, sans-serif;
+}
+.cro-accred-icon { flex: 0 0 18px; width: 18px; height: 18px; margin-top: 1px; color: var(--cro-teal); }
+.cro-accred-icon svg { display: block; width: 18px; height: 18px; }
+.cro-accred p { margin: 0; font-size: 12.5px; line-height: 1.4; color: var(--cro-body); }
+.cro-accred strong {
+  display: block; margin-bottom: 2px; color: var(--cro-ink);
+  font-size: 11px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase;
+}
+.cro-includes { margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--cro-line); }
+.cro-includes-title {
+  margin: 0 0 8px; color: #6B7280; font-size: 10.5px; font-weight: 700;
+  letter-spacing: .08em; text-transform: uppercase;
+}
+.cro-includes ul {
+  list-style: none; margin: 0; padding: 0;
+  display: grid; grid-template-columns: 1fr; gap: 6px;
+}
+.cro-includes li { display: flex; gap: 7px; align-items: flex-start; color: var(--cro-body); font-size: 12px; line-height: 1.35; }
+.cro-includes li svg { flex: 0 0 14px; width: 14px; height: 14px; margin-top: 1px; color: var(--cro-green); }
+.cro-payplan {
+  display: flex; align-items: center; flex-wrap: wrap; gap: 6px;
+  margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--cro-line);
+  color: var(--cro-body); font-size: 12px; line-height: 1.3;
+}
+.cro-payplan-badge {
+  display: inline-block; padding: 3px 7px; border-radius: 999px;
+  background: #E8F5F2; color: var(--cro-green-deep);
+  font-size: 11px; font-weight: 700; letter-spacing: .02em;
+}
+.cro-payplan img { height: 17px; width: auto; display: inline-block; }
+.cro-payplan-note { color: var(--cro-muted); font-size: 11px; }
+.cro-paymethods {
+  display: flex; align-items: center; flex-wrap: wrap; gap: 8px 9px;
+  margin-top: 13px; padding-top: 12px; border-top: 1px solid var(--cro-line);
+  opacity: .78;
+}
+.cro-paymethods img { height: 22px; width: auto; display: inline-block; }
+.cro-paymethods-copy { margin: 8px 0 0; color: var(--cro-body); font-size: 12px; line-height: 1.45; }
+.cro-reassure { display: flex; flex-direction: column; gap: 6px; margin-top: 11px; }
+.cro-reassure-item { display: flex; align-items: flex-start; gap: 7px; color: var(--cro-body); font-size: 12px; line-height: 1.35; }
+.cro-reassure-item svg { flex: 0 0 14px; width: 14px; height: 14px; margin-top: 1px; color: var(--cro-green); }
+.cro-reassure strong { color: var(--cro-ink); font-weight: 700; }
+.cro-mini-includes { margin: 8px 0 0; color: var(--cro-muted); font-size: 11px; line-height: 1.35; text-align: left; }
+.cro-currency-note { margin: 6px 0 0; color: #6B7280; font-size: 11px; line-height: 1.35; }
