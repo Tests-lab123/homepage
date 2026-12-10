@@ -1,7 +1,7 @@
 {
   "artboards": [
     {
-      "file": "CoursesPageB2.dc.html",
+      "file": "CoursesPage.dc.html",
       "x": 5004,
       "y": 1450,
       "w": 1440,
@@ -11,7 +11,7 @@
       "is_interactive": true
     },
     {
-      "file": "CoursesPageB2-Mobile.dc.html",
+      "file": "CoursesPage-Mobile.dc.html",
       "x": 6564,
       "y": 1450,
       "w": 390,
