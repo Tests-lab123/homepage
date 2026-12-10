@@ -173,23 +173,23 @@ body{margin:0;background:#fff}
 <h2 id="adv2" class="b-h1" style="color:#FBC14A">Take your teaching further with an advanced course.</h2>
 <p style="font:400 17px/1.35 'Runda',system-ui,sans-serif;color:#E9F5F7"><strong style="font-family:'Omnes',system-ui,sans-serif">Entry requirement:</strong> at least 120 hours of TEFL training. New to TEFL? <a href="#courses" style="font-weight:700;text-decoration:underline;text-underline-offset:3px;color:#fff">Start with a qualification</a></p>
 </div>
-<ul class="ad-list ad-dark" style="display:flex;flex-direction:column">
+<ul class="adv-list adv-dark" style="display:flex;flex-direction:column">
 <sc-for list="{{ items }}" as="it" hint-placeholder-count="9">
-<li><button type="button" class="{{ it.cls }}" aria-controls="ad-detail" aria-current="{{ it.cur }}" aria-expanded="{{ it.cur }}" onMouseEnter="{{ it.hover }}" onClick="{{ it.pick }}">
+<li><button type="button" class="{{ it.cls }}" aria-controls="adv-detail" aria-current="{{ it.cur }}" aria-expanded="{{ it.cur }}" onMouseEnter="{{ it.hover }}" onClick="{{ it.pick }}">
 <span style="flex:1;min-width:0">{{ it.name }}</span>
-<sc-if value="{{ it.tag }}" hint-placeholder-val="{{ false }}"><span class="ad-hide" style="flex:none;display:inline-flex;align-items:center;height:22px;padding:0 9px;border-radius:999px;background:#FEE377;color:#395674;font:700 12px/1 'Omnes',system-ui,sans-serif">{{ it.tag }}</span></sc-if>
-<svg viewBox="0 0 24 24" aria-hidden="true" class="b-ico ad-chev" style="width:22px;height:22px;flex:none;color:#FEE377;transform:{{ it.rot }}"><path d="M6 9l6 6 6-6"></path></svg>
-<svg viewBox="0 0 24 24" aria-hidden="true" class="b-ico ad-arr ad-hide" style="width:22px;height:22px;flex:none;color:#FEE377"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+<sc-if value="{{ it.tag }}" hint-placeholder-val="{{ false }}"><span class="adv-hide" style="flex:none;display:inline-flex;align-items:center;height:22px;padding:0 9px;border-radius:999px;background:#FEE377;color:#395674;font:700 12px/1 'Omnes',system-ui,sans-serif">{{ it.tag }}</span></sc-if>
+<svg viewBox="0 0 24 24" aria-hidden="true" class="b-ico adv-chev" style="width:22px;height:22px;flex:none;color:#FEE377;transform:{{ it.rot }}"><path d="M6 9l6 6 6-6"></path></svg>
+<svg viewBox="0 0 24 24" aria-hidden="true" class="b-ico adv-arr adv-hide" style="width:22px;height:22px;flex:none;color:#FEE377"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
 </button>
 <sc-if value="{{ it.open }}" hint-placeholder-val="{{ false }}">
-<article class="sv-card ad-inline" style="margin:4px 0 16px;background:#E9F5F7;color:#000">
-<div class="b-ph ad-ph" style="aspect-ratio:16/9;height:auto;border-radius:0;background:#C9DCE8;color:#395674">PHOTO: {{ it.photo }}</div>
+<article class="sv-card adv-inline" style="margin:4px 0 16px;background:#E9F5F7;color:#000">
+<div class="b-ph adv-ph" style="aspect-ratio:16/9;height:auto;border-radius:0;background:#C9DCE8;color:#395674">PHOTO: {{ it.photo }}</div>
 <sc-if value="{{ it.tag }}" hint-placeholder-val="{{ false }}"><span style="position:absolute;top:20px;left:20px;display:inline-flex;align-items:center;height:34px;padding:0 16px;border-radius:999px;background:#FEE377;color:#395674;font:700 16px/1 'Omnes',system-ui,sans-serif">{{ it.tag }}</span></sc-if>
 <span style="position:absolute;top:20px;right:20px;display:inline-flex;align-items:center;height:34px;padding:0 16px;border-radius:999px;background:#FBC14A;color:#395674;font:700 16px/1 'Omnes',system-ui,sans-serif">Save 00%</span>
 <div style="display:flex;flex-direction:column;gap:18px;padding:30px;flex:1">
 <h3 class="b-h3" style="font-size:28px;color:#395674">{{ it.name }}</h3>
 <p class="b-p" style="color:#474C50;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;min-height:2.6em">{{ it.desc }}</p>
-<ul class="b-p ad-ticks" style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 16px;font-size:17px;color:#000">
+<ul class="b-p adv-ticks" style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 16px;font-size:17px;color:#000">
 <li style="display:flex;align-items:flex-start;gap:12px"><svg viewBox="0 0 24 24" aria-hidden="true" style="width:22px;height:22px;flex:none;fill:none;stroke:#395674;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round"><path d="M4 12.5l5 5L20 6.5"></path></svg><span>[Key learning outcome]</span></li>
 <li style="display:flex;align-items:flex-start;gap:12px"><svg viewBox="0 0 24 24" aria-hidden="true" style="width:22px;height:22px;flex:none;fill:none;stroke:#395674;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round"><path d="M4 12.5l5 5L20 6.5"></path></svg><span>[Key learning outcome]</span></li>
 </ul>
@@ -202,14 +202,14 @@ body{margin:0;background:#fff}
 </ul>
 </div>
 
-<article id="ad-detail" class="sv-card" aria-live="polite" style="flex:1 1 0;min-width:0;background:#E9F5F7;color:#000">
-<div class="b-ph ad-ph" style="aspect-ratio:16/9;height:auto;border-radius:0;background:#C9DCE8;color:#395674">PHOTO: {{ cur.photo }}</div>
+<article id="adv-detail" class="sv-card" aria-live="polite" style="flex:1 1 0;min-width:0;background:#E9F5F7;color:#000">
+<div class="b-ph adv-ph" style="aspect-ratio:16/9;height:auto;border-radius:0;background:#C9DCE8;color:#395674">PHOTO: {{ cur.photo }}</div>
 <sc-if value="{{ cur.tag }}" hint-placeholder-val="{{ false }}"><span style="position:absolute;top:20px;left:20px;display:inline-flex;align-items:center;height:34px;padding:0 16px;border-radius:999px;background:#FEE377;color:#395674;font:700 16px/1 'Omnes',system-ui,sans-serif">{{ cur.tag }}</span></sc-if>
 <span style="position:absolute;top:20px;right:20px;display:inline-flex;align-items:center;height:34px;padding:0 16px;border-radius:999px;background:#FBC14A;color:#395674;font:700 16px/1 'Omnes',system-ui,sans-serif">Save 00%</span>
 <div style="display:flex;flex-direction:column;gap:18px;padding:30px;flex:1">
 <h3 class="b-h3" style="font-size:28px;color:#395674">{{ cur.name }}</h3>
 <p class="b-p" style="color:#474C50;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;min-height:2.6em">{{ cur.desc }}</p>
-<ul class="b-p ad-ticks" style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 16px;font-size:17px;color:#000">
+<ul class="b-p adv-ticks" style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 16px;font-size:17px;color:#000">
 <li style="display:flex;align-items:flex-start;gap:12px"><svg viewBox="0 0 24 24" aria-hidden="true" style="width:22px;height:22px;flex:none;fill:none;stroke:#395674;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round"><path d="M4 12.5l5 5L20 6.5"></path></svg><span>[Key learning outcome]</span></li>
 <li style="display:flex;align-items:flex-start;gap:12px"><svg viewBox="0 0 24 24" aria-hidden="true" style="width:22px;height:22px;flex:none;fill:none;stroke:#395674;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round"><path d="M4 12.5l5 5L20 6.5"></path></svg><span>[Key learning outcome]</span></li>
 </ul>
@@ -360,7 +360,7 @@ class Component extends DCLogic {
       { id: 'be', name: 'Teaching Business English', hours: '30 hours', tag: '', icon: ic.case, photo: 'business English lesson', desc: 'Develop lessons for business learners.' },
       { id: 'olp', name: 'Online Teaching Practice', hours: '[Hours]', tag: '', icon: ic.video, photo: 'teacher practising online with peers', desc: 'Practise teaching English online in front of a tutor and your peers.' }
     ];
-    const items = data.map(d => ({ ...d, cls: d.id === s.on ? 'ad-row is-on' : 'ad-row', open: d.id === s.on, hover: () => { if (window.matchMedia && window.matchMedia('(hover: hover) and (min-width: 701px)').matches && this.state.on !== d.id) this.setState({ on: d.id }); }, rot: d.id === s.on ? 'rotate(180deg)' : 'none', cur: d.id === s.on ? 'true' : 'false', pick: () => { if (this.state.on !== d.id) this.setState({ on: d.id }); } }));
+    const items = data.map(d => ({ ...d, cls: d.id === s.on ? 'adv-row is-on' : 'adv-row', open: d.id === s.on, hover: () => { if (window.matchMedia && window.matchMedia('(hover: hover) and (min-width: 701px)').matches && this.state.on !== d.id) this.setState({ on: d.id }); }, rot: d.id === s.on ? 'rotate(180deg)' : 'none', cur: d.id === s.on ? 'true' : 'false', pick: () => { if (this.state.on !== d.id) this.setState({ on: d.id }); } }));
     const T = { tick: true, dash: false, v: '' }, D = { tick: false, dash: true, v: '' }, V = (v) => ({ tick: false, dash: false, v });
     const gData = [
       { name: 'Your qualification', rows: [['h', 'Course hours', V('120'), V('250')], ['o', 'Ofqual regulated', D, T], ['r', 'Internationally recognised', T, T]] },
