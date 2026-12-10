@@ -1,0 +1,112 @@
+{
+  "artboards": [
+    {
+      "file": "CoursesPageB2.dc.html",
+      "x": 5004,
+      "y": 1450,
+      "w": 1440,
+      "h": 7250,
+      "title": "Courses page – Option B, advanced course list",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "CoursesPageB.dc.html",
+      "x": 3282,
+      "y": 1450,
+      "w": 1440,
+      "h": 4600,
+      "title": "Courses page – Option A",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "CoursesPageB2-Mobile.dc.html",
+      "x": 6564,
+      "y": 1450,
+      "w": 390,
+      "h": 8000,
+      "title": "Option B, advanced course list – mobile",
+      "is_interactive": true
+    },
+    {
+      "file": "Builder2.dc.html",
+      "x": 7191,
+      "y": 1450,
+      "w": 1440,
+      "h": 1200,
+      "title": "Builder style 2 – step 1: qualification",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Builder2Step2.dc.html",
+      "x": 8711,
+      "y": 1450,
+      "w": 1440,
+      "h": 1200,
+      "title": "Builder style 2 – step 2: study format",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Builder2Step3.dc.html",
+      "x": 10231,
+      "y": 1450,
+      "w": 1440,
+      "h": 1200,
+      "title": "Builder style 2 – step 3: classroom",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Builder2Step4.dc.html",
+      "x": 11751,
+      "y": 1450,
+      "w": 1440,
+      "h": 1200,
+      "title": "Builder style 2 – step 4: review",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Builder2Mobile1.dc.html",
+      "x": 7191,
+      "y": 2850,
+      "w": 390,
+      "h": 1750,
+      "title": "Builder style 2 mobile – step 1",
+      "is_interactive": true
+    },
+    {
+      "file": "Builder2Mobile2.dc.html",
+      "x": 7661,
+      "y": 2850,
+      "w": 390,
+      "h": 1750,
+      "title": "Builder style 2 mobile – step 2",
+      "is_interactive": true
+    },
+    {
+      "file": "Builder2Mobile3.dc.html",
+      "x": 8131,
+      "y": 2850,
+      "w": 390,
+      "h": 1750,
+      "title": "Builder style 2 mobile – step 3",
+      "is_interactive": true
+    },
+    {
+      "file": "Builder2Mobile4.dc.html",
+      "x": 8601,
+      "y": 2850,
+      "w": 390,
+      "h": 1750,
+      "title": "Builder style 2 mobile – step 4",
+      "is_interactive": true
+    }
+  ],
+  "launch": {
+    "view": "canvas"
+  }
+}
