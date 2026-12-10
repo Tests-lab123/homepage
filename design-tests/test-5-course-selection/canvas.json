@@ -6,17 +6,7 @@
       "y": 1450,
       "w": 1440,
       "h": 7250,
-      "title": "Courses page – Option B, advanced course list",
-      "expand": "fill",
-      "is_interactive": true
-    },
-    {
-      "file": "CoursesPageB.dc.html",
-      "x": 3282,
-      "y": 1450,
-      "w": 1440,
-      "h": 4600,
-      "title": "Courses page – Option A",
+      "title": "Courses page – advanced course list",
       "expand": "fill",
       "is_interactive": true
     },
@@ -26,7 +16,7 @@
       "y": 1450,
       "w": 390,
       "h": 8000,
-      "title": "Option B, advanced course list – mobile",
+      "title": "Courses page – mobile",
       "is_interactive": true
     },
     {
