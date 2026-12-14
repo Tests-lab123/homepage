@@ -1,0 +1,594 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Teach English Abroad, Option B (mobile)</title>
+<style>
+@import url("https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;900&display=swap");
+.sc-placeholder { background: color-mix(in srgb, currentcolor 8%, transparent 92%); border: 1px solid color-mix(in srgb, currentcolor, transparent); border-radius: 2px; box-sizing: border-box; overflow: hidden; }
+@keyframes sc-shine { 
+  0% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+html.sc-dc-streaming .sc-placeholder, html.sc-dc-streaming .sc-interp.sc-missing { position: relative; background: color-mix(in srgb, currentcolor 5%, transparent 95%); border-color: transparent; }
+html.sc-dc-streaming .sc-placeholder::before, html.sc-dc-streaming .sc-interp.sc-missing::before { content: ""; position: absolute; inset: 0px; pointer-events: none; background: linear-gradient(90deg, rgba(217, 119, 87, 0) 25%, rgba(247, 225, 211, 0.95) 37%, rgba(217, 119, 87, 0) 63%) 0% 0% / 400% 100%; animation: 1.4s ease 0s infinite normal none running sc-shine; }
+html.sc-dc-streaming .sc-placeholder:nth-child(n+9 of .sc-placeholder)::before, html.sc-dc-streaming .sc-interp.sc-missing:nth-child(n+9 of .sc-interp.sc-missing)::before { animation: auto ease 0s 1 normal none running none; background: color-mix(in srgb, currentcolor 8%, transparent 92%); }
+.sc-placeholder-error { padding: 4px 8px; font: 11px / 1.4 ui-monospace, monospace; color: color-mix(in srgb, currentcolor 70%, transparent 30%); word-break: break-word; }
+.sc-interp.sc-missing { display: inline-block; width: 2em; height: 1em; overflow: hidden; vertical-align: text-bottom; background: rgba(255, 255, 255, 0.3); border: 1px solid rgba(0, 0, 0, 0.5); border-radius: 2px; box-sizing: border-box; color: transparent; user-select: none; }
+.sc-interp.sc-unresolved { font-family: ui-monospace, monospace; font-size: 0.85em; color: color-mix(in srgb, currentcolor, transparent); background: color-mix(in srgb, currentcolor 10%, transparent 90%); border-radius: 3px; padding: 0px 3px; }
+.sc-host.sc-has-error { position: relative; }
+.sc-logic-error { position: absolute; top: 8px; left: 8px; z-index: 2147483647; max-width: 60ch; padding: 6px 10px; background: rgb(176, 0, 32); color: rgb(255, 255, 255); font: 12px / 1.4 ui-monospace, monospace; border-radius: 4px; white-space: pre-wrap; pointer-events: none; }
+@media print {
+  @page { margin: 0.5cm; }
+  figure, table { break-inside: avoid; }
+  #dc-root, #dc-root > .sc-host { height: auto; }
+  *, ::before, ::after { print-color-adjust: exact; backdrop-filter: none !important; animation-delay: -99s !important; animation-duration: 0.001s !important; animation-iteration-count: 1 !important; animation-fill-mode: both !important; animation-play-state: running !important; transition-duration: 0s !important; }
+}
+@layer {
+  :root { --green-deep: #1c6758; --green-bright: #2ea18b; --teal: #2b9cb6; --graphite: #50565b; --gold: #fbc14a; --yellow: #fee377; --coral: #f76386; --slate: #395674; --plum: #83426c; --red: #f5402f; --mint: #d5ece7; --sky-tint: #e9f5f7; --mist: #f4faf9; --cream: #fef8ec; --butter: #fef9e3; --paper: #f8f8f6; --white: #ffffff; --ink: #000000; --ink-soft: #474c50; --coral-deep: #d9455e; --off-white: #f7f7f7; --text-body: #000000; --text-muted: #474c50; --text-heading: #1c6758; --text-on-brand: #f7f7f7; --link: #2b9cb6; --surface-page: #ffffff; --surface-brand: #1c6758; --surface-highlight: #fee377; --action-fill: #fbc14a; --action-label: #1c6758; --container-width: 1448px; --container-margin: 236px; --space-gap: 26px; --space-card-inset: 36px; --radius-pill: 999px; --radius-card: 36px; --radius-sm: 12px; --button-height: 44px; --button-height-lg: 56px; --font-display: "Omnes", system-ui, sans-serif; --font-body: "Runda", system-ui, sans-serif; --text-display-hero: 900 90px/75px var(--font-display); --text-display-xl: 900 76px/76px var(--font-display); --text-heading-1: 700 60px/61px var(--font-display); --text-heading-2: 700 40px/40px var(--font-display); --text-heading-3: 700 30px/37px var(--font-display); --text-lead: 400 30px/37px var(--font-body); --text-body-lg: 400 24px/30px var(--font-body); --text-body-sm: 400 18px/22px var(--font-body); --text-caption: 400 16px/20px var(--font-body); --text-button-lg: 700 26px/26px var(--font-display); --text-button: 700 20px/20px var(--font-display); --text-eyebrow: 400 25px/31px var(--font-display); }
+}
+@media print {
+  html { print-color-adjust: exact; }
+  * { scrollbar-width: none !important; }
+  [data-dc-editor-overlay], [data-omelette-chrome], [data-noncommentable] { display: none !important; }
+}
+x-dc { display: none !important; }
+
+.tefl { font-family: var(--font-body); color: var(--text-body); }
+.tefl *, .tefl ::before, .tefl ::after { box-sizing: border-box; }
+.tefl-btn { display: inline-flex; align-items: center; justify-content: center; gap: 12px; height: var(--button-height); padding: 0px 28px; border: 0px; border-radius: var(--radius-pill); background: var(--action-fill); color: var(--action-label); font: 700 20px/1 var(--font-display); text-decoration: none; white-space: nowrap; cursor: pointer; }
+.tefl-btn--lg { height: var(--button-height-lg); padding: 0px 40px; font-size: 26px; }
+.tefl-btn--white { background: var(--white); color: var(--green-deep); }
+.tefl-btn--green { background: var(--green-deep); color: var(--white); }
+.tefl-btn--outline { background: transparent; color: var(--green-deep); box-shadow: currentcolor 0px 0px 0px 2px inset; }
+.tefl-btn:focus-visible, .tefl-arrow:focus-visible { outline: 3px solid var(--slate); outline-offset: 3px; }
+.tefl-on-dark .tefl-btn:focus-visible, .tefl-on-dark .tefl-arrow:focus-visible { outline-color: var(--white); }
+.tefl-arrow { display: inline-grid; place-items: center; width: 56px; height: 56px; padding: 0px; border: 0px; border-radius: 50%; background: var(--gold); color: var(--green-deep); cursor: pointer; flex: 0 0 auto; }
+.tefl-arrow--green { background: var(--green-deep); color: var(--white); }
+.tefl-arrow--white { background: var(--white); color: var(--green-deep); }
+.tefl-arrow svg { width: 24px; height: 24px; fill: none; stroke: currentcolor; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+.tefl-tag { display: inline-flex; align-items: center; gap: 8px; height: 30px; padding: 0px 14px; border: 1px solid var(--gold); border-radius: var(--radius-pill); color: var(--off-white); font: 400 16px/1 var(--font-body); }
+.tefl-tag::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: var(--coral); }
+.tefl-tag--plain::before { display: none; }
+.tefl-card { width: 464px; overflow: hidden; border-radius: var(--radius-card); }
+.tefl-card__photo { height: 300px; background: var(--mint); }
+.tefl-card__body { padding: var(--space-card-inset); }
+.tefl-card--green { background: var(--green-deep); color: var(--off-white); }
+.tefl-card--slate { background: var(--slate); color: var(--off-white); }
+.tefl-card--cream { background: var(--cream); color: var(--ink); }
+.tefl-card__tags { display: flex; gap: 10px; margin-bottom: 20px; }
+.tefl-card__title { margin: 0px 0px 16px; font: 700 40px/40px var(--font-display); }
+.tefl-card__text { margin: 0px; font: 400 20px/25px var(--font-body); }
+.tefl-card__foot { display: flex; align-items: center; justify-content: space-between; margin-top: 28px; }
+.tefl-price { display: flex; align-items: baseline; gap: 14px; color: var(--gold); }
+.tefl-price__now { font: 700 40px/1 var(--font-display); }
+.tefl-price__was { font: 400 20px/1 var(--font-body); text-decoration: line-through; }
+.tefl-feature { position: relative; width: 710px; min-height: 480px; padding: 64px; overflow: hidden; border-radius: var(--radius-card); color: var(--off-white); }
+.tefl-feature--green { background: var(--green-deep); }
+.tefl-feature--teal { background: var(--teal); }
+.tefl-feature--coral { background: var(--coral); }
+.tefl-feature--slate { background: var(--slate); }
+.tefl-feature__title { margin: 0px 0px 20px; font: 700 60px/61px var(--font-display); }
+.tefl-feature__text { max-width: 360px; margin: 0px 0px 28px; font: 400 24px/30px var(--font-body); }
+.tefl-step { width: 464px; padding: var(--space-card-inset); border-radius: var(--radius-card); background: var(--cream); color: var(--ink); }
+.tefl-step__num { position: relative; display: grid; place-items: center; width: 96px; height: 96px; margin-bottom: 24px; color: var(--green-deep); font: 900 60px/1 var(--font-display); }
+.tefl-step__num .tefl-shape { position: absolute; inset: 0px; width: 100%; z-index: 0; }
+.tefl-step__num span { position: relative; z-index: 1; }
+.tefl-step__row { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; }
+.tefl-step__title { margin: 0px 0px 12px; color: var(--green-deep); font: 700 40px/40px var(--font-display); }
+.tefl-step__text { margin: 0px; font: 400 20px/25px var(--font-body); }
+.tefl-review { width: 464px; padding: var(--space-card-inset); border-radius: var(--radius-card); background: var(--cream); color: var(--ink); }
+.tefl-review--butter { background: var(--butter); }
+.tefl-review__mark { height: 64px; color: var(--gold); font: 700 118px/1 var(--font-display); }
+.tefl-review__text { margin: 0px 0px 32px; font: 400 20px/25px var(--font-body); }
+.tefl-review__name { margin: 0px; font: 700 20px/25px var(--font-body); }
+.tefl-review__meta { margin: 0px; font: 400 20px/25px var(--font-body); }
+.tefl-stars { display: inline-flex; gap: 6px; color: var(--gold); }
+.tefl-stars svg { width: 36px; height: 36px; fill: currentcolor; }
+.tefl-faq { display: flex; align-items: center; justify-content: space-between; gap: 24px; width: 100%; padding: 26px 32px; border: 0px; border-radius: var(--radius-sm); background: var(--mist); color: var(--ink); font: 500 24px/30px var(--font-body); text-align: left; cursor: pointer; }
+.tefl-faq svg { width: 28px; height: 28px; flex: 0 0 auto; fill: none; stroke: var(--green-deep); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+.tefl-faq:focus-visible { outline: 3px solid var(--slate); outline-offset: 3px; }
+.tefl-callout { padding: 28px 36px; border-left: 6px solid var(--green-bright); border-radius: var(--radius-sm); background: var(--paper); color: var(--graphite); font: 400 24px/42px var(--font-body); }
+.tefl-callout strong { font-weight: 700; }
+.tefl-table { width: 100%; border-collapse: collapse; color: var(--graphite); font: 400 22px/30px var(--font-body); }
+.tefl-table th, .tefl-table td { padding: 14px 24px; text-align: right; }
+.tefl-table th:first-child, .tefl-table td:first-child { text-align: left; }
+.tefl-table thead th, .tefl-table .tefl-table__group th { background: var(--green-bright); color: var(--white); font-weight: 700; font-size: 24px; }
+.tefl-table tbody tr:nth-child(2n+1) td { background: var(--white); }
+.tefl-table tbody tr:nth-child(2n) td { background: var(--paper); }
+.tefl-announce { display: flex; align-items: center; justify-content: space-between; height: 92px; padding: 0 var(--container-margin); background: var(--yellow); color: var(--green-deep); }
+.tefl-announce--slate { background: var(--slate); color: var(--white); }
+.tefl-announce__title { margin: 0px; font: 700 43px/1 var(--font-display); }
+.tefl-announce__timer { font: 700 43px/1 var(--font-display); letter-spacing: 0.04em; }
+.tefl-cta { position: relative; display: flex; align-items: center; justify-content: space-between; gap: 64px; padding: 96px var(--container-margin); overflow: hidden; background: var(--yellow); color: var(--green-deep); }
+.tefl-cta__title { margin: 0px 0px 20px; font: 700 60px/61px var(--font-display); }
+.tefl-cta__text { margin: 0px 0px 32px; color: var(--ink); font: 400 24px/30px var(--font-body); }
+.tefl-shape { display: inline-block; width: var(--shape-w, 120px); aspect-ratio: var(--ar); background: var(--shape-color, var(--green-bright)); mask: var(--mask) center / contain no-repeat; }
+.tefl-shape--dot { --mask: url("data:image/svg+xml,%3Csvg id=%22Layer_2%22 data-name=%22Layer 2%22 xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 178.28 177.41%22%3E %3Cdefs%3E %3Cstyle%3E .cls-1 %7B fill: %2350565b; %7D %3C/style%3E %3C/defs%3E %3Cg id=%22Layer_1-2%22 data-name=%22Layer 1%22%3E %3Cpath class=%22cls-1%22 d=%22M0,88.36C.22,32.16,34.59-.21,89.04,0c53.57.21,89.46,31.96,89.24,89.05-.22,56.21-34.59,88.57-89.04,88.36C35.67,177.2-.22,145.45,0,88.36%22/%3E %3C/g%3E %3C/svg%3E"); --ar: 178.28 / 177.41; }
+.tefl-shape--double-dot { --mask: url("data:image/svg+xml,%3Csvg id=%22Layer_2%22 data-name=%22Layer 2%22 xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 363.68 164.75%22%3E %3Cdefs%3E %3Cstyle%3E .cls-1 %7B fill: %2350565b; %7D %3C/style%3E %3C/defs%3E %3Cg id=%22Layer_1-2%22 data-name=%22Layer 1%22%3E %3Cpath class=%22cls-1%22 d=%22M198.89,82.44c.2-51.95,31.97-81.87,82.3-81.68,49.52.19,82.69,29.54,82.49,82.31-.2,51.95-31.97,81.87-82.3,81.68-49.52-.19-82.69-29.54-82.49-82.31M0,81.68C.2,29.72,31.97-.19,82.31,0c49.52.19,82.69,29.54,82.49,82.31-.2,51.95-31.97,81.87-82.31,81.68C32.97,163.8-.2,134.44,0,81.68%22/%3E %3C/g%3E %3C/svg%3E"); --ar: 363.68 / 164.75; }
+.tefl-shape--cup { --mask: url("data:image/svg+xml,%3Csvg id=%22Layer_2%22 data-name=%22Layer 2%22 xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 271.14 176.31%22%3E %3Cdefs%3E %3Cstyle%3E .cls-1 %7B fill: %2350565b; %7D %3C/style%3E %3C/defs%3E %3Cg id=%22Layer_1-2%22 data-name=%22Layer 1%22%3E %3Cpath class=%22cls-1%22 d=%22M0,66.19C.1,40.26,9.42,18.5,27.75,5.91c17.69-12.16,41.96-4.71,51.3,14.62,8.75,18.1,24.91,36.33,56.55,36.45s47.94-17.98,56.83-36.01c9.49-19.25,33.82-26.52,51.42-14.22,18.23,12.73,27.39,34.56,27.29,60.5-.28,72.25-66.99,109.33-135.99,109.07S-.28,138.44,0,66.19%22/%3E %3C/g%3E %3C/svg%3E"); --ar: 271.14 / 176.31; }
+.tefl-shape--wave { --mask: url("data:image/svg+xml,%3Csvg id=%22Layer_2%22 data-name=%22Layer 2%22 xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 318.31 161.22%22%3E %3Cdefs%3E %3Cstyle%3E .cls-1 %7B fill: %2350565b; %7D %3C/style%3E %3C/defs%3E %3Cg id=%22Layer_1-2%22 data-name=%22Layer 1%22%3E %3Cpath class=%22cls-1%22 d=%22M20.09,145.02C7.96,133.61-.09,116.53,0,92.18.18,45.09,31.2-.25,96.15,0c17.86.07,36.52,3.39,53.53,11.57,17.02,7.37,33.21,17.99,46.95,33.46C205.67,18.28,227.66.51,256.07.61c14.61.06,30.02,4.99,42.15,15.59,12.14,10.6,20.19,27.68,20.09,52.85-.19,49.52-32.83,92.42-96.14,92.17-20.3-.08-39.76-5.02-56.78-13.21-17.02-7.37-31.59-18.79-43.71-31.83-9.84,25.13-30.21,44.53-59.43,44.42-14.61-.06-30.02-4.99-42.15-15.59%22/%3E %3C/g%3E %3C/svg%3E"); --ar: 318.31 / 161.22; }
+.tefl-shape--arch { --mask: url("data:image/svg+xml,%3Csvg id=%22Layer_2%22 data-name=%22Layer 2%22 xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 282.5 177.35%22%3E %3Cdefs%3E %3Cstyle%3E .cls-1 %7B fill: %2350565b; %7D %3C/style%3E %3C/defs%3E %3Cg id=%22Layer_1-2%22 data-name=%22Layer 1%22%3E %3Cpath class=%22cls-1%22 d=%22M0,118.86C.17,74.33,43.15,35.32,91.19,11.6c31.79-15.7,68.94-15.37,100.68.43,48.71,24.25,90.8,62.99,90.63,107.92-.13,33.28-24.57,57.54-60.29,57.41-39.78-.15-68.88-31.11-80.91-69.31-13.96,41.35-44.91,68.83-82.25,68.68C24.13,176.59-.13,152.15,0,118.86%22/%3E %3C/g%3E %3C/svg%3E"); --ar: 282.5 / 177.35; }
+.tefl-shape--wedge { --mask: url("data:image/svg+xml,%3Csvg id=%22Layer_2%22 data-name=%22Layer 2%22 xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 167.7 174.5%22%3E %3Cdefs%3E %3Cstyle%3E .cls-1 %7B fill: %2350565b; %7D %3C/style%3E %3C/defs%3E %3Cg id=%22Layer_1-2%22 data-name=%22Layer 1%22%3E %3Cpath class=%22cls-1%22 d=%22M0,125.88l.2-51.02C.4,22.95,13.91-.27,83.72,0l8.95.03c79.66.31,86.74,21.81,63.22,84.38l-17.18,46.48c-10.86,30.39-38.65,43.71-64.61,43.61l-29.54-.11C15.93,174.28-.12,156.31,0,125.88%22/%3E %3C/g%3E %3C/svg%3E"); --ar: 167.7 / 174.5; }
+.tefl-shape--leaf { --mask: url("data:image/svg+xml,%3Csvg id=%22Layer_2%22 data-name=%22Layer 2%22 xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 192.75 185.55%22%3E %3Cdefs%3E %3Cstyle%3E .cls-1 %7B fill: %2350565b; %7D %3C/style%3E %3C/defs%3E %3Cg id=%22Layer_1-2%22 data-name=%22Layer 1%22%3E %3Cpath class=%22cls-1%22 d=%22M0,157.81C.19,109.11,44.44-.32,127.25,0c39.78.15,65.66,25.42,65.5,66.82-.26,67.38-70.27,119.06-156.32,118.73C9.64,185.45-.09,180.54,0,157.81%22/%3E %3C/g%3E %3C/svg%3E"); --ar: 192.75 / 185.55; }
+.tefl-shape--heart { --mask: url("data:image/svg+xml,%3Csvg id=%22Layer_2%22 data-name=%22Layer 2%22 xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 287.37 178%22%3E %3Cdefs%3E %3Cstyle%3E .cls-1 %7B fill: %2350565b; %7D %3C/style%3E %3C/defs%3E %3Cg id=%22Layer_1-2%22 data-name=%22Layer 1%22%3E %3Cpath class=%22cls-1%22 d=%22M0,57.41C.13,24.12,24.57-.14,60.29,0c39.78.15,71.32,31.12,83.35,69.32C157.6,27.97,190.99.5,228.33.65c34.91.13,59.17,24.58,59.04,57.86-.18,45.94-47.33,86-97.86,109.46-29.26,13.59-63.01,13.29-92.22-.42C46.02,143.48-.18,103.73,0,57.41%22/%3E %3C/g%3E %3C/svg%3E"); --ar: 287.37 / 178.0; }
+@font-face { font-family: Omnes; font-weight: 400; src: url("../assets/fonts/Omnes-Regular.woff2") format("woff2"); }
+@font-face { font-family: Omnes; font-weight: 700; src: url("../assets/fonts/Omnes-Bold.woff2") format("woff2"); }
+@font-face { font-family: Omnes; font-weight: 900; src: url("../assets/fonts/Omnes-Black.woff2") format("woff2"); }
+@font-face { font-family: Runda; font-weight: 400; src: url("../assets/fonts/Runda-Regular.woff2") format("woff2"); }
+body { margin: 0px; background: rgb(255, 255, 255); }
+.b, .b *, .b ::before, .b ::after { box-sizing: border-box; }
+.b { font-family: Runda, system-ui, sans-serif; color: rgb(0, 0, 0); --gd: #1C6758; --gb: #2EA18B; --teal: #2B9CB6; --slate: #395674; --gold: #FBC14A; --yellow: #FEE377; --coral: #F76386; --mint: #D5ECE7; --sky: #E9F5F7; --mist: #F4FAF9; --cream: #FEF8EC; --off: #F7F7F7; --ink-soft: #474C50; }
+.b h1, .b h2, .b h3, .b p, .b ul { margin: 0px; }
+.b ul { padding: 0px; list-style: none; }
+.b a { color: inherit; text-decoration: none; }
+.b a.b-btn, .b a.b-btn--outline { color: var(--gd); }
+.b a.b-btn--green { color: rgb(255, 255, 255); }
+.b a.b-btn--blue, .b a.b-btn--navy { color: rgb(255, 255, 255); }
+.b a.b-btn--outline-navy { color: rgb(57, 86, 116); }
+.b a.b-arrow { color: var(--gd); }
+.b a.b-arrow--green { color: rgb(255, 255, 255); }
+.b a.b-arrow--white { color: var(--gd); }
+.b a:focus-visible, .b button:focus-visible, .b summary:focus-visible { outline: 3px solid var(--slate); outline-offset: 0px; }
+.b .on-dark a:focus-visible, .b .on-dark button:focus-visible { outline-color: rgb(255, 255, 255); }
+.b-sec { position: relative; overflow: hidden; padding: clamp(56px, 6vw, 96px) clamp(24px, 8vw, 236px); }
+.b-in { position: relative; max-width: 1448px; margin: 0px auto; }
+.b-row { display: flex; flex-wrap: wrap; align-items: center; gap: 40px 64px; }
+.b-col { flex: 1 1 420px; min-width: 0px; }
+.b-center { text-align: center; display: flex; flex-direction: column; align-items: center; gap: 16px; margin-bottom: clamp(32px, 4vw, 56px); }
+.b-grid3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 26px; }
+.b-display { font: 900 clamp(40px, 5.4vw, 90px) / 0.95 Omnes, system-ui, sans-serif; }
+.b-h1 { font: 700 clamp(32px, 3.6vw, 60px) / 1.02 Omnes, system-ui, sans-serif; }
+.b-h2 { font: 700 clamp(26px, 2.8vw, 40px) / 1.05 Omnes, system-ui, sans-serif; }
+.b-h3 { font: 700 clamp(22px, 2vw, 30px) / 1.2 Omnes, system-ui, sans-serif; }
+.b-lead { font: 400 clamp(20px, 2vw, 30px) / 1.25 Runda, system-ui, sans-serif; }
+.b-bl { font: 400 clamp(18px, 1.7vw, 24px) / 1.25 Runda, system-ui, sans-serif; }
+.b-p { font: 400 clamp(17px, 1.4vw, 20px) / 1.25 Runda, system-ui, sans-serif; }
+.b-sm { font: 400 18px / 1.25 Runda, system-ui, sans-serif; }
+.b-eyebrow { font: 400 clamp(15px, 1.3vw, 25px) / 1.25 Omnes, system-ui, sans-serif; letter-spacing: 0.14em; text-transform: uppercase; }
+.hl { color: var(--gold); }
+.b-btn { display: inline-flex; align-items: center; justify-content: center; gap: 12px; min-height: 44px; padding: 0px 28px; border-radius: 999px; background: var(--gold); color: var(--gd); font: 700 20px / 1 Omnes, system-ui, sans-serif; white-space: nowrap; }
+.b-btn--lg { min-height: 56px; padding: 0px 40px; font-size: 26px; }
+.b-btn--outline { background: transparent; box-shadow: currentcolor 0px 0px 0px 2px inset; color: var(--gd); }
+.b-btn--green { background: var(--gd); color: rgb(255, 255, 255); }
+.b-btn--blue { background: rgb(43, 156, 182); color: rgb(255, 255, 255); }
+.b-btn--navy { background: rgb(57, 86, 116); color: rgb(255, 255, 255); }
+.b-arrow.b-arrow--white { background: rgb(255, 255, 255); color: var(--gd); box-shadow: rgba(57, 86, 116, 0.25) 0px 4px 12px; }
+.b-btn--outline-navy { background: transparent; box-shadow: currentcolor 0px 0px 0px 2px inset; color: rgb(57, 86, 116); }
+.b-arrow { display: inline-grid; place-items: center; flex: 0 0 auto; width: 56px; height: 56px; border-radius: 50%; background: var(--gold); color: var(--gd); }
+.b-arrow--green { background: var(--gd); color: rgb(255, 255, 255); }
+.b-arrow--ghost { background: transparent; box-shadow: currentcolor 0px 0px 0px 2px inset; }
+.b-arrow svg, .b-ico { width: 24px; height: 24px; fill: none; stroke: currentcolor; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+.b-tag { display: inline-flex; align-items: center; gap: 8px; height: 30px; padding: 0px 14px; border-radius: 999px; box-shadow: inset 0 0 0 1px var(--gold); font: 400 16px / 1 Runda, system-ui, sans-serif; }
+.b-tag::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: var(--coral); }
+.b-stars { display: inline-flex; gap: 4px; color: var(--gold); }
+.b-stars svg { width: 28px; height: 28px; fill: currentcolor; }
+.b-ph { position: relative; display: grid; place-items: center; padding: 16px; border-radius: 36px; background: var(--mint); color: var(--gd); text-align: center; font: 400 18px / 1.3 Runda, system-ui, sans-serif; overflow: hidden; }
+.b-card { border-radius: 36px; overflow: hidden; }
+.b-pad { padding: 36px; }
+.sh { position: absolute; pointer-events: none; }
+.b-rev-cards { display: contents; }
+@media (max-width: 700px) {
+  .b-scroll { overflow-x: auto; scroll-snap-type: x mandatory; margin-inline: -24px; padding: 0px 24px 16px; display: flex !important; grid-template-columns: none !important; gap: 16px !important; }
+  .b-scroll > * { min-width: 0px; scroll-snap-align: start; flex: 0 0 min(80%, 300px) !important; }
+  .b-rev { flex-direction: column; display: flex !important; gap: 16px !important; }
+  .b-rev-cards { display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; margin-inline: -24px; padding: 0px 24px 16px; }
+  .b-rev-cards > * { flex: 0 0 min(80%, 300px); min-width: 0px; scroll-snap-align: start; }
+  .b-ph, .b-card { border-radius: 20px; }
+  .b-pad { padding: 24px; }
+  .b-btn--lg { font-size: 20px; padding: 0px 28px; }
+  .b-stars svg { width: 24px; height: 24px; }
+}
+.b-tlink { display: inline-flex; align-items: center; gap: 6px; font: 700 15px / 1 Omnes, system-ui, sans-serif; }
+.b a.b-tlink, .b-tlink { color: rgb(46, 161, 139); }
+.b a.b-tlink.b-tlink-h { text-decoration: underline; text-underline-offset: 4px; color: rgb(28, 103, 88); }
+.b a.b-ulink, .b-ulink { font-weight: 700; text-decoration: underline; text-underline-offset: 3px; color: rgb(28, 103, 88); }
+.b a.b-ulink.b-ulink-h { color: rgb(22, 83, 70); text-decoration-thickness: 2px; }
+.b a.b-btn:focus-visible, .b a.b-arrow:focus-visible, .b a.b-btn--rev:focus-visible { outline: rgb(254, 227, 119) solid 3px; outline-offset: 0px; }
+.b a.b-btn--green:focus-visible, .b a.b-btn--outline:focus-visible, .b a.b-arrow--green:focus-visible, .b a.b-ibtn:focus-visible, .b a.b-ulink:focus-visible { outline: rgb(46, 161, 139) solid 3px; outline-offset: 0px; }
+.b a.b-btn--rev:focus-visible { outline-color: rgb(254, 227, 119); }
+.b a.b-arrow--white:focus-visible { outline: rgb(143, 211, 197) solid 3px; outline-offset: 0px; }
+.b a.b-btn--blue:focus-visible { outline: rgb(154, 211, 225) solid 3px; outline-offset: 0px; }
+.b a.b-btn--navy:focus-visible, .b a.b-btn--outline-navy:focus-visible { outline: rgb(143, 168, 192) solid 3px; outline-offset: 0px; }
+.b a.b-tlink:focus-visible { outline: rgb(143, 211, 197) solid 3px; outline-offset: 0px; }
+.b a.is-disabled, .b button:disabled { pointer-events: none; background: rgb(244, 250, 249) !important; color: rgb(169, 177, 183) !important; box-shadow: none !important; }
+.b a.b-tlink.is-disabled, .b a.b-ulink.is-disabled, .b a.b-ibtn.is-disabled { background: none !important; }
+.b-lift { transition: transform 0.15s, box-shadow 0.15s; }
+.b-lift:hover { transform: translateY(-2px); box-shadow: rgb(238, 240, 241) 0px 0px 0px 1px, rgba(57, 86, 116, 0.16) 0px 10px 24px; }
+.b-pgn { display: inline-grid; place-items: center; min-width: 44px; height: 44px; padding: 0px 6px; border-radius: 999px; font: 700 18px / 1 Omnes, system-ui, sans-serif; }
+.b a.b-pgn { color: rgb(28, 103, 88); }
+.b a.b-pgn:hover { background: rgb(213, 236, 231); }
+.b a.b-pgn--arr { box-shadow: currentcolor 0px 0px 0px 2px inset; }
+.b a.b-pgn--cur { background: rgb(28, 103, 88); color: rgb(255, 255, 255); }
+.b a.b-pgn--cur:hover { background: rgb(22, 83, 70); }
+.b a.b-pgn:focus-visible { outline: rgb(143, 211, 197) solid 3px; outline-offset: 0px; }
+.b a.b-pgn--cur:focus-visible { outline-color: rgb(46, 161, 139); }
+.b-btn--rev { background: transparent; box-shadow: rgb(255, 255, 255) 0px 0px 0px 2px inset; color: rgb(255, 255, 255); }
+.b a.b-btn--rev { color: rgb(255, 255, 255); }
+.b a.b-btn--rev:hover { background: rgba(255, 255, 255, 0.15); }
+.b-arrow--sm { width: 32px; height: 32px; }
+.b a.b-ulink.b-ulink--white, .b-ulink--white { color: rgb(255, 255, 255); }
+.b a.b-ulink.b-ulink--white:hover, .b a.b-ulink.b-ulink--white.b-ulink-h { color: rgb(255, 255, 255); text-decoration-thickness: 2px; }
+.b a.b-ulink.b-ulink--white:focus-visible { outline: rgb(254, 227, 119) solid 3px; outline-offset: 0px; }
+.b-btn--sm { min-height: 36px; padding: 0px 20px; gap: 8px; font-size: 16px; }
+.b-btn--sm .b-ico { width: 16px !important; height: 16px !important; }
+.b-btn--bright { background: rgb(46, 161, 139); color: rgb(255, 255, 255); }
+.b a.b-btn--bright { color: rgb(255, 255, 255); }
+.b a.b-btn--bright:hover { background: rgb(36, 138, 118); }
+.b a.b-btn--bright:focus-visible { outline: rgb(143, 211, 197) solid 3px; outline-offset: 0px; }
+.c-in { max-width: 1210px; margin: 0px auto; }
+.c-narrow { max-width: 860px; margin: 0px auto; }
+.c-h2 { font: 700 clamp(24px, 2.2vw, 32px) / 1.15 Omnes, system-ui, sans-serif; color: rgb(57, 86, 116); }
+.c-h3 { font: 700 clamp(18px, 1.5vw, 21px) / 1.25 Omnes, system-ui, sans-serif; color: rgb(57, 86, 116); }
+.c-p { font: 400 clamp(15px, 1.15vw, 17px) / 1.5 Runda, system-ui, sans-serif; color: rgb(80, 86, 91); }
+.c-sm { font: 400 14px / 1.4 Runda, system-ui, sans-serif; color: rgb(122, 132, 140); }
+.c-stack { display: flex; flex-direction: column; gap: clamp(32px, 4vw, 56px); }
+.c-img { display: grid; place-items: center; background: rgb(232, 234, 235); color: rgb(122, 132, 140); border-radius: 20px; font: 400 16px / 1.3 Runda, system-ui, sans-serif; text-align: center; aspect-ratio: 16 / 9; }
+.c-av { flex: 0 0 auto; display: grid; place-items: center; border-radius: 50%; background: rgb(232, 234, 235); color: rgb(122, 132, 140); font: 400 12px / 1 Runda, system-ui, sans-serif; }
+.c-card { border-radius: 16px; background: rgb(255, 255, 255); box-shadow: rgb(238, 240, 241) 0px 0px 0px 1px, rgba(57, 86, 116, 0.08) 0px 4px 14px; }
+.c-note { display: flex; gap: 16px; padding: clamp(20px, 2vw, 28px); border-radius: 16px; }
+.c-note-ic { flex: 0 0 auto; width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; }
+.c-note-ic svg { width: 24px; height: 24px; fill: none; stroke: currentcolor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.c-note h3 { margin: 0px 0px 6px; }
+.c-note--info { background: rgb(233, 245, 247); }
+.c-note--info .c-note-ic { background: rgb(43, 156, 182); color: rgb(255, 255, 255); }
+.c-note--warn { background: rgb(254, 248, 236); }
+.c-note--warn .c-note-ic { background: rgb(251, 193, 74); color: rgb(28, 103, 88); }
+.c-note--alert { background: rgb(253, 236, 239); }
+.c-note--alert .c-note-ic { background: rgb(217, 69, 94); color: rgb(255, 255, 255); }
+.c-quote { margin: 0px; display: flex; flex-direction: column; gap: 16px; }
+.c-qm { font: 900 96px / 0.6 Omnes, system-ui, sans-serif; color: rgb(46, 161, 139); height: 40px; }
+.c-qt { font: 700 clamp(24px, 2.6vw, 36px) / 1.25 Omnes, system-ui, sans-serif; color: rgb(57, 86, 116); }
+.c-qa { font: 400 clamp(15px, 1.15vw, 17px) / 1.4 Runda, system-ui, sans-serif; color: rgb(80, 86, 91); }
+.c-qa b { font-family: Omnes, system-ui, sans-serif; color: rgb(28, 103, 88); }
+.c-fig { margin: 0px; display: flex; flex-direction: column; gap: 12px; }
+.c-tabs input { position: absolute; opacity: 0; pointer-events: none; }
+.c-tablist { display: flex; gap: 12px; margin-bottom: 24px; flex-wrap: wrap; }
+.c-tablist label { cursor: pointer; display: inline-flex; align-items: center; min-height: 44px; padding: 0px 28px; border-radius: 999px; font: 700 18px / 1 Omnes, system-ui, sans-serif; color: rgb(57, 86, 116); box-shadow: rgb(57, 86, 116) 0px 0px 0px 2px inset; white-space: nowrap; }
+.c-tablist label:hover { background: rgb(233, 245, 247); }
+.c-panel { display: none; padding: clamp(24px, 3vw, 36px); }
+.c-panel h3 { margin: 0px 0px 12px; }
+.c-panel ul { margin: 16px 0px 0px; display: flex; flex-direction: column; gap: 10px; }
+.c-panel li { display: flex; gap: 12px; font: 400 clamp(15px, 1.15vw, 17px) / 1.5 Runda, system-ui, sans-serif; color: rgb(80, 86, 91); }
+.c-panel li::before { content: ""; flex: 0 0 auto; width: 10px; height: 10px; margin-top: 8px; border-radius: 50%; background: rgb(46, 161, 139); }
+.c-tabs input:nth-of-type(1):checked ~ .c-tablist label:nth-child(1), .c-tabs input:nth-of-type(2):checked ~ .c-tablist label:nth-child(2), .c-tabs input:nth-of-type(3):checked ~ .c-tablist label:nth-child(3), .c-tabs input:nth-of-type(4):checked ~ .c-tablist label:nth-child(4) { background: rgb(57, 86, 116); color: rgb(255, 255, 255); }
+.c-tabs input:nth-of-type(1):checked ~ .c-panels > .c-panel:nth-child(1), .c-tabs input:nth-of-type(2):checked ~ .c-panels > .c-panel:nth-child(2), .c-tabs input:nth-of-type(3):checked ~ .c-panels > .c-panel:nth-child(3), .c-tabs input:nth-of-type(4):checked ~ .c-panels > .c-panel:nth-child(4) { display: block; }
+.c-tabs input:focus-visible ~ .c-tablist label { outline: 0px; }
+.c-tabs input:nth-of-type(1):focus-visible ~ .c-tablist label:nth-child(1), .c-tabs input:nth-of-type(2):focus-visible ~ .c-tablist label:nth-child(2), .c-tabs input:nth-of-type(3):focus-visible ~ .c-tablist label:nth-child(3), .c-tabs input:nth-of-type(4):focus-visible ~ .c-tablist label:nth-child(4) { outline: rgb(143, 168, 192) solid 3px; }
+.c-acc { display: flex; flex-direction: column; gap: 12px; }
+.c-acc details { border-radius: 16px; background: rgb(255, 255, 255); box-shadow: rgb(238, 240, 241) 0px 0px 0px 1px, rgba(57, 86, 116, 0.08) 0px 4px 14px; }
+.c-acc summary { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 20px 24px; list-style: none; cursor: pointer; font: 700 clamp(17px, 1.4vw, 20px) / 1.25 Omnes, system-ui, sans-serif; color: rgb(57, 86, 116); }
+.c-acc summary::-webkit-details-marker { display: none; }
+.c-pm svg { width: 16px; height: 16px; }
+.c-acc details[open] .c-pm svg { transform: rotate(90deg); }
+.c-acc .c-body { padding: 0px 24px 24px; }
+.c-vid { position: relative; border-radius: 20px; overflow: hidden; background: rgb(232, 234, 235); aspect-ratio: 16 / 9; display: grid; place-items: center; color: rgb(122, 132, 140); font: 400 16px / 1.3 Runda, system-ui, sans-serif; }
+.c-play { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 72px; height: 72px; border-radius: 50%; background: rgb(251, 193, 74); color: rgb(28, 103, 88); display: grid; place-items: center; box-shadow: rgba(57, 86, 116, 0.25) 0px 4px 12px; }
+.c-play svg { width: 28px; height: 28px; fill: currentcolor; margin-left: 3px; }
+.c-dur { position: absolute; left: 16px; bottom: 16px; padding: 4px 12px; border-radius: 999px; background: rgb(57, 86, 116); color: rgb(255, 255, 255); font: 700 14px / 1.4 Omnes, system-ui, sans-serif; }
+.c-vtwo { display: grid; grid-template-columns: 300px minmax(0px, 1fr); gap: clamp(24px, 3vw, 48px); align-items: start; }
+.c-toc { padding: 24px; border-radius: 16px; background: rgb(244, 250, 249); }
+.c-toc summary { display: flex; align-items: center; justify-content: space-between; gap: 12px; list-style: none; cursor: pointer; font: 700 18px / 1.2 Omnes, system-ui, sans-serif; color: rgb(57, 86, 116); padding: 0px; }
+.c-toc summary::-webkit-details-marker { display: none; }
+.c-toc .ch { width: 20px; height: 20px; fill: none; stroke: rgb(57, 86, 116); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; transform: rotate(90deg); }
+.c-toc[open] .ch { transform: rotate(-90deg); }
+.c-toc ol { list-style: none; margin: 16px 0px 0px; padding: 0px; display: flex; flex-direction: column; }
+.c-toc a { display: block; padding: 8px 0px 8px 14px; border-left: 3px solid rgb(213, 236, 231); font: 400 16px / 1.35 Runda, system-ui, sans-serif; color: rgb(80, 86, 91); }
+.c-toc a:hover { color: rgb(28, 103, 88); text-decoration: underline; text-underline-offset: 3px; }
+.b .c-toc a.cur { border-color: rgb(46, 161, 139); color: rgb(28, 103, 88); font-family: Omnes, system-ui, sans-serif; font-weight: 700; }
+.c-filters { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: clamp(24px, 3vw, 40px); }
+.c-grid3 { display: grid; grid-template-columns: repeat(3, minmax(0px, 1fr)); gap: clamp(16px, 2vw, 28px); }
+.c-grid4 { display: grid; grid-template-columns: repeat(4, minmax(0px, 1fr)); gap: clamp(16px, 2vw, 28px); }
+.c-acard { display: flex; flex-direction: column; overflow: hidden; border-radius: 16px; background: rgb(255, 255, 255); box-shadow: rgb(238, 240, 241) 0px 0px 0px 1px, rgba(57, 86, 116, 0.08) 0px 4px 14px; }
+.c-acard .c-img { border-radius: 0px; aspect-ratio: 16 / 10; }
+.c-acard-b { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; padding: clamp(20px, 2vw, 28px); flex: 1 1 0%; }
+.c-acard-b h3 { margin: 0px; }
+.c-acard-b .b-tlink { margin-top: auto; padding-top: 4px; }
+.c-pg { display: flex; align-items: center; justify-content: center; gap: 8px; margin-top: clamp(32px, 4vw, 56px); }
+.c-pg-m { display: none; }
+.c-pt { font: 700 16px / 1 Omnes, system-ui, sans-serif; color: rgb(80, 86, 91); padding: 0px 8px; }
+.c-person { display: flex; flex-direction: column; gap: 12px; }
+.c-person .c-img { aspect-ratio: 1 / 1; }
+.c-person h3 { margin: 4px 0px 0px; }
+.c-role { font: 400 15px / 1.35 Runda, system-ui, sans-serif; color: rgb(80, 86, 91); }
+.c-bio { display: flex; gap: clamp(20px, 3vw, 32px); padding: clamp(24px, 3vw, 36px); border-radius: 36px; background: rgb(213, 236, 231); align-items: flex-start; }
+.c-bio-b { display: flex; flex-direction: column; gap: 10px; align-items: flex-start; }
+.c-bio h3 { margin: 0px; }
+.c-dest { display: flex; flex-direction: column; overflow: hidden; border-radius: 36px; background: rgb(255, 255, 255); box-shadow: rgb(238, 240, 241) 0px 0px 0px 1px, rgba(57, 86, 116, 0.08) 0px 4px 14px; }
+.c-dest .c-img { border-radius: 0px; aspect-ratio: 4 / 3; }
+.c-dest-b { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; padding: clamp(20px, 2.2vw, 32px); flex: 1 1 0%; }
+.c-dest-b h3 { margin: 0px; font: 700 clamp(22px, 2vw, 28px) / 1.15 Omnes, system-ui, sans-serif; color: rgb(57, 86, 116); }
+.c-dest-b .b-tlink { margin-top: auto; padding-top: 6px; }
+.c-guide { position: relative; display: flex; gap: 24px; align-items: center; justify-content: space-between; padding: clamp(24px, 3vw, 40px); border-radius: 36px; background: rgb(28, 103, 88); color: rgb(255, 255, 255); }
+.c-guide-b { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
+.c-guide h3 { margin: 0px; font: 700 clamp(22px, 2vw, 30px) / 1.15 Omnes, system-ui, sans-serif; color: rgb(255, 255, 255); }
+.c-guide p { margin: 0px; font: 400 clamp(15px, 1.15vw, 17px) / 1.5 Runda, system-ui, sans-serif; color: rgb(255, 255, 255); }
+.c-guide .c-eb { font: 700 13px / 1.2 Omnes, system-ui, sans-serif; letter-spacing: 0.12em; text-transform: uppercase; color: rgb(254, 227, 119); }
+.c-cover { flex: 0 0 auto; width: 112px; aspect-ratio: 3 / 4; border-radius: 12px; display: grid; place-items: center; background: rgba(255, 255, 255, 0.85); color: rgb(28, 103, 88); font: 400 14px / 1 Runda, system-ui, sans-serif; }
+.c-tcard { display: flex; flex-direction: column; gap: 16px; padding: clamp(24px, 2.5vw, 36px); border-radius: 36px; background: rgb(254, 248, 236); }
+.c-tcard blockquote { margin: 0px; font: 400 clamp(17px, 1.4vw, 20px) / 1.4 Runda, system-ui, sans-serif; color: rgb(0, 0, 0); }
+.c-who { display: flex; align-items: center; gap: 12px; margin-top: auto; }
+.c-who b { display: block; font: 700 16px / 1.2 Omnes, system-ui, sans-serif; color: rgb(57, 86, 116); }
+.c-who span { font: 400 14px / 1.3 Runda, system-ui, sans-serif; color: rgb(80, 86, 91); }
+@media (max-width: 700px) {
+  .c-narrow, .c-in { max-width: none; }
+  .c-vtwo { grid-template-columns: minmax(0px, 1fr); }
+  .c-tablist { flex-wrap: nowrap; overflow-x: auto; margin-inline: -24px; padding: 2px 24px 6px; }
+  .c-grid3 { grid-template-columns: minmax(0px, 1fr); }
+  .c-filters { gap: 8px; }
+  .c-filters .b-btn { min-height: 36px; padding: 0px 16px; font-size: 15px; }
+  .c-grid4 { grid-template-columns: repeat(2, minmax(0px, 1fr)); }
+  .c-pg-d { display: none; }
+  .c-pg-m { display: flex; }
+  .c-bio { flex-direction: column; border-radius: 20px; }
+  .c-dest, .c-tcard, .c-guide { border-radius: 20px; }
+  .c-guide { flex-direction: column-reverse; align-items: flex-start; }
+  .c-img { border-radius: 12px; }
+  .c-play { width: 56px; height: 56px; }
+  .c-play svg { width: 22px; height: 22px; }
+  .c-qm { font-size: 72px; height: 30px; }
+}
+.nv { position: relative; background: rgb(255, 255, 255); color: rgb(57, 86, 116); box-shadow: rgba(57, 86, 116, 0.1) 0px 2px 10px; }
+.nv-bar { display: flex; align-items: center; justify-content: space-between; gap: clamp(12px, 1.4vw, 24px); height: 72px; padding: 0px clamp(20px, 3vw, 56px); }
+.nv-logo { display: block; height: clamp(32px, 2.9vw, 42px); width: auto; flex: 0 0 auto; }
+.nv-brand { display: inline-flex; flex-direction: column; gap: 3px; flex: 0 0 auto; }
+.nv-tag { font: 400 clamp(7px, 0.6vw, 9px) / 1 Runda, system-ui, sans-serif; color: rgb(46, 161, 139); white-space: nowrap; }
+.nv-logo .lg1 { fill: rgb(80, 86, 91); }
+.nv-logo .lg2 { fill: rgb(43, 156, 182); }
+.nv-logo .lg3 { fill: rgb(45, 160, 138); }
+.nv-links { display: flex; align-items: center; gap: clamp(10px, 1.3vw, 22px); list-style: none; margin: 0px; padding: 0px; }
+.nv-links a { display: inline-flex; align-items: center; gap: 4px; font: 400 clamp(13px, 1vw, 15px) / 1 Runda, system-ui, sans-serif; color: rgb(80, 86, 91); white-space: nowrap; padding: 8px 0px; border-bottom: 3px solid transparent; }
+.nv-links a.on { border-bottom-color: rgb(46, 161, 139); }
+.nv-chev, .nv-ic { width: 16px; height: 16px; flex: 0 0 auto; fill: none; stroke: currentcolor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.nv-ic { width: 24px; height: 24px; }
+.nv-links a.on .nv-chev { transform: rotate(180deg); }
+.nv-right { display: flex; align-items: center; gap: clamp(8px, 1vw, 16px); flex: 0 0 auto; white-space: nowrap; }
+.nv-cur { display: inline-flex; align-items: center; gap: 8px; font: 400 14px / 1 Runda, system-ui, sans-serif; color: rgb(80, 86, 91); }
+.nv-flag { width: 20px; height: 20px; border-radius: 50%; background: rgb(213, 236, 231); display: inline-block; }
+.nv-btnic { display: inline-grid; place-items: center; width: 34px; height: 34px; color: rgb(57, 86, 116); }
+.nv-m { display: none; }
+@media (max-width: 1100px) {
+  .nv-cur { display: none; }
+}
+@media (max-width: 700px) {
+  .nv-d { display: none !important; }
+  .nv-m { display: flex; }
+  .nv-bar { height: 64px; padding: 0px 16px; }
+  .nv-logo { height: 34px; }
+}
+.vh { position: relative; min-height: 820px; display: flex; align-items: flex-end; overflow: hidden; border-radius: 0px 0px 48px 48px; background: rgb(28, 103, 88); color: rgb(255, 255, 255); }
+.vh-scrim { position: absolute; inset: 0px; background: linear-gradient(to top, rgba(10, 40, 34, 0.88) 0%, rgba(10, 40, 34, 0.35) 45%, rgba(10, 40, 34, 0) 70%); pointer-events: none; }
+.vh-in { position: relative; width: 100%; max-width: 1448px; margin: 0px auto; padding: 0px clamp(24px, 8vw, 236px) 72px; box-sizing: content-box; display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 32px 64px; }
+.vh h1 { margin: 0px; font: 900 clamp(48px, 7vw, 112px) / 0.95 Omnes, system-ui, sans-serif; max-width: 9em; }
+@media (max-width: 700px) {
+  .vh { min-height: 640px; border-radius: 0px 0px 24px 24px; }
+  .vh-in { padding: 0px 24px 40px; }
+  .vh-video { object-position: right center; }
+}
+.gx-top { display: grid; grid-template-columns: minmax(0px, 1.05fr) minmax(0px, 1fr); gap: 48px clamp(48px, 6vw, 112px); align-items: center; }
+.gx-ph { display: grid; place-items: center; width: 100%; aspect-ratio: 1 / 1; border-radius: 36px; background: rgb(36, 56, 77); }
+.gx-wcover { display: grid; place-items: center; width: 44%; aspect-ratio: 888 / 1270; border-radius: 12px; background: rgb(43, 156, 182); color: rgb(255, 255, 255); font: 700 18px / 1.3 Omnes, system-ui, sans-serif; text-align: center; padding: 12px; box-shadow: rgba(0, 0, 0, 0.35) 0px 16px 36px; }
+.gx-side { display: flex; flex-direction: column; align-items: flex-start; gap: 16px; max-width: 620px; }
+.gx-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px 32px; margin-bottom: clamp(24px, 2.4vw, 36px); }
+.gx-row { display: grid; grid-template-columns: repeat(4, minmax(0px, 1fr)); gap: 26px; }
+.gx-card { display: flex; flex-direction: column; gap: 16px; }
+.gx-cover { display: block; width: 100%; aspect-ratio: 888 / 1270; object-fit: cover; border-radius: 20px; box-shadow: rgba(57, 86, 116, 0.18) 0px 14px 32px; }
+.gx-b { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; flex: 1 1 0%; }
+.gx-b h3 { font: 700 clamp(22px, 1.8vw, 28px) / 1.15 Omnes, system-ui, sans-serif; color: rgb(28, 103, 88); }
+.gx-b p { font: 400 clamp(16px, 1.2vw, 18px) / 1.4 Runda, system-ui, sans-serif; color: rgb(57, 86, 116); margin-bottom: 12px; }
+.gx-b .b-tlink { font-size: 18px; }
+@media (max-width: 1100px) {
+  .gx-top { grid-template-columns: minmax(0px, 1fr); }
+  .gx-row { grid-template-columns: repeat(2, minmax(0px, 1fr)); }
+}
+@media (max-width: 700px) {
+  .gx-ph { border-radius: 20px; }
+  .gx-cover { border-radius: 12px; }
+}
+.ds-track { display: grid; grid-auto-flow: column; grid-auto-columns: clamp(260px, 19vw, 330px); gap: 26px; overflow-x: auto; padding: 6px 6px 24px; scroll-snap-type: x mandatory; margin: 0px -6px; scrollbar-width: none; }
+.ds-track::-webkit-scrollbar { display: none; }
+.ds-card { scroll-snap-align: start; display: flex; flex-direction: column; overflow: hidden; border-radius: 28px; background: rgb(255, 255, 255); box-shadow: rgb(227, 236, 234) 0px 0px 0px 1px, rgba(57, 86, 116, 0.08) 0px 6px 18px; }
+.ds-img { position: relative; aspect-ratio: 1 / 1; display: grid; place-items: center; background: rgb(232, 234, 235); color: rgb(122, 132, 140); font: 400 15px / 1.3 Runda, system-ui, sans-serif; }
+.ds-tag { display: inline-flex; align-items: center; gap: 6px; height: 28px; padding: 0px 12px; border-radius: 999px; background: rgb(255, 255, 255); color: rgb(0, 0, 0); font: 400 13px / 1 Runda, system-ui, sans-serif; }
+.ds-tag::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: rgb(247, 99, 134); }
+.ds-b { display: flex; flex-direction: column; gap: 8px; padding: 22px 24px 24px; flex: 1 1 0%; }
+.ds-b h3 { font: 900 clamp(26px, 2vw, 32px) / 1 Omnes, system-ui, sans-serif; color: rgb(28, 103, 88); }
+.ds-b p { font: 400 16px / 1.45 Runda, system-ui, sans-serif; color: rgb(80, 86, 91); }
+.ds-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 12px; margin-top: auto; padding-top: 12px; border-top: 1px solid rgb(238, 240, 241); }
+.ds-pay { font: 700 15px / 1.2 Omnes, system-ui, sans-serif; color: rgb(28, 103, 88); }
+.ds-pay span { display: block; font: 400 13px / 1.2 Runda, system-ui, sans-serif; color: rgb(122, 132, 140); }
+@media (max-width: 700px) {
+  .ds-track { grid-auto-columns: 80%; gap: 16px; }
+  .ds-ctrl { display: none !important; }
+}
+.cu { display: grid; grid-template-columns: minmax(0px, 1.1fr) minmax(0px, 1fr); gap: 48px 96px; align-items: center; }
+.cu-mosaic { display: grid; grid-template-columns: 1.2fr 1fr; grid-template-rows: 260px 260px; gap: 20px; }
+.cu-ph { display: grid; place-items: center; border-radius: 28px; background: rgb(232, 234, 235); color: rgb(122, 132, 140); font: 400 15px / 1.3 Runda, system-ui, sans-serif; text-align: center; padding: 12px; }
+.cu-pts { display: flex; flex-direction: column; gap: 20px; margin-top: 8px; }
+.cu-pts li { display: flex; gap: 18px; align-items: flex-start; }
+.cu-pts h3 { font: 700 clamp(20px, 1.6vw, 24px) / 1.2 Omnes, system-ui, sans-serif; color: rgb(28, 103, 88); margin-bottom: 4px; }
+@media (max-width: 1000px) {
+  .cu { grid-template-columns: minmax(0px, 1fr); }
+}
+@media (max-width: 700px) {
+  .cu-mosaic { grid-template-rows: 180px 180px; gap: 12px; }
+  .cu-ph { border-radius: 20px; }
+}
+.sl-head { display: flex; flex-direction: column; align-items: center; gap: 20px; text-align: center; max-width: 960px; margin: 0px auto 40px; }
+.sl-tabs { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; margin-bottom: 40px; }
+.sl-tabs button { border: 0px; cursor: pointer; min-height: 44px; padding: 0px 22px; border-radius: 999px; font: 700 17px / 1 Omnes, system-ui, sans-serif; background: transparent; color: rgb(255, 255, 255); box-shadow: rgba(255, 255, 255, 0.7) 0px 0px 0px 2px inset; }
+.sl-tabs button.on { background: rgb(251, 193, 74); color: rgb(28, 103, 88); box-shadow: none; }
+.sl-view { --h: 800px; position: relative; height: var(--h); overflow: hidden; }
+.sl-track { position: absolute; left: 50%; top: 0px; display: flex; gap: 32px; transform: translateX(-50%); }
+.sl-card { --w: min(1448px,calc(100vw - 2 * clamp(24px,8vw,236px))); flex: 0 0 auto; width: var(--w); height: var(--h); display: grid; grid-template-columns: minmax(0px, 1.35fr) minmax(0px, 1fr); overflow: hidden; border-radius: 36px; transition: opacity 0.4s, transform 0.4s; cursor: pointer; }
+.sl-card.side { opacity: 0.45; transform: scale(0.92); }
+.sl-card.side:hover { opacity: 0.7; }
+.sl-pic { display: grid; place-items: center; background: rgb(232, 234, 235); color: rgb(122, 132, 140); font: 400 16px / 1.3 Runda, system-ui, sans-serif; }
+.sl-info { display: flex; flex-direction: column; align-items: flex-start; gap: 20px; padding: clamp(28px, 3vw, 48px); background: rgb(255, 255, 255); color: rgb(28, 103, 88); }
+.sl-info.light { color: rgb(28, 103, 88); }
+.sl-eb { font: 700 14px / 1.2 Omnes, system-ui, sans-serif; letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: -10px; opacity: 0.9; }
+.sl-info h3 { font: 900 clamp(36px, 3.4vw, 60px) / 1 Omnes, system-ui, sans-serif; color: inherit; }
+.sl-range b { display: block; font: 900 clamp(30px, 2.4vw, 40px) / 1 Omnes, system-ui, sans-serif; white-space: nowrap; }
+.sl-range span { font: 400 17px / 1.3 Runda, system-ui, sans-serif; }
+.sl-life { display: flex; flex-wrap: wrap; gap: 8px; }
+.sl-life span { display: inline-flex; align-items: center; height: 34px; padding: 0px 14px; border-radius: 999px; background: rgb(255, 255, 255); color: rgb(28, 103, 88); font: 700 14px / 1 Omnes, system-ui, sans-serif; }
+.sl-top { display: flex; flex-direction: column; gap: 6px; width: 100%; }
+.sl-top li { display: flex; justify-content: space-between; gap: 12px; padding-bottom: 6px; border-bottom: 1px solid rgb(213, 236, 231); color: rgb(80, 86, 91); font: 400 clamp(17px, 1.4vw, 20px) / 1.3 Runda, system-ui, sans-serif; }
+.sl-info.light .sl-top li { border-color: rgba(28, 103, 88, 0.25); }
+.sl-top b { font: 700 clamp(17px, 1.4vw, 20px) / 1.3 Omnes, system-ui, sans-serif; }
+.sl-hl { display: flex; flex-direction: column; gap: 14px; width: 100%; }
+.sl-hl li { display: flex; gap: 14px; align-items: flex-start; }
+.sl-ic { flex: 0 0 auto; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; background: rgb(213, 236, 231); color: rgb(28, 103, 88); }
+.sl-ic svg { width: 24px; height: 24px; fill: none; stroke: currentcolor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.sl-hl b { display: block; font: 700 clamp(18px, 1.5vw, 22px) / 1.2 Omnes, system-ui, sans-serif; }
+.sl-hl p { font: 400 clamp(17px, 1.4vw, 20px) / 1.35 Runda, system-ui, sans-serif; margin-top: 2px; color: rgb(80, 86, 91); }
+.sl-nav { display: flex; justify-content: center; gap: 12px; margin-top: 28px; }
+.sl-nav button { border: 0px; cursor: pointer; }
+@media (max-width: 700px) {
+  .sl-view { --h: 700px; }
+  .sl-card { --w: 84vw; grid-template-columns: minmax(0px, 1fr); grid-template-rows: 170px auto; border-radius: 20px; }
+  .sl-info { gap: 14px; padding: 20px; }
+  .sl-info h3 { font-size: 30px; }
+  .sl-range b { font-size: 26px; }
+  .sl-range span { font-size: 15px; }
+  .sl-top { gap: 4px; }
+  .sl-top li, .sl-top b { font-size: 15px; }
+  .sl-top li { padding-bottom: 4px; }
+  .sl-hl { gap: 10px; }
+  .sl-hl li { gap: 10px; }
+  .sl-ic { width: 34px; height: 34px; }
+  .sl-ic svg { width: 18px; height: 18px; }
+  .sl-hl b { font-size: 16px; }
+  .sl-hl p { font-size: 15px; }
+  .sl-info .b-btn { font-size: 16px; min-height: 44px; padding: 0px 18px; }
+  .sl-track { gap: 12px; }
+  .sl-tabs { justify-content: flex-start; flex-wrap: nowrap; overflow-x: auto; padding-bottom: 4px; }
+  .sl-tabs button { flex: 0 0 auto; }
+}
+.b-scroll > figure { position: relative; overflow: hidden; border-radius: 36px; }
+.b-scroll > figure > .b-ph { border-radius: 0px; height: 100%; }
+.b-scroll > figure figcaption { position: absolute; left: 0px; right: 0px; bottom: 0px; display: flex; flex-direction: column; gap: 2px; padding: 56px 20px 20px; text-align: left; color: rgb(255, 255, 255); background: linear-gradient(to top, rgba(40, 40, 40, 0.85), rgba(40, 40, 40, 0)); font: 400 clamp(15px, 1.3vw, 18px) / 1.25 Runda, system-ui, sans-serif; }
+.b-scroll > figure figcaption strong { font: 700 clamp(18px, 1.6vw, 24px) / 1.2 Omnes, system-ui, sans-serif; }
+@media (max-width: 700px) {
+  .b-scroll > figure { border-radius: 20px; }
+}
+summary::-webkit-details-marker { display: none; }
+details[open] summary svg { transform: rotate(180deg); }
+.fq summary { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: clamp(18px, 2vw, 26px) clamp(20px, 2vw, 32px); cursor: pointer; list-style: none; font: 500 clamp(18px, 1.7vw, 24px) / 1.25 Runda, system-ui, sans-serif; }
+.fq summary svg { width: 28px; height: 28px; flex: 0 0 auto; fill: none; stroke: rgb(28, 103, 88); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+.fq details { border-radius: 12px; background: rgb(244, 250, 249); }
+.fq details p { padding: 0px clamp(20px, 2vw, 32px) clamp(18px, 2vw, 26px); }
+@media (min-width: 701px) {
+  .cta-row { flex-wrap: nowrap !important; flex-direction: row-reverse; }
+  .cta-text { flex: 2 1 0px !important; }
+  .cta-img { flex: 1 1 0px !important; }
+}
+@font-face { font-family: Omnes; font-weight: 400; src: url("../assets/fonts/Omnes-Regular.woff2") format("woff2"); }
+@font-face { font-family: Omnes; font-weight: 700; src: url("../assets/fonts/Omnes-Bold.woff2") format("woff2"); }
+@font-face { font-family: Omnes; font-weight: 900; src: url("../assets/fonts/Omnes-Black.woff2") format("woff2"); }
+@font-face { font-family: Runda; font-weight: 400; src: url("../assets/fonts/Runda-Regular.woff2") format("woff2"); }
+body { margin: 0px; background: rgb(255, 255, 255); }
+.ft { --fh: clamp(18px,1.4vw,24px); --fl: clamp(15px,1.2vw,20px); --fp: clamp(20px,1.65vw,30px); --fs: clamp(26px,2.2vw,40px); --fi: clamp(26px,2vw,32px); --fy: clamp(15px,1.25vw,18px); --logo: clamp(64px,5.6vw,96px); --cg: clamp(32px,2.8vw,64px); --c1: clamp(260px,21vw,380px); --pt: clamp(48px,4.2vw,80px); background: rgb(28, 103, 88); color: rgb(255, 255, 255); font-family: Runda, system-ui, sans-serif; }
+.ft *, .ft ::before, .ft ::after { box-sizing: border-box; }
+.ft h3, .ft p, .ft ul { margin: 0px; }
+.ft ul { padding: 0px; list-style: none; }
+.ft a { color: inherit; text-decoration: none; }
+.ft a:hover { text-decoration: underline; }
+.ft a:focus-visible { outline: rgb(254, 227, 119) solid 3px; outline-offset: 3px; }
+.ft-wrap { padding: var(--pt) clamp(24px,8vw,236px) clamp(28px,2.8vw,40px); }
+.ft-in { max-width: 1448px; margin: 0px auto; }
+.ft-top { display: flex; flex-wrap: wrap; gap: 48px var(--cg); justify-content: space-between; }
+.ft-c1 { flex: 1 1 var(--c1); max-width: 460px; }
+.ft-col { flex: 0 0 auto; }
+.ft-logo { display: block; height: var(--logo); width: auto; }
+.ft-logo .lg1 { fill: rgb(255, 255, 255); }
+.ft-logo .lg2 { fill: rgb(43, 156, 182); }
+.ft-logo .lg3 { fill: rgb(45, 160, 138); }
+.ft-tag { max-width: 355px; font: 700 var(--fh)/1.25 'Omnes',system-ui,sans-serif; margin-top: clamp(24px, 2.5vw, 36px) !important; }
+.ft-stars { margin-top: clamp(32px, 3.9vw, 56px); color: rgb(251, 193, 74); font-size: var(--fs); line-height: 1; letter-spacing: 5px; }
+.ft-h { font: 700 var(--fh)/1.25 'Omnes',system-ui,sans-serif; margin-bottom: clamp(16px, 1.7vw, 24px) !important; }
+.ft-l { display: flex; flex-direction: column; gap: clamp(8px, 0.85vw, 12px); font: 400 var(--fl)/1.25 'Runda',system-ui,sans-serif; }
+.ft-ph { font: 400 var(--fp)/1.25 'Runda',system-ui,sans-serif; margin-bottom: clamp(10px, 1.1vw, 16px) !important; }
+.ft-soc { display: flex; gap: clamp(12px, 1.25vw, 18px); color: rgb(46, 161, 139); }
+.ft-ac { position: relative; }
+.ft-chk { position: absolute; opacity: 0; width: 1px; height: 1px; margin: 0px; pointer-events: none; }
+.ft-sum { display: block; }
+.ft-chev { display: none; }
+.ft-ic { display: block; width: var(--fi); height: var(--fi); }
+.ft-acc { margin-top: clamp(40px, 4.4vw, 64px); padding: clamp(24px, 2.5vw, 36px) 0px; border-top: 1px solid rgba(255, 255, 255, 0.3); border-bottom: 1px solid rgba(255, 255, 255, 0.3); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px clamp(20px, 2.2vw, 32px); }
+.ft-l1 { font: 400 var(--fl)/1.25 'Runda',system-ui,sans-serif; }
+.ft-legal { margin-top: clamp(20px, 2.2vw, 32px); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px 40px; font: 400 var(--fy)/1.25 'Runda',system-ui,sans-serif; color: rgb(213, 236, 231); }
+@media (max-width: 700px) {
+  .ft { --fh: 24px; --fl: 20px; --fp: 30px; --fs: 40px; --fi: 32px; --fy: 18px; --logo: 96px; --cg: 64px; --c1: 380px; --pt: 80px; }
+  .ft-wrap { padding: 80px 24px 40px; }
+  .ft-tag { margin-top: 36px !important; }
+  .ft-stars { margin-top: 56px; }
+  .ft-h { margin-bottom: 24px !important; }
+  .ft-l { gap: 12px; }
+  .ft-ph { margin-bottom: 16px !important; }
+  .ft-soc { gap: 18px; }
+  .ft-acc { margin-top: 64px; padding: 36px 0px; gap: 32px; }
+  .ft-legal { margin-top: 32px; }
+  .ft-top { gap: 0px; }
+  .ft-c1 { flex: 1 1 100%; max-width: none; margin-bottom: 40px; }
+  .ft-ac { flex: 1 1 100%; border-bottom: 1px solid rgba(255, 255, 255, 0.3); }
+  .ft-c1 + .ft-ac { border-top: 1px solid rgba(255, 255, 255, 0.3); }
+  .ft-sum { display: flex; align-items: center; justify-content: space-between; padding: 20px 0px; cursor: pointer; margin: 0px !important; }
+  .ft-chev { display: block; width: 10px; height: 10px; margin-right: 6px; border-right: 2px solid rgb(255, 255, 255); border-bottom: 2px solid rgb(255, 255, 255); transform: rotate(45deg) translateY(-3px); transition: transform 0.2s; }
+  .ft-chk:checked + .ft-sum .ft-chev { transform: rotate(-135deg) translateY(-3px); }
+  .ft-chk:focus-visible + .ft-sum { outline: rgb(254, 227, 119) solid 3px; outline-offset: 2px; }
+  .ft-body { display: none; }
+  .ft-chk:checked ~ .ft-body { display: flex; padding-bottom: 24px; }
+  .ft-contact { flex: 1 1 100%; margin-top: 40px; }
+  .ft-legal { color: rgb(46, 161, 139); }
+}
+body:not([data-dc-editor-overlay-hidden]) [data-dc-editor-hover][data-dc-editor-hover-stroke]:not([data-dc-editor-selected]) { filter: drop-shadow(0 0 calc(1*var(--dc-chrome-unit,1px)) color-mix(in srgb,#2a78d6 90%,transparent)) drop-shadow(0 0 calc(2*var(--dc-chrome-unit,1px)) color-mix(in srgb,#2a78d6 55%,transparent)) !important; }
+body:not([data-dc-editor-overlay-hidden]):not([data-dc-editor-proxy="copy"]) [data-dc-editor-dragging], body:not([data-dc-editor-overlay-hidden]):not([data-dc-editor-proxy]) [data-dc-dragging], body[data-dc-editor-brk]:not([data-dc-editor-overlay-hidden]) [data-dc-drag-follower] { opacity: 0.55 !important; }
+:is(body:not([data-dc-editor-overlay-hidden]):not([data-dc-editor-proxy="copy"]) [data-dc-editor-dragging], body:not([data-dc-editor-overlay-hidden]):not([data-dc-editor-proxy]) [data-dc-dragging], body[data-dc-editor-brk]:not([data-dc-editor-overlay-hidden]) [data-dc-drag-follower]):where(:not([style*="outline-offset"])) { outline: calc(2*var(--dc-chrome-unit,1px)) solid #2a78d6 !important; outline-offset: calc(-1*var(--dc-chrome-unit,1px)) !important; }
+body[data-dc-editor-proxy="move"]:not([data-dc-editor-overlay-hidden]) [data-dc-editor-dragging], body[data-dc-editor-proxy="move"]:not([data-dc-editor-overlay-hidden]) [data-dc-dragging], body[data-dc-editor-proxy="move"]:not([data-dc-editor-overlay-hidden]) [data-dc-editor-dragging] > *, body[data-dc-editor-proxy="move"]:not([data-dc-editor-overlay-hidden]) [data-dc-dragging] > * { opacity: 0 !important; outline: none !important; }
+[data-dc-editor-drag-proxy], [data-dc-editor-drag-proxy] * { pointer-events: none !important; }
+body[data-dc-editor-no-anchor], body[data-dc-editor-no-anchor] * { overflow-anchor: none !important; }
+body[data-dc-editor-on]:not([data-dc-editor-tool="interact"]) * { cursor: default !important; user-select: none !important; }
+body[data-dc-editor-on]:not([data-dc-editor-tool="interact"]) :not([data-dc-editor-overlay-root]):not([data-dc-editor-overlay-root] *) { pointer-events: auto !important; transition: none !important; animation: auto ease 0s 1 normal none running none !important; }
+body[data-dc-editor-on][data-dc-editor-brk]:not([data-dc-editor-overlay-hidden]) [data-dc-editor-dragging]:not([data-dc-editor-overlay-root]) :not([data-dc-editor-overlay-root]), body[data-dc-editor-on][data-dc-editor-brk]:not([data-dc-editor-overlay-hidden]) [data-dc-dragging]:not([data-dc-editor-overlay-root]) :not([data-dc-editor-overlay-root]), body[data-dc-editor-on][data-dc-editor-brk]:not([data-dc-editor-overlay-hidden]) [data-dc-drag-follower]:not([data-dc-editor-overlay-root]), body[data-dc-editor-on][data-dc-editor-brk]:not([data-dc-editor-overlay-hidden]) [data-dc-drag-follower]:not([data-dc-editor-overlay-root]) :not([data-dc-editor-overlay-root]), body[data-dc-editor-move][data-dc-editor-brk]:not([data-dc-editor-overlay-hidden]) [data-dc-editor-dragging]:not([data-dc-editor-overlay-root]) :not([data-dc-editor-overlay-root]), body[data-dc-editor-move][data-dc-editor-brk]:not([data-dc-editor-overlay-hidden]) [data-dc-dragging]:not([data-dc-editor-overlay-root]) :not([data-dc-editor-overlay-root]), body[data-dc-editor-move][data-dc-editor-brk]:not([data-dc-editor-overlay-hidden]) [data-dc-drag-follower]:not([data-dc-editor-overlay-root]), body[data-dc-editor-move][data-dc-editor-brk]:not([data-dc-editor-overlay-hidden]) [data-dc-drag-follower]:not([data-dc-editor-overlay-root]) :not([data-dc-editor-overlay-root]) { pointer-events: none !important; }
+body[data-dc-editor-move] :not([data-dc-editor-overlay-root]):not([data-dc-editor-overlay-root] *) { pointer-events: auto !important; transition: none !important; animation-duration: 0s !important; animation-delay: 0s !important; }
+img[data-tool-layer]:not(#dc-no-such-id) { pointer-events: none !important; }
+body[data-dc-editor-on] :is([data-dc-editor-clear], [data-dc-editor-clear] :not(svg *)):not(#dc-no-such-id) { pointer-events: none !important; }
+body[data-dc-editor-on][data-dc-editor-tool="rect"] *, body[data-dc-editor-on][data-dc-editor-tool="frame"] *, body[data-dc-editor-on][data-dc-editor-tool="grid"] *, body[data-dc-editor-on][data-dc-editor-tool="table"] *, body[data-dc-editor-on][data-dc-editor-tool="oval"] *, body[data-dc-editor-on][data-dc-editor-tool="arrow"] *, body[data-dc-editor-on][data-dc-editor-tool="line"] * { cursor: crosshair !important; }
+body[data-dc-editor-on][data-dc-editor-tool="text"] * { cursor: text !important; }
+body[data-dc-editor-on][data-dc-editor-tool="draw"] * { cursor: url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%2216%22%20height=%2216%22%20viewBox=%220%200%2016%2016%22%3E%3Cpath%20d=%22M2%2014l1-4%208-8a2.1%202.1%200%200%201%203%203l-8%208-4%201z%22%20fill=%22%23333%22%20stroke=%22%23fff%22%20stroke-width=%221%22/%3E%3C/svg%3E") 1 15, crosshair !important; }
+body[data-dc-editor-on] [data-dc-editor-editing][contenteditable], body[data-dc-editor-on] [data-dc-editor-editing][contenteditable] *, body[data-dc-editor-on] [data-dc-editor-svg-editing] { cursor: text !important; }
+@supports (-webkit-touch-callout:none) {
+  body[data-dc-editor-on]:not([data-dc-editor-tool="interact"]) * { user-select: none !important; }
+  body[data-dc-editor-on] [data-dc-editor-editing], body[data-dc-editor-on] [data-dc-editor-editing] * { user-select: text !important; }
+}
+body[data-dc-editor-on] [data-dc-editor-editing]:not(:focus)::selection, body[data-dc-editor-on] [data-dc-editor-editing]:not(:focus) ::selection { background-color: rgba(103, 165, 233, 0.5); }
+body[data-dc-editor-on] [data-dc-editor-editing="import"] { outline: none !important; }
+body[data-dc-editor-table] :is(td, th)[data-dc-editor-editing] { outline: none !important; }
+@media screen {
+  html:not([data-dc-canvas]):has(body[data-dc-editor-on]:not([data-dc-capturing]) .sc-host) { background: var(--dc-editor-backdrop,#ededeb); }
+  html:not([data-dc-canvas]) body[data-dc-editor-on]:not([data-dc-capturing]):has(.sc-host) { background: var(--dc-editor-backdrop,#ededeb); }
+}
+html:not([data-dc-canvas]) body[data-dc-editor-on] .sc-host:not(.sc-host .sc-host) { min-height: calc(100vh - var(--dc-editor-host-vpad,0px)); }
+@media screen {
+  html:not([data-dc-canvas]) body[data-dc-editor-on]:not([data-dc-capturing]) .sc-host:not(.sc-host .sc-host) { background: var(--dc-editor-host-bg,#fff); }
+}
+html[data-dc-frameless], html[data-dc-frameless] body[data-dc-editor-on], html[data-dc-frameless] body[data-dc-editor-on] .sc-host:not(.sc-host .sc-host) { background: transparent !important; min-height: 0px !important; }
+html:has(body[data-dc-capturing]), body[data-dc-capturing] { transition: none !important; }
+html[data-dc-canvas] { overflow: hidden; }
+html[data-dc-canvas] body[data-dc-editor-on] .sc-host:not(.sc-host .sc-host)::before { content: ""; position: absolute; left: -100000px; top: -100000px; width: 200000px; height: 200000px; pointer-events: none; background: repeating-linear-gradient(45deg,var(--dc-editor-hatch-ink,rgba(0,0,0,.05)) 0 8px,transparent 8px 16px); clip-path: polygon(0px 0px, 100% 0px, 100% 50%, 50% 50%, 50% 100%, 0px 100%); }
+</style>
+</head>
+<body>
+
+<div id="dc-root"><div class="sc-host" data-sc-name="Main-V2-Mobile"><div class="sc-host" data-sc-name="Main-V2" data-dc-tpl="0"><main data-dc-tpl="0"><div class="sc-host" data-sc-name="Nav" data-dc-tpl="1"><header data-dc-tpl="2" class="b nv"><div data-dc-tpl="3" class="nv-bar nv-d"><a data-dc-tpl="4" href="#" class="nv-brand" aria-label="The TEFL Org home"><svg data-dc-tpl="5" class="nv-logo" viewBox="0 0 1000 306" role="img" aria-label="The TEFL Org"><path data-dc-tpl="6" class="lg2" d="M382.95,60.07c-4.16-3.89-6.94-9.72-6.94-18.04,0-16.1,10.55-31.65,32.76-31.65,6.1,0,12.49,1.11,18.32,3.89,5.83,2.5,11.38,6.11,16.1,11.38,3.05-9.16,10.55-15.27,20.26-15.27,5,0,10.27,1.67,14.44,5.28,4.16,3.61,6.94,9.44,6.94,18.04,0,16.93-11.1,31.65-32.76,31.65-6.94,0-13.6-1.67-19.43-4.44-5.83-2.5-10.83-6.38-14.99-10.83-3.33,8.6-10.27,15.27-20.27,15.27-5,0-10.27-1.67-14.43-5.28Z"></path><path data-dc-tpl="7" class="lg1" d="M52.74,142.58h-21.37c-20.54,0-31.37-10.27-31.37-29.7v-.83c0-18.6,10.83-28.04,31.37-28.04h109.65c21.1,0,31.37,9.44,31.37,28.04v.83c0,19.43-10.27,29.7-31.37,29.7h-20.27v91.05c0,20.54-10.83,31.37-30.26,31.37h-9.72c-18.6,0-28.04-10.83-28.04-31.37v-91.05Z"></path><path data-dc-tpl="8" class="lg1" d="M183.49,226.41v-104.65c0-24.98,11.94-37.75,34.42-37.75h91.61c21.66,0,31.37,8.05,31.37,25.82v1.39c0,18.6-9.72,25.54-31.37,25.54h-58.02v11.93h34.15c22.48,0,31.37,6.66,31.37,23.04v.83c0,17.49-9.16,24.71-31.37,24.71h-34.15v14.16h59.13c21.65,0,31.37,6.38,31.37,23.87v1.39c0,18.6-9.72,26.93-31.37,26.93h-92.72c-22.48,0-34.42-12.22-34.42-37.2Z"></path><path data-dc-tpl="9" class="lg1" d="M355.88,121.76c0-24.98,11.94-37.75,34.42-37.75h83.28c21.65,0,31.37,8.05,31.37,25.82v1.39c0,18.6-9.72,26.93-31.37,26.93h-51.08v18.88h32.75c22.49,0,31.37,8.05,31.37,24.43v.83c0,17.49-9.16,26.1-31.37,26.1h-29.98v24.98c0,20.54-10.27,31.37-29.7,31.37h-11.1c-18.6,0-28.59-14.99-28.59-39.98v-102.99Z"></path><path data-dc-tpl="10" class="lg1" d="M518,226.41v-112.43c0-21.1,9.99-31.37,28.59-31.37h9.72c19.43,0,29.7,10.27,29.7,31.37v91.05h43.86c21.1,0,31.37,9.44,31.37,28.04v.83c0,19.43-10.27,29.7-31.37,29.7h-77.45c-22.48,0-34.42-12.22-34.42-37.2Z"></path><path data-dc-tpl="11" class="lg3" d="M199.32,42.2c0-17.49,10.83-27.48,28.04-27.48s28.31,9.72,28.31,27.48-10.83,27.21-28.04,27.21-28.31-9.72-28.31-27.21Z"></path><path data-dc-tpl="12" class="lg3" d="M269.55,42.2c0-17.49,10.83-27.48,28.04-27.48s28.31,9.72,28.31,27.48-10.83,27.21-28.04,27.21-28.31-9.72-28.31-27.21Z"></path><path data-dc-tpl="13" class="lg3" d="M597.67,121.76v-15.82c0-16.1,4.16-23.32,25.82-23.32h2.78c24.71,0,26.93,6.66,19.71,26.09l-5.28,14.44c-3.33,9.44-11.94,13.6-19.99,13.6h-9.16c-8.88,0-13.88-5.55-13.88-14.99Z"></path><path data-dc-tpl="14" class="lg1" d="M742.33,263.01c-33.57,0-55.37-21.36-55.37-59.51s21.8-59.73,55.37-59.73,55.15,21.36,55.15,59.73-21.58,59.51-55.15,59.51ZM742.33,249.05c24.42,0,38.37-17.88,38.37-45.56s-13.95-45.78-38.37-45.78-38.37,17.66-38.37,45.78,13.95,45.56,38.37,45.56Z"></path><path data-dc-tpl="15" class="lg1" d="M883.15,145.07v15.7h-3.05c-27.03,0-40.33,19.84-40.33,44.69v54.94h-16.35v-114.01h15.91v25.72h.65c5.89-19.62,22.89-27.03,40.55-27.03h2.62Z"></path><path data-dc-tpl="16" class="lg1" d="M942.45,225.07c-8.07,0-15.91-1.53-22.24-4.58-5.23,3.49-7.19,7.41-7.19,11.34,0,5.45,4.8,10.46,14.82,10.46h34.01c22.67,0,35.75,9.37,35.75,27.9,0,22.67-18.09,34.88-53.85,34.88-38.37,0-51.23-11.12-51.23-29.43,0-10.03,5.89-20.06,20.06-23.11v-.44c-9.37-2.18-15.26-9.16-15.26-17.88,0-6.76,3.71-14.61,13.3-18.97-8.5-6.76-13.52-17.44-13.52-30.74,0-24.63,17-40.55,45.34-40.55,7.19,0,15.04,1.09,19.4,3.05v-.22h38.15v13.95h-21.8c6.32,6.1,10.03,14.17,10.03,24.42,0,26.38-18.97,39.89-45.78,39.89ZM930.46,257.12c-14.61,0-20.93,8.5-20.93,17.22,0,11.55,8.5,16.79,34.01,16.79,27.25,0,37.06-5.67,37.06-19.62,0-9.37-7.19-14.39-18.75-14.39h-31.39ZM942.45,211.34c18.31,0,28.78-9.59,28.78-26.81s-10.46-26.81-28.78-26.81-28.34,9.59-28.34,26.81,10.46,26.81,28.34,26.81Z"></path><path data-dc-tpl="17" class="lg1" d="M26.02,64.96V9.6H4.47V0h54.51v9.6h-21.56v55.35h-11.39Z"></path><path data-dc-tpl="18" class="lg1" d="M77.81,0v22.12c3.29-5.46,9.41-7.91,15.63-7.91,10.26,0,17.51,6.12,17.51,17.89v32.86h-10.83v-27.77c0-8.38-1.41-14.22-9.6-14.22-10.36,0-12.71,8.76-12.71,17.79v24.19h-10.92V0h10.92Z"></path><path data-dc-tpl="19" class="lg1" d="M166.96,49.42c-1.13,11.11-10.26,16.66-23.06,16.66-13.93,0-23.72-8.28-23.72-25.89,0-15.82,9.23-25.98,23.72-25.98,15.53,0,22.69,9.32,22.69,22.31v6.12h-35.11c.19,10.07,4.99,14.97,12.9,14.97,6.31,0,11.67-2.35,12.52-9.51l10.07,1.32ZM131.75,34.55h23.82v-.94c0-6.02-3.58-11.01-11.58-11.01-7.53,0-11.77,4.8-12.24,11.96Z"></path></svg></a><ul data-dc-tpl="20" class="nv-links"><li data-dc-tpl="21"><a data-dc-tpl="22" href="#">TEFL Courses<svg data-dc-tpl="23" viewBox="0 0 24 24" aria-hidden="true" class="nv-chev"><path data-dc-tpl="24" d="M6 9l6 6 6-6"></path></svg></a></li><li data-dc-tpl="25"><a data-dc-tpl="26" href="#">New to TEFL?<svg data-dc-tpl="27" viewBox="0 0 24 24" aria-hidden="true" class="nv-chev"><path data-dc-tpl="28" d="M6 9l6 6 6-6"></path></svg></a></li><li data-dc-tpl="29"><a data-dc-tpl="30" href="#">TEFL Jobs<svg data-dc-tpl="31" viewBox="0 0 24 24" aria-hidden="true" class="nv-chev"><path data-dc-tpl="32" d="M6 9l6 6 6-6"></path></svg></a></li><li data-dc-tpl="33"><a data-dc-tpl="34" href="#">Teach Abroad<svg data-dc-tpl="35" viewBox="0 0 24 24" aria-hidden="true" class="nv-chev"><path data-dc-tpl="36" d="M6 9l6 6 6-6"></path></svg></a></li><li data-dc-tpl="37"><a data-dc-tpl="38" href="#">Teach Online<svg data-dc-tpl="39" viewBox="0 0 24 24" aria-hidden="true" class="nv-chev"><path data-dc-tpl="40" d="M6 9l6 6 6-6"></path></svg></a></li><li data-dc-tpl="41"><a data-dc-tpl="42" href="#">About Us<svg data-dc-tpl="43" viewBox="0 0 24 24" aria-hidden="true" class="nv-chev"><path data-dc-tpl="44" d="M6 9l6 6 6-6"></path></svg></a></li><li data-dc-tpl="45"><a data-dc-tpl="46" href="#">Blog</a></li></ul><div data-dc-tpl="47" class="nv-right"><span data-dc-tpl="48" class="nv-cur"><span data-dc-tpl="49" class="nv-flag"></span>GBP</span><a data-dc-tpl="50" href="#" class="nv-btnic" aria-label="Search"><svg data-dc-tpl="51" viewBox="0 0 24 24" aria-hidden="true" class="nv-ic"><circle data-dc-tpl="52" cx="11" cy="11" r="7"></circle><path data-dc-tpl="53" d="M20 20l-4-4"></path></svg></a><a data-dc-tpl="54" href="#" class="nv-btnic" aria-label="My account"><svg data-dc-tpl="55" viewBox="0 0 24 24" aria-hidden="true" class="nv-ic"><circle data-dc-tpl="56" cx="12" cy="12" r="10"></circle><circle data-dc-tpl="57" cx="12" cy="10" r="3.2"></circle><path data-dc-tpl="58" d="M5.800 18.600c1.500-2.600 3.700-3.800 6.200-3.800s4.700 1.200 6.200 3.800"></path></svg></a></div></div><div data-dc-tpl="59" class="nv-bar nv-m"><a data-dc-tpl="60" href="#" class="nv-btnic" aria-label="Open menu"><svg data-dc-tpl="61" viewBox="0 0 24 24" aria-hidden="true" class="nv-ic"><path data-dc-tpl="62" d="M4 7h16M4 12h16M4 17h16"></path></svg></a><a data-dc-tpl="63" href="#" aria-label="The TEFL Org home"><svg data-dc-tpl="64" class="nv-logo" viewBox="0 0 1000 306" role="img" aria-label="The TEFL Org"><path data-dc-tpl="65" class="lg2" d="M382.95,60.07c-4.16-3.89-6.94-9.72-6.94-18.04,0-16.1,10.55-31.65,32.76-31.65,6.1,0,12.49,1.11,18.32,3.89,5.83,2.5,11.38,6.11,16.1,11.38,3.05-9.16,10.55-15.27,20.26-15.27,5,0,10.27,1.67,14.44,5.28,4.16,3.61,6.94,9.44,6.94,18.04,0,16.93-11.1,31.65-32.76,31.65-6.94,0-13.6-1.67-19.43-4.44-5.83-2.5-10.83-6.38-14.99-10.83-3.33,8.6-10.27,15.27-20.27,15.27-5,0-10.27-1.67-14.43-5.28Z"></path><path data-dc-tpl="66" class="lg1" d="M52.74,142.58h-21.37c-20.54,0-31.37-10.27-31.37-29.7v-.83c0-18.6,10.83-28.04,31.37-28.04h109.65c21.1,0,31.37,9.44,31.37,28.04v.83c0,19.43-10.27,29.7-31.37,29.7h-20.27v91.05c0,20.54-10.83,31.37-30.26,31.37h-9.72c-18.6,0-28.04-10.83-28.04-31.37v-91.05Z"></path><path data-dc-tpl="67" class="lg1" d="M183.49,226.41v-104.65c0-24.98,11.94-37.75,34.42-37.75h91.61c21.66,0,31.37,8.05,31.37,25.82v1.39c0,18.6-9.72,25.54-31.37,25.54h-58.02v11.93h34.15c22.48,0,31.37,6.66,31.37,23.04v.83c0,17.49-9.16,24.71-31.37,24.71h-34.15v14.16h59.13c21.65,0,31.37,6.38,31.37,23.87v1.39c0,18.6-9.72,26.93-31.37,26.93h-92.72c-22.48,0-34.42-12.22-34.42-37.2Z"></path><path data-dc-tpl="68" class="lg1" d="M355.88,121.76c0-24.98,11.94-37.75,34.42-37.75h83.28c21.65,0,31.37,8.05,31.37,25.82v1.39c0,18.6-9.72,26.93-31.37,26.93h-51.08v18.88h32.75c22.49,0,31.37,8.05,31.37,24.43v.83c0,17.49-9.16,26.1-31.37,26.1h-29.98v24.98c0,20.54-10.27,31.37-29.7,31.37h-11.1c-18.6,0-28.59-14.99-28.59-39.98v-102.99Z"></path><path data-dc-tpl="69" class="lg1" d="M518,226.41v-112.43c0-21.1,9.99-31.37,28.59-31.37h9.72c19.43,0,29.7,10.27,29.7,31.37v91.05h43.86c21.1,0,31.37,9.44,31.37,28.04v.83c0,19.43-10.27,29.7-31.37,29.7h-77.45c-22.48,0-34.42-12.22-34.42-37.2Z"></path><path data-dc-tpl="70" class="lg3" d="M199.32,42.2c0-17.49,10.83-27.48,28.04-27.48s28.31,9.72,28.31,27.48-10.83,27.21-28.04,27.21-28.31-9.72-28.31-27.21Z"></path><path data-dc-tpl="71" class="lg3" d="M269.55,42.2c0-17.49,10.83-27.48,28.04-27.48s28.31,9.72,28.31,27.48-10.83,27.21-28.04,27.21-28.31-9.72-28.31-27.21Z"></path><path data-dc-tpl="72" class="lg3" d="M597.67,121.76v-15.82c0-16.1,4.16-23.32,25.82-23.32h2.78c24.71,0,26.93,6.66,19.71,26.09l-5.28,14.44c-3.33,9.44-11.94,13.6-19.99,13.6h-9.16c-8.88,0-13.88-5.55-13.88-14.99Z"></path><path data-dc-tpl="73" class="lg1" d="M742.33,263.01c-33.57,0-55.37-21.36-55.37-59.51s21.8-59.73,55.37-59.73,55.15,21.36,55.15,59.73-21.58,59.51-55.15,59.51ZM742.33,249.05c24.42,0,38.37-17.88,38.37-45.56s-13.95-45.78-38.37-45.78-38.37,17.66-38.37,45.78,13.95,45.56,38.37,45.56Z"></path><path data-dc-tpl="74" class="lg1" d="M883.15,145.07v15.7h-3.05c-27.03,0-40.33,19.84-40.33,44.69v54.94h-16.35v-114.01h15.91v25.72h.65c5.89-19.62,22.89-27.03,40.55-27.03h2.62Z"></path><path data-dc-tpl="75" class="lg1" d="M942.45,225.07c-8.07,0-15.91-1.53-22.24-4.58-5.23,3.49-7.19,7.41-7.19,11.34,0,5.45,4.8,10.46,14.82,10.46h34.01c22.67,0,35.75,9.37,35.75,27.9,0,22.67-18.09,34.88-53.85,34.88-38.37,0-51.23-11.12-51.23-29.43,0-10.03,5.89-20.06,20.06-23.11v-.44c-9.37-2.18-15.26-9.16-15.26-17.88,0-6.76,3.71-14.61,13.3-18.97-8.5-6.76-13.52-17.44-13.52-30.74,0-24.63,17-40.55,45.34-40.55,7.19,0,15.04,1.09,19.4,3.05v-.22h38.15v13.95h-21.8c6.32,6.1,10.03,14.17,10.03,24.42,0,26.38-18.97,39.89-45.78,39.89ZM930.46,257.12c-14.61,0-20.93,8.5-20.93,17.22,0,11.55,8.5,16.79,34.01,16.79,27.25,0,37.06-5.67,37.06-19.62,0-9.37-7.19-14.39-18.75-14.39h-31.39ZM942.45,211.34c18.31,0,28.78-9.59,28.78-26.81s-10.46-26.81-28.78-26.81-28.34,9.59-28.34,26.81,10.46,26.81,28.34,26.81Z"></path><path data-dc-tpl="76" class="lg1" d="M26.02,64.96V9.6H4.47V0h54.51v9.6h-21.56v55.35h-11.39Z"></path><path data-dc-tpl="77" class="lg1" d="M77.81,0v22.12c3.29-5.46,9.41-7.91,15.63-7.91,10.26,0,17.51,6.12,17.51,17.89v32.86h-10.83v-27.77c0-8.38-1.41-14.22-9.6-14.22-10.36,0-12.71,8.76-12.71,17.79v24.19h-10.92V0h10.92Z"></path><path data-dc-tpl="78" class="lg1" d="M166.96,49.42c-1.13,11.11-10.26,16.66-23.06,16.66-13.93,0-23.72-8.28-23.72-25.89,0-15.82,9.23-25.98,23.72-25.98,15.53,0,22.69,9.32,22.69,22.31v6.12h-35.11c.19,10.07,4.99,14.97,12.9,14.97,6.31,0,11.67-2.35,12.52-9.51l10.07,1.32ZM131.75,34.55h23.82v-.94c0-6.02-3.58-11.01-11.58-11.01-7.53,0-11.77,4.8-12.24,11.96Z"></path></svg></a><a data-dc-tpl="79" href="#" class="nv-btnic" aria-label="Search"><svg data-dc-tpl="80" viewBox="0 0 24 24" aria-hidden="true" class="nv-ic"><circle data-dc-tpl="81" cx="11" cy="11" r="7"></circle><path data-dc-tpl="82" d="M20 20l-4-4"></path></svg></a></div></header></div><div class="sc-host" data-sc-name="V2-Hero" data-dc-tpl="2"><header data-dc-tpl="2" class="b vh on-dark"><video data-dc-tpl="3" class="vh-video" src="../assets/da9b5f48.mp4" autoplay="" loop="" playsinline="" preload="auto" aria-hidden="true" style="position: absolute; inset: 0px; width: 100%; height: 100%; object-fit: cover; background: rgb(62, 95, 87);"></video><div data-dc-tpl="4" class="vh-scrim" aria-hidden="true"></div><div data-dc-tpl="5" class="vh-in"><div data-dc-tpl="6" style="display: flex; flex-direction: column; align-items: flex-start; gap: 22px; max-width: 900px;"><h1 data-dc-tpl="7">Where will English take you?</h1><p data-dc-tpl="8" style="max-width: 34em; font: 400 clamp(18px, 1.6vw, 24px) / 1.4 Runda, system-ui, sans-serif;">Not a holiday, a new life. See where your TEFL certificate can take you.</p></div></div></header></div><div class="sc-host" data-sc-name="V2-Regions" data-dc-tpl="3"><section data-dc-tpl="2" id="regions" class="b b-sec" style="background: rgb(255, 255, 255);"><div data-dc-tpl="3" class="b-in" style="display: flex; flex-direction: column; gap: clamp(64px, 6vw, 112px);"><div data-dc-tpl="4" class="gx-top"><div data-dc-tpl="5" class="gx-ph" data-picture-slot="contain"><div data-dc-tpl="6" class="gx-wcover">World guide cover</div></div><div data-dc-tpl="7" class="gx-side"><p data-dc-tpl="8" class="b-eyebrow" style="color: rgb(46, 161, 139); font-weight: 700;">Free guides</p><h2 data-dc-tpl="9" class="b-h1" style="color: rgb(28, 103, 88);">Start with the whole world, or pick a region</h2><p data-dc-tpl="10" class="b-bl">Our Guide to the World brings all four regions together in one free download: requirements, salaries and visas for every country, written by our TEFL experts.</p><a data-dc-tpl="11" href="#" class="b-btn b-btn--outline" style="margin-top: 8px;">Download the world guide <svg data-dc-tpl="12" viewBox="0 0 24 24" aria-hidden="true" class="b-ico"><path data-dc-tpl="13" d="M5 12h14M13 6l6 6-6 6"></path></svg></a></div></div><div data-dc-tpl="14"><div data-dc-tpl="15" class="gx-head"><h2 data-dc-tpl="16" class="b-h2" style="color: rgb(28, 103, 88);">Regional guides</h2></div><div data-dc-tpl="17" class="gx-row b-scroll"><article data-dc-tpl="18" class="gx-card"><img data-dc-tpl="19" class="gx-cover" src="../assets/e69a0c8b.png" alt="Teaching English in Asia guide cover"><div data-dc-tpl="20" class="gx-b"><h3 data-dc-tpl="21">Asia</h3><p data-dc-tpl="22">Temples, night markets and the biggest TEFL job market in the world.</p><a data-dc-tpl="23" href="#" class="b-tlink" aria-label="Download the Asia guide" style="margin-top: auto;">Download →</a></div></article><article data-dc-tpl="24" class="gx-card"><img data-dc-tpl="25" class="gx-cover" src="../assets/485547cb.png" alt="Teaching English in Latin America guide cover"><div data-dc-tpl="26" class="gx-b"><h3 data-dc-tpl="27">Latin America</h3><p data-dc-tpl="28">Salsa, street food and easy-going city life.</p><a data-dc-tpl="29" href="#" class="b-tlink" aria-label="Download the Latin America guide" style="margin-top: auto;">Download →</a></div></article><article data-dc-tpl="30" class="gx-card"><img data-dc-tpl="31" class="gx-cover" src="../assets/abea2305.png" alt="Teaching English in Europe guide cover"><div data-dc-tpl="32" class="gx-b"><h3 data-dc-tpl="33">Europe</h3><p data-dc-tpl="34">Café culture, old towns and weekend trips by train.</p><a data-dc-tpl="35" href="#" class="b-tlink" aria-label="Download the Europe guide" style="margin-top: auto;">Download →</a></div></article><article data-dc-tpl="36" class="gx-card"><img data-dc-tpl="37" class="gx-cover" src="../assets/7bb7a2e9.png" alt="Teaching English in Africa &amp; Middle East guide cover"><div data-dc-tpl="38" class="gx-b"><h3 data-dc-tpl="39">Africa &amp; Middle East</h3><p data-dc-tpl="40">Souks, desert sunsets and some of the highest teaching salaries going.</p><a data-dc-tpl="41" href="#" class="b-tlink" aria-label="Download the Africa &amp; Middle East guide" style="margin-top: auto;">Download →</a></div></article></div></div></div></section></div><div class="sc-host" data-sc-name="V2-Destinations" data-dc-tpl="4"><section data-dc-tpl="2" class="b b-sec" style="background: rgb(233, 245, 247);"><div data-dc-tpl="3" class="b-in"><div data-dc-tpl="4" style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px 48px; margin-bottom: clamp(28px, 3vw, 44px);"><div data-dc-tpl="5" style="display: flex; flex-direction: column; gap: 14px;"><p data-dc-tpl="6" class="b-eyebrow" style="color: rgb(46, 161, 139); font-weight: 700;">Places our teachers love</p><h2 data-dc-tpl="7" class="b-h1" style="color: rgb(28, 103, 88);">Find the life you want to live</h2></div><div data-dc-tpl="8" class="ds-ctrl" style="display: flex; gap: 12px;"><button data-dc-tpl="9" type="button" class="b-arrow b-arrow--white" aria-label="Previous destinations" style="border: 0px; cursor: pointer;"><svg data-dc-tpl="10" viewBox="0 0 24 24" class="b-ico" aria-hidden="true"><path data-dc-tpl="11" d="M19 12H5M11 6l-6 6 6 6"></path></svg></button><button data-dc-tpl="12" type="button" class="b-arrow b-arrow--white" aria-label="Next destinations" style="border: 0px; cursor: pointer;"><svg data-dc-tpl="13" viewBox="0 0 24 24" class="b-ico" aria-hidden="true"><path data-dc-tpl="14" d="M5 12h14M13 6l6 6-6 6"></path></svg></button></div></div><div data-dc-tpl="15" class="ds-track"><article data-dc-tpl="16" class="ds-card"><div data-dc-tpl="17" class="ds-img"><img data-dc-tpl="18" src="../assets/e80e18e2.jpg" alt="Red pagoda among autumn maple trees in Kyoto, Japan" style="position: absolute; inset: 0px; width: 100%; height: 100%; object-fit: cover; display: block;"></div><div data-dc-tpl="19" class="ds-b"><span data-dc-tpl="20" class="ds-tag" style="align-self: flex-start; box-shadow: rgb(247, 99, 134) 0px 0px 0px 2px inset;">Internship</span><h3 data-dc-tpl="21">Japan</h3><p data-dc-tpl="22">Cherry blossoms, bullet trains and lessons that start with a bow.</p><div data-dc-tpl="23" class="ds-foot"><span data-dc-tpl="24" class="ds-pay">£1,268<span data-dc-tpl="25">avg. per month</span></span><a data-dc-tpl="26" href="#" class="b-tlink" aria-label="Learn more about teaching in Japan">Learn more →</a></div></div></article><article data-dc-tpl="27" class="ds-card"><div data-dc-tpl="28" class="ds-img"><img data-dc-tpl="29" src="../assets/cc1b2194.jpg" alt="Busy side street lined with Korean shop signs in Seoul, South Korea" style="position: absolute; inset: 0px; width: 100%; height: 100%; object-fit: cover; display: block;"></div><div data-dc-tpl="30" class="ds-b"><span data-dc-tpl="31" class="ds-tag" aria-hidden="true" style="align-self: flex-start; visibility: hidden;">Internship</span><h3 data-dc-tpl="32">South Korea</h3><p data-dc-tpl="33">Hiking trails, late-night food streets and housing often included.</p><div data-dc-tpl="34" class="ds-foot"><span data-dc-tpl="35" class="ds-pay">£1,634<span data-dc-tpl="36">avg. per month</span></span><a data-dc-tpl="37" href="#" class="b-tlink" aria-label="Learn more about teaching in South Korea">Learn more →</a></div></div></article><article data-dc-tpl="38" class="ds-card"><div data-dc-tpl="39" class="ds-img"><img data-dc-tpl="40" src="../assets/6a45e63e.jpg" alt="Women in áo dài holding paper lanterns on two boats on a river in Vietnam" style="position: absolute; inset: 0px; width: 100%; height: 100%; object-fit: cover; display: block;"></div><div data-dc-tpl="41" class="ds-b"><span data-dc-tpl="42" class="ds-tag" aria-hidden="true" style="align-self: flex-start; visibility: hidden;">Internship</span><h3 data-dc-tpl="43">Vietnam</h3><p data-dc-tpl="44">Motorbike mornings, street-side pho and a low cost of living.</p><div data-dc-tpl="45" class="ds-foot"><span data-dc-tpl="46" class="ds-pay">£1,373<span data-dc-tpl="47">avg. per month</span></span><a data-dc-tpl="48" href="#" class="b-tlink" aria-label="Learn more about teaching in Vietnam">Learn more →</a></div></div></article><article data-dc-tpl="49" class="ds-card"><div data-dc-tpl="50" class="ds-img"><img data-dc-tpl="51" src="../assets/7a9e4103.jpg" alt="Ornate giant guardian statue at the Grand Palace in Bangkok, Thailand" style="position: absolute; inset: 0px; width: 100%; height: 100%; object-fit: cover; object-position: 22% center; display: block;"></div><div data-dc-tpl="52" class="ds-b"><span data-dc-tpl="53" class="ds-tag" style="align-self: flex-start; box-shadow: rgb(247, 99, 134) 0px 0px 0px 2px inset;">Internship</span><h3 data-dc-tpl="54">Thailand</h3><p data-dc-tpl="55">Island weekends, temple festivals and open to non-native speakers.</p><div data-dc-tpl="56" class="ds-foot"><span data-dc-tpl="57" class="ds-pay">£914<span data-dc-tpl="58">avg. per month</span></span><a data-dc-tpl="59" href="#" class="b-tlink" aria-label="Learn more about teaching in Thailand">Learn more →</a></div></div></article><article data-dc-tpl="60" class="ds-card"><div data-dc-tpl="61" class="ds-img" data-picture-slot="">Photo: Spain</div><div data-dc-tpl="62" class="ds-b"><span data-dc-tpl="63" class="ds-tag" aria-hidden="true" style="align-self: flex-start; visibility: hidden;">Internship</span><h3 data-dc-tpl="64">Spain</h3><p data-dc-tpl="65">Long lunches, late-night plazas and a fiesta for every season.</p><div data-dc-tpl="66" class="ds-foot"><span data-dc-tpl="67" class="ds-pay">£[XXX]<span data-dc-tpl="68">avg. per month</span></span><a data-dc-tpl="69" href="#" class="b-tlink" aria-label="Learn more about teaching in Spain">Learn more →</a></div></div></article><article data-dc-tpl="70" class="ds-card"><div data-dc-tpl="71" class="ds-img" data-picture-slot="">Photo: Colombia</div><div data-dc-tpl="72" class="ds-b"><span data-dc-tpl="73" class="ds-tag" aria-hidden="true" style="align-self: flex-start; visibility: hidden;">Internship</span><h3 data-dc-tpl="74">Colombia</h3><p data-dc-tpl="75">Coffee country, salsa nights and colourful colonial towns.</p><div data-dc-tpl="76" class="ds-foot"><span data-dc-tpl="77" class="ds-pay">£[XXX]<span data-dc-tpl="78">avg. per month</span></span><a data-dc-tpl="79" href="#" class="b-tlink" aria-label="Learn more about teaching in Colombia">Learn more →</a></div></div></article><article data-dc-tpl="80" class="ds-card"><div data-dc-tpl="81" class="ds-img" data-picture-slot="">Photo: Morocco</div><div data-dc-tpl="82" class="ds-b"><span data-dc-tpl="83" class="ds-tag" aria-hidden="true" style="align-self: flex-start; visibility: hidden;">Internship</span><h3 data-dc-tpl="84">Morocco</h3><p data-dc-tpl="85">Mint tea in the medina and the Sahara on your doorstep.</p><div data-dc-tpl="86" class="ds-foot"><span data-dc-tpl="87" class="ds-pay">£[XXX]<span data-dc-tpl="88">avg. per month</span></span><a data-dc-tpl="89" href="#" class="b-tlink" aria-label="Learn more about teaching in Morocco">Learn more →</a></div></div></article><article data-dc-tpl="90" class="ds-card"><div data-dc-tpl="91" class="ds-img" data-picture-slot="">Photo: United Arab Emirates</div><div data-dc-tpl="92" class="ds-b"><span data-dc-tpl="93" class="ds-tag" aria-hidden="true" style="align-self: flex-start; visibility: hidden;">Internship</span><h3 data-dc-tpl="94">UAE</h3><p data-dc-tpl="95">Desert skylines, beach evenings and tax-free pay.</p><div data-dc-tpl="96" class="ds-foot"><span data-dc-tpl="97" class="ds-pay">£[XXX]<span data-dc-tpl="98">avg. per month</span></span><a data-dc-tpl="99" href="#" class="b-tlink" aria-label="Learn more about teaching in the UAE">Learn more →</a></div></div></article></div></div></section></div><div class="sc-host" data-sc-name="V2-Culture" data-dc-tpl="5"><section data-dc-tpl="2" class="b b-sec" style="background: rgb(255, 255, 255);"><div data-dc-tpl="3" class="b-in cu"><div data-dc-tpl="4" class="cu-mosaic"><div data-dc-tpl="5" class="cu-ph" style="grid-row: 1 / 3; position: relative; overflow: hidden; padding: 0px;"><img data-dc-tpl="6" src="../assets/86f1e989.jpg" alt="TEFL teacher in a hanbok by a palace pond in Seoul" style="position: absolute; inset: 0px; width: 100%; height: 100%; object-fit: cover; display: block;"></div><div data-dc-tpl="7" class="cu-ph" style="position: relative; overflow: hidden; padding: 0px;"><img data-dc-tpl="8" src="../assets/c4e93e4f.jpg" alt="Bowl of noodle salad with bean sprouts and herbs on a wooden table" style="position: absolute; inset: 0px; width: 100%; height: 100%; object-fit: cover; display: block; object-position: 0% 23.0728%; object-view-box: inset(2.3996% 19.1502% 8.0006% 0%);"></div><div data-dc-tpl="9" class="cu-ph" style="position: relative; overflow: hidden; padding: 0px;"><img data-dc-tpl="10" src="../assets/89229820.jpg" alt="Masked dancer in a colourful robe at a festival in Bhutan" style="position: absolute; inset: 0px; width: 100%; height: 100%; object-fit: cover; object-position: 45.0227% 37.1385%; display: block; object-view-box: inset(21.914% 9.7854% 37.0922% 8.0136%);"></div></div><div data-dc-tpl="11" style="display: flex; flex-direction: column; align-items: flex-start; gap: 18px;"><p data-dc-tpl="12" class="b-eyebrow" style="color: rgb(46, 161, 139); font-weight: 700;">Life beyond the classroom</p><h2 data-dc-tpl="13" class="b-h1" style="color: rgb(28, 103, 88);">The best lessons happen outside school</h2><p data-dc-tpl="14" class="b-bl">You'll teach a few hours a day. The rest is yours to live like a local.</p><ul data-dc-tpl="15" class="cu-pts"><li data-dc-tpl="16"><span data-dc-tpl="17" class="tefl-shape tefl-shape--dot" aria-hidden="true" style="--shape-color: #FBC14A; --shape-w: 44px; flex: 0 0 auto;"></span><div data-dc-tpl="18"><h3 data-dc-tpl="19">Learn the language by living it</h3><p data-dc-tpl="20" class="b-p">Order dinner, haggle at markets and make friends in a new language.</p></div></li><li data-dc-tpl="21"><span data-dc-tpl="22" class="tefl-shape tefl-shape--wave" aria-hidden="true" style="--shape-color: #2EA18B; --shape-w: 52px; flex: 0 0 auto;"></span><div data-dc-tpl="23"><h3 data-dc-tpl="24">Join in, don't just look on</h3><p data-dc-tpl="25" class="b-p">Festivals, family dinners and local traditions your students will invite you to.</p></div></li><li data-dc-tpl="26"><span data-dc-tpl="27" class="tefl-shape tefl-shape--cup" aria-hidden="true" style="--shape-color: #F76386; --shape-w: 52px; flex: 0 0 auto;"></span><div data-dc-tpl="28"><h3 data-dc-tpl="29">Explore on your days off</h3><p data-dc-tpl="30" class="b-p">School holidays and weekends are for beaches, mountains and the next city over.</p></div></li></ul></div></div></section></div><div class="sc-host" data-sc-name="V2-Salaries" data-dc-tpl="6"><section data-dc-tpl="2" id="salaries" class="b on-dark" style="background: rgb(28, 103, 88); color: rgb(255, 255, 255); padding: clamp(56px, 6vw, 96px) 0px;"><div data-dc-tpl="3" class="b-in" style="padding: 0px clamp(24px, 8vw, 236px); box-sizing: content-box;"><div data-dc-tpl="4" class="sl-head"><p data-dc-tpl="5" class="b-eyebrow" style="color: rgb(254, 227, 119); font-weight: 700;">Regions at a glance</p><h2 data-dc-tpl="6" class="b-h1">How life and pay compare around the world</h2><p data-dc-tpl="7" class="b-bl">See typical salaries, the top-paying countries and what you could get up to outside the classroom in each region.</p></div><div data-dc-tpl="8" class="sl-tabs" role="tablist" aria-label="Region"><button data-dc-tpl="10" type="button" role="tab" class="on" aria-selected="true"><span class="sc-interp">Asia</span></button><button data-dc-tpl="10" type="button" role="tab" class="" aria-selected="false"><span class="sc-interp">Europe</span></button><button data-dc-tpl="10" type="button" role="tab" class="" aria-selected="false"><span class="sc-interp">The Americas</span></button><button data-dc-tpl="10" type="button" role="tab" class="" aria-selected="false"><span class="sc-interp">Africa</span></button><button data-dc-tpl="10" type="button" role="tab" class="" aria-selected="false"><span class="sc-interp">Middle East</span></button></div></div><div data-dc-tpl="11" class="sl-view"><div data-dc-tpl="12" class="sl-track"><article data-dc-tpl="13" class="sl-card" style="order: 2;"><div data-dc-tpl="14" class="sl-pic" style="position: relative; overflow: hidden;"><img data-dc-tpl="15" src="../assets/e53237af.jpg" alt="Three Cambodian dancers in gold costumes and crowns performing a traditional dance" style="position: absolute; inset: 0px; width: 100%; height: 100%; object-fit: cover; object-position: 45% center; display: block;"></div><div data-dc-tpl="16" class="sl-info"><h3 data-dc-tpl="17">Asia</h3><div data-dc-tpl="18" class="sl-range"><b data-dc-tpl="19">£96–£2,786</b><span data-dc-tpl="20">Typical monthly salary</span></div><ul data-dc-tpl="21" class="sl-top"><li data-dc-tpl="22"><span data-dc-tpl="23">Hong Kong</span><b data-dc-tpl="24">£2,786</b></li><li data-dc-tpl="25"><span data-dc-tpl="26">Singapore</span><b data-dc-tpl="27">£2,720</b></li><li data-dc-tpl="28"><span data-dc-tpl="29">China</span><b data-dc-tpl="30">£2,339</b></li></ul><ul data-dc-tpl="31" class="sl-hl"><li data-dc-tpl="32"><span data-dc-tpl="33" class="sl-ic" aria-hidden="true"><svg data-dc-tpl="34" viewBox="0 0 24 24"><path data-dc-tpl="35" d="M4 11h16a8 8 0 0 1-16 0zM8 7c0-1 1-2 1-3M12 7c0-1 1-2 1-3M16 7c0-1 1-2 1-3"></path></svg></span><div data-dc-tpl="36"><b data-dc-tpl="37">Night markets</b><p data-dc-tpl="38">Eat your way through street-food stalls after class.</p></div></li><li data-dc-tpl="39"><span data-dc-tpl="40" class="sl-ic" aria-hidden="true"><svg data-dc-tpl="41" viewBox="0 0 24 24"><path data-dc-tpl="42" d="M12 3l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"></path></svg></span><div data-dc-tpl="43"><b data-dc-tpl="44">Temple festivals</b><p data-dc-tpl="45">Join lantern parades and new-year celebrations with your students.</p></div></li><li data-dc-tpl="46"><span data-dc-tpl="47" class="sl-ic" aria-hidden="true"><svg data-dc-tpl="48" viewBox="0 0 24 24"><path data-dc-tpl="49" d="M3 17c2 0 2-2 4.5-2S10 17 12 17s2.5-2 4.5-2S19 17 21 17M12 3v2M5.6 5.6l1.4 1.4M18.4 5.6L17 7M8 12a4 4 0 0 1 8 0"></path></svg></span><div data-dc-tpl="50"><b data-dc-tpl="51">Island weekends</b><p data-dc-tpl="52">Hop to beaches and islands on cheap local flights.</p></div></li></ul><a data-dc-tpl="53" href="#" class="b-btn" style="margin-top: auto;">Get the free Salary Guide <svg data-dc-tpl="54" viewBox="0 0 24 24" aria-hidden="true" class="b-ico"><path data-dc-tpl="55" d="M5 12h14M13 6l6 6-6 6"></path></svg></a></div></article><article data-dc-tpl="56" class="sl-card side" style="order: 3;"><div data-dc-tpl="57" class="sl-pic" data-picture-slot="">Photo: Europe</div><div data-dc-tpl="58" class="sl-info"><h3 data-dc-tpl="59">Europe</h3><div data-dc-tpl="60" class="sl-range"><b data-dc-tpl="61">[£X–£X]</b><span data-dc-tpl="62">Typical monthly salary</span></div><ul data-dc-tpl="63" class="sl-top"><li data-dc-tpl="64"><span data-dc-tpl="65">[Country]</span><b data-dc-tpl="66">[£X]</b></li><li data-dc-tpl="67"><span data-dc-tpl="68">[Country]</span><b data-dc-tpl="69">[£X]</b></li><li data-dc-tpl="70"><span data-dc-tpl="71">[Country]</span><b data-dc-tpl="72">[£X]</b></li></ul><ul data-dc-tpl="73" class="sl-hl"><li data-dc-tpl="74"><span data-dc-tpl="75" class="sl-ic" aria-hidden="true"><svg data-dc-tpl="76" viewBox="0 0 24 24"><path data-dc-tpl="77" d="M4 8h12v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5zM16 10h2a2 2 0 0 1 0 4h-2M7 3v2M11 3v2"></path></svg></span><div data-dc-tpl="78"><b data-dc-tpl="79">Café culture</b><p data-dc-tpl="80">Plan lessons over coffee in a neighbourhood café.</p></div></li><li data-dc-tpl="81"><span data-dc-tpl="82" class="sl-ic" aria-hidden="true"><svg data-dc-tpl="83" viewBox="0 0 24 24"><path data-dc-tpl="84" d="M4 21V9l4-3 4 3 4-3 4 3v12zM10 21v-5h4v5"></path></svg></span><div data-dc-tpl="85"><b data-dc-tpl="86">Historic old towns</b><p data-dc-tpl="87">Live among cobbled streets, castles and centuries of history.</p></div></li><li data-dc-tpl="88"><span data-dc-tpl="89" class="sl-ic" aria-hidden="true"><svg data-dc-tpl="90" viewBox="0 0 24 24"><path data-dc-tpl="91" d="M6 4h12v11a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3zM6 10h12M9 21l2-3M15 21l-2-3"></path></svg></span><div data-dc-tpl="92"><b data-dc-tpl="93">Weekend city breaks</b><p data-dc-tpl="94">Cross a border by train for a new country most weekends.</p></div></li></ul><a data-dc-tpl="95" href="#" class="b-btn" style="margin-top: auto;">Get the free Salary Guide <svg data-dc-tpl="96" viewBox="0 0 24 24" aria-hidden="true" class="b-ico"><path data-dc-tpl="97" d="M5 12h14M13 6l6 6-6 6"></path></svg></a></div></article><article data-dc-tpl="98" class="sl-card side" style="order: 4;"><div data-dc-tpl="99" class="sl-pic" data-picture-slot="">Photo: The Americas</div><div data-dc-tpl="100" class="sl-info"><h3 data-dc-tpl="101">The Americas</h3><div data-dc-tpl="102" class="sl-range"><b data-dc-tpl="103">[£X–£X]</b><span data-dc-tpl="104">Typical monthly salary</span></div><ul data-dc-tpl="105" class="sl-top"><li data-dc-tpl="106"><span data-dc-tpl="107">[Country]</span><b data-dc-tpl="108">[£X]</b></li><li data-dc-tpl="109"><span data-dc-tpl="110">[Country]</span><b data-dc-tpl="111">[£X]</b></li><li data-dc-tpl="112"><span data-dc-tpl="113">[Country]</span><b data-dc-tpl="114">[£X]</b></li></ul><ul data-dc-tpl="115" class="sl-hl"><li data-dc-tpl="116"><span data-dc-tpl="117" class="sl-ic" aria-hidden="true"><svg data-dc-tpl="118" viewBox="0 0 24 24"><path data-dc-tpl="119" d="M9 18V5l11-2v13M9 18a3 3 0 1 1-3-3 3 3 0 0 1 3 3zM20 16a3 3 0 1 1-3-3 3 3 0 0 1 3 3z"></path></svg></span><div data-dc-tpl="120"><b data-dc-tpl="121">Salsa nights</b><p data-dc-tpl="122">Learn to dance where the music was born.</p></div></li><li data-dc-tpl="123"><span data-dc-tpl="124" class="sl-ic" aria-hidden="true"><svg data-dc-tpl="125" viewBox="0 0 24 24"><path data-dc-tpl="126" d="M4 11h16a8 8 0 0 1-16 0zM8 7c0-1 1-2 1-3M12 7c0-1 1-2 1-3M16 7c0-1 1-2 1-3"></path></svg></span><div data-dc-tpl="127"><b data-dc-tpl="128">Street food</b><p data-dc-tpl="129">Tacos, arepas and empanadas on every corner.</p></div></li><li data-dc-tpl="130"><span data-dc-tpl="131" class="sl-ic" aria-hidden="true"><svg data-dc-tpl="132" viewBox="0 0 24 24"><path data-dc-tpl="133" d="M3 20l6-10 4 6 3-4 5 8z"></path></svg></span><div data-dc-tpl="134"><b data-dc-tpl="135">Mountains and coast</b><p data-dc-tpl="136">Swap the city for the Andes or the Caribbean on days off.</p></div></li></ul><a data-dc-tpl="137" href="#" class="b-btn" style="margin-top: auto;">Get the free Salary Guide <svg data-dc-tpl="138" viewBox="0 0 24 24" aria-hidden="true" class="b-ico"><path data-dc-tpl="139" d="M5 12h14M13 6l6 6-6 6"></path></svg></a></div></article><article data-dc-tpl="140" class="sl-card side" style="order: 0;"><div data-dc-tpl="141" class="sl-pic" data-picture-slot="">Photo: Africa</div><div data-dc-tpl="142" class="sl-info"><h3 data-dc-tpl="143">Africa</h3><div data-dc-tpl="144" class="sl-range"><b data-dc-tpl="145">[£X–£X]</b><span data-dc-tpl="146">Typical monthly salary</span></div><ul data-dc-tpl="147" class="sl-top"><li data-dc-tpl="148"><span data-dc-tpl="149">[Country]</span><b data-dc-tpl="150">[£X]</b></li><li data-dc-tpl="151"><span data-dc-tpl="152">[Country]</span><b data-dc-tpl="153">[£X]</b></li><li data-dc-tpl="154"><span data-dc-tpl="155">[Country]</span><b data-dc-tpl="156">[£X]</b></li></ul><ul data-dc-tpl="157" class="sl-hl"><li data-dc-tpl="158"><span data-dc-tpl="159" class="sl-ic" aria-hidden="true"><svg data-dc-tpl="160" viewBox="0 0 24 24"><path data-dc-tpl="161" d="M5 8h14l-1 13H6zM9 8a3 3 0 0 1 6 0"></path></svg></span><div data-dc-tpl="162"><b data-dc-tpl="163">Souks and medinas</b><p data-dc-tpl="164">Bargain for spices and crafts in winding old markets.</p></div></li><li data-dc-tpl="165"><span data-dc-tpl="166" class="sl-ic" aria-hidden="true"><svg data-dc-tpl="167" viewBox="0 0 24 24"><path data-dc-tpl="168" d="M12 4L3 20h18zM12 4v16"></path></svg></span><div data-dc-tpl="169"><b data-dc-tpl="170">Desert trips</b><p data-dc-tpl="171">Sleep under the stars at a Sahara camp.</p></div></li><li data-dc-tpl="172"><span data-dc-tpl="173" class="sl-ic" aria-hidden="true"><svg data-dc-tpl="174" viewBox="0 0 24 24"><path data-dc-tpl="175" d="M4 8h12v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5zM16 10h2a2 2 0 0 1 0 4h-2M7 3v2M11 3v2"></path></svg></span><div data-dc-tpl="176"><b data-dc-tpl="177">Mint tea culture</b><p data-dc-tpl="178">Get to know people over glasses of sweet mint tea.</p></div></li></ul><a data-dc-tpl="179" href="#" class="b-btn" style="margin-top: auto;">Get the free Salary Guide <svg data-dc-tpl="180" viewBox="0 0 24 24" aria-hidden="true" class="b-ico"><path data-dc-tpl="181" d="M5 12h14M13 6l6 6-6 6"></path></svg></a></div></article><article data-dc-tpl="182" class="sl-card side" style="order: 1;"><div data-dc-tpl="183" class="sl-pic" data-picture-slot="">Photo: Middle East</div><div data-dc-tpl="184" class="sl-info"><h3 data-dc-tpl="185">Middle East</h3><div data-dc-tpl="186" class="sl-range"><b data-dc-tpl="187">[£X–£X]</b><span data-dc-tpl="188">Typical monthly salary</span></div><ul data-dc-tpl="189" class="sl-top"><li data-dc-tpl="190"><span data-dc-tpl="191">[Country]</span><b data-dc-tpl="192">[£X]</b></li><li data-dc-tpl="193"><span data-dc-tpl="194">[Country]</span><b data-dc-tpl="195">[£X]</b></li><li data-dc-tpl="196"><span data-dc-tpl="197">[Country]</span><b data-dc-tpl="198">[£X]</b></li></ul><ul data-dc-tpl="199" class="sl-hl"><li data-dc-tpl="200"><span data-dc-tpl="201" class="sl-ic" aria-hidden="true"><svg data-dc-tpl="202" viewBox="0 0 24 24"><path data-dc-tpl="203" d="M12 4L3 20h18zM12 4v16"></path></svg></span><div data-dc-tpl="204"><b data-dc-tpl="205">Desert camping</b><p data-dc-tpl="206">Spend cool winter nights camping among the dunes.</p></div></li><li data-dc-tpl="207"><span data-dc-tpl="208" class="sl-ic" aria-hidden="true"><svg data-dc-tpl="209" viewBox="0 0 24 24"><path data-dc-tpl="210" d="M4 21V9l4-3 4 3 4-3 4 3v12zM10 21v-5h4v5"></path></svg></span><div data-dc-tpl="211"><b data-dc-tpl="212">Souks and skylines</b><p data-dc-tpl="213">Old trading markets sit beside gleaming new towers.</p></div></li><li data-dc-tpl="214"><span data-dc-tpl="215" class="sl-ic" aria-hidden="true"><svg data-dc-tpl="216" viewBox="0 0 24 24"><path data-dc-tpl="217" d="M3 17c2 0 2-2 4.5-2S10 17 12 17s2.5-2 4.5-2S19 17 21 17M12 3v2M5.6 5.6l1.4 1.4M18.4 5.6L17 7M8 12a4 4 0 0 1 8 0"></path></svg></span><div data-dc-tpl="218"><b data-dc-tpl="219">Beach evenings</b><p data-dc-tpl="220">Warm seas and sunset walks after the school day.</p></div></li></ul><a data-dc-tpl="221" href="#" class="b-btn" style="margin-top: auto;">Get the free Salary Guide <svg data-dc-tpl="222" viewBox="0 0 24 24" aria-hidden="true" class="b-ico"><path data-dc-tpl="223" d="M5 12h14M13 6l6 6-6 6"></path></svg></a></div></article></div></div><div data-dc-tpl="224" class="sl-nav"><button data-dc-tpl="225" type="button" class="b-arrow b-arrow--white" aria-label="Previous region"><svg data-dc-tpl="226" viewBox="0 0 24 24" class="b-ico" aria-hidden="true"><path data-dc-tpl="227" d="M19 12H5M11 6l-6 6 6 6"></path></svg></button><button data-dc-tpl="228" type="button" class="b-arrow b-arrow--white" aria-label="Next region"><svg data-dc-tpl="229" viewBox="0 0 24 24" class="b-ico" aria-hidden="true"><path data-dc-tpl="230" d="M5 12h14M13 6l6 6-6 6"></path></svg></button></div></section></div><div class="sc-host" data-sc-name="V2-Videos" data-dc-tpl="7"><section data-dc-tpl="2" class="b b-sec" style="background: rgb(244, 250, 249);"><div data-dc-tpl="3" class="b-in b-row" style="align-items: flex-start; gap: 40px 56px;"><div data-dc-tpl="4" class="b-col" style="flex: 1 1 320px; max-width: 440px; display: flex; flex-direction: column; align-items: flex-start; gap: 20px;"><p data-dc-tpl="5" class="b-eyebrow" style="color: rgb(46, 161, 139); font-weight: 700;">Teacher stories</p><h2 data-dc-tpl="6" class="b-h1" style="color: rgb(28, 103, 88);">Hear from teachers abroad</h2><p data-dc-tpl="7" class="b-bl">Our graduates are teaching around the world. Watch them share how their TEFL Org certificate got them there.</p><a data-dc-tpl="8" href="#" class="b-btn" style="margin-top: 8px;">Read more stories</a></div><div data-dc-tpl="9" class="b-scroll" style="flex: 3 1 560px; min-width: 0px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: 24px;"><figure data-dc-tpl="10" style="margin: 0px; display: flex; flex-direction: column; gap: 14px;"><div data-dc-tpl="11" class="b-ph" style="position: relative; aspect-ratio: 3 / 4.2; background: rgb(232, 234, 235); color: rgb(122, 132, 140);">VIDEO
+<span data-dc-tpl="12" aria-hidden="true" style="position: absolute; left: 50%; top: 50%; translate: -50% -50%; display: grid; place-items: center; width: 72px; height: 72px; border-radius: 50%; background: rgb(251, 193, 74); color: rgb(28, 103, 88);"><svg data-dc-tpl="13" viewBox="0 0 24 24" class="b-ico" style="fill: currentcolor; stroke: none;"><path data-dc-tpl="14" d="M8 5l12 7-12 7z"></path></svg></span></div><figcaption data-dc-tpl="15"><strong data-dc-tpl="16">[Name]</strong><span data-dc-tpl="17">Teaching in [country]</span></figcaption></figure><figure data-dc-tpl="18" style="margin: 0px; display: flex; flex-direction: column; gap: 14px;"><div data-dc-tpl="19" class="b-ph" style="position: relative; aspect-ratio: 3 / 4.2; background: rgb(232, 234, 235); color: rgb(122, 132, 140);">VIDEO
+<span data-dc-tpl="20" aria-hidden="true" style="position: absolute; left: 50%; top: 50%; translate: -50% -50%; display: grid; place-items: center; width: 72px; height: 72px; border-radius: 50%; background: rgb(251, 193, 74); color: rgb(28, 103, 88);"><svg data-dc-tpl="21" viewBox="0 0 24 24" class="b-ico" style="fill: currentcolor; stroke: none;"><path data-dc-tpl="22" d="M8 5l12 7-12 7z"></path></svg></span></div><figcaption data-dc-tpl="23"><strong data-dc-tpl="24">[Name]</strong><span data-dc-tpl="25">Teaching in [country]</span></figcaption></figure><figure data-dc-tpl="26" style="margin: 0px; display: flex; flex-direction: column; gap: 14px;"><div data-dc-tpl="27" class="b-ph" style="position: relative; aspect-ratio: 3 / 4.2; background: rgb(232, 234, 235); color: rgb(122, 132, 140);">VIDEO
+<span data-dc-tpl="28" aria-hidden="true" style="position: absolute; left: 50%; top: 50%; translate: -50% -50%; display: grid; place-items: center; width: 72px; height: 72px; border-radius: 50%; background: rgb(251, 193, 74); color: rgb(28, 103, 88);"><svg data-dc-tpl="29" viewBox="0 0 24 24" class="b-ico" style="fill: currentcolor; stroke: none;"><path data-dc-tpl="30" d="M8 5l12 7-12 7z"></path></svg></span></div><figcaption data-dc-tpl="31"><strong data-dc-tpl="32">[Name]</strong><span data-dc-tpl="33">Teaching in [country]</span></figcaption></figure></div></div></section></div><div class="sc-host" data-sc-name="TEA-FaqCta" data-dc-tpl="8"><section data-dc-tpl="2" class="b" style="position: relative; overflow: hidden; background: rgb(254, 227, 119); color: rgb(28, 103, 88); padding: clamp(56px, 6vw, 96px) clamp(24px, 8vw, 236px);"><div data-dc-tpl="3" class="b-in b-row cta-row" style="gap: 40px 64px;"><div data-dc-tpl="4" class="b-col cta-text" style="display: flex; flex-direction: column; align-items: flex-start; gap: 20px;"><h2 data-dc-tpl="5" class="b-h1">Ready to unlock the world?</h2><p data-dc-tpl="6" class="b-bl" style="color: rgb(0, 0, 0);">Get qualified with the world's most accredited TEFL provider and start planning your move.</p><a data-dc-tpl="7" href="#" class="b-btn b-btn--green b-btn--lg">Find my TEFL course</a></div><div data-dc-tpl="8" class="b-col cta-img" style="position: relative;"><div data-dc-tpl="9" class="b-ph" data-picture-slot="" style="aspect-ratio: 4 / 3; background: rgb(232, 234, 235); color: rgb(122, 132, 140);">PHOTO</div><span data-dc-tpl="10" class="tefl-shape tefl-shape--dot sh" aria-hidden="true" style="--shape-color: #F76386; --shape-w: clamp(36px,4.5vw,70px); top: -18px; right: -10px;"></span><span data-dc-tpl="11" class="tefl-shape tefl-shape--cup sh" aria-hidden="true" style="--shape-color: #2B9CB6; --shape-w: clamp(56px,7vw,110px); bottom: -22px; left: -22px;"></span></div></div></section></div><div class="sc-host" data-sc-name="Footer" data-dc-tpl="9"><footer data-dc-tpl="2" class="ft"><div data-dc-tpl="3" class="ft-wrap"><div data-dc-tpl="4" class="ft-in"><div data-dc-tpl="5" class="ft-top"><div data-dc-tpl="6" class="ft-c1"><svg data-dc-tpl="7" class="ft-logo" viewBox="0 0 1000 306" role="img" aria-label="The TEFL Org"><path data-dc-tpl="8" class="lg2" d="M382.95,60.07c-4.16-3.89-6.94-9.72-6.94-18.04,0-16.1,10.55-31.65,32.76-31.65,6.1,0,12.49,1.11,18.32,3.89,5.83,2.5,11.38,6.11,16.1,11.38,3.05-9.16,10.55-15.27,20.26-15.27,5,0,10.27,1.67,14.44,5.28,4.16,3.61,6.94,9.44,6.94,18.04,0,16.93-11.1,31.65-32.76,31.65-6.94,0-13.6-1.67-19.43-4.44-5.83-2.5-10.83-6.38-14.99-10.83-3.33,8.6-10.27,15.27-20.27,15.27-5,0-10.27-1.67-14.43-5.28Z"></path><path data-dc-tpl="9" class="lg1" d="M52.74,142.58h-21.37c-20.54,0-31.37-10.27-31.37-29.7v-.83c0-18.6,10.83-28.04,31.37-28.04h109.65c21.1,0,31.37,9.44,31.37,28.04v.83c0,19.43-10.27,29.7-31.37,29.7h-20.27v91.05c0,20.54-10.83,31.37-30.26,31.37h-9.72c-18.6,0-28.04-10.83-28.04-31.37v-91.05Z"></path><path data-dc-tpl="10" class="lg1" d="M183.49,226.41v-104.65c0-24.98,11.94-37.75,34.42-37.75h91.61c21.66,0,31.37,8.05,31.37,25.82v1.39c0,18.6-9.72,25.54-31.37,25.54h-58.02v11.93h34.15c22.48,0,31.37,6.66,31.37,23.04v.83c0,17.49-9.16,24.71-31.37,24.71h-34.15v14.16h59.13c21.65,0,31.37,6.38,31.37,23.87v1.39c0,18.6-9.72,26.93-31.37,26.93h-92.72c-22.48,0-34.42-12.22-34.42-37.2Z"></path><path data-dc-tpl="11" class="lg1" d="M355.88,121.76c0-24.98,11.94-37.75,34.42-37.75h83.28c21.65,0,31.37,8.05,31.37,25.82v1.39c0,18.6-9.72,26.93-31.37,26.93h-51.08v18.88h32.75c22.49,0,31.37,8.05,31.37,24.43v.83c0,17.49-9.16,26.1-31.37,26.1h-29.98v24.98c0,20.54-10.27,31.37-29.7,31.37h-11.1c-18.6,0-28.59-14.99-28.59-39.98v-102.99Z"></path><path data-dc-tpl="12" class="lg1" d="M518,226.41v-112.43c0-21.1,9.99-31.37,28.59-31.37h9.72c19.43,0,29.7,10.27,29.7,31.37v91.05h43.86c21.1,0,31.37,9.44,31.37,28.04v.83c0,19.43-10.27,29.7-31.37,29.7h-77.45c-22.48,0-34.42-12.22-34.42-37.2Z"></path><path data-dc-tpl="13" class="lg3" d="M199.32,42.2c0-17.49,10.83-27.48,28.04-27.48s28.31,9.72,28.31,27.48-10.83,27.21-28.04,27.21-28.31-9.72-28.31-27.21Z"></path><path data-dc-tpl="14" class="lg3" d="M269.55,42.2c0-17.49,10.83-27.48,28.04-27.48s28.31,9.72,28.31,27.48-10.83,27.21-28.04,27.21-28.31-9.72-28.31-27.21Z"></path><path data-dc-tpl="15" class="lg3" d="M597.67,121.76v-15.82c0-16.1,4.16-23.32,25.82-23.32h2.78c24.71,0,26.93,6.66,19.71,26.09l-5.28,14.44c-3.33,9.44-11.94,13.6-19.99,13.6h-9.16c-8.88,0-13.88-5.55-13.88-14.99Z"></path><path data-dc-tpl="16" class="lg1" d="M742.33,263.01c-33.57,0-55.37-21.36-55.37-59.51s21.8-59.73,55.37-59.73,55.15,21.36,55.15,59.73-21.58,59.51-55.15,59.51ZM742.33,249.05c24.42,0,38.37-17.88,38.37-45.56s-13.95-45.78-38.37-45.78-38.37,17.66-38.37,45.78,13.95,45.56,38.37,45.56Z"></path><path data-dc-tpl="17" class="lg1" d="M883.15,145.07v15.7h-3.05c-27.03,0-40.33,19.84-40.33,44.69v54.94h-16.35v-114.01h15.91v25.72h.65c5.89-19.62,22.89-27.03,40.55-27.03h2.62Z"></path><path data-dc-tpl="18" class="lg1" d="M942.45,225.07c-8.07,0-15.91-1.53-22.24-4.58-5.23,3.49-7.19,7.41-7.19,11.34,0,5.45,4.8,10.46,14.82,10.46h34.01c22.67,0,35.75,9.37,35.75,27.9,0,22.67-18.09,34.88-53.85,34.88-38.37,0-51.23-11.12-51.23-29.43,0-10.03,5.89-20.06,20.06-23.11v-.44c-9.37-2.18-15.26-9.16-15.26-17.88,0-6.76,3.71-14.61,13.3-18.97-8.5-6.76-13.52-17.44-13.52-30.74,0-24.63,17-40.55,45.34-40.55,7.19,0,15.04,1.09,19.4,3.05v-.22h38.15v13.95h-21.8c6.32,6.1,10.03,14.17,10.03,24.42,0,26.38-18.97,39.89-45.78,39.89ZM930.46,257.12c-14.61,0-20.93,8.5-20.93,17.22,0,11.55,8.5,16.79,34.01,16.79,27.25,0,37.06-5.67,37.06-19.62,0-9.37-7.19-14.39-18.75-14.39h-31.39ZM942.45,211.34c18.31,0,28.78-9.59,28.78-26.81s-10.46-26.81-28.78-26.81-28.34,9.59-28.34,26.81,10.46,26.81,28.34,26.81Z"></path><path data-dc-tpl="19" class="lg1" d="M26.02,64.96V9.6H4.47V0h54.51v9.6h-21.56v55.35h-11.39Z"></path><path data-dc-tpl="20" class="lg1" d="M77.81,0v22.12c3.29-5.46,9.41-7.91,15.63-7.91,10.26,0,17.51,6.12,17.51,17.89v32.86h-10.83v-27.77c0-8.38-1.41-14.22-9.6-14.22-10.36,0-12.71,8.76-12.71,17.79v24.19h-10.92V0h10.92Z"></path><path data-dc-tpl="21" class="lg1" d="M166.96,49.42c-1.13,11.11-10.26,16.66-23.06,16.66-13.93,0-23.72-8.28-23.72-25.89,0-15.82,9.23-25.98,23.72-25.98,15.53,0,22.69,9.32,22.69,22.31v6.12h-35.11c.19,10.07,4.99,14.97,12.9,14.97,6.31,0,11.67-2.35,12.52-9.51l10.07,1.32ZM131.75,34.55h23.82v-.94c0-6.02-3.58-11.01-11.58-11.01-7.53,0-11.77,4.8-12.24,11.96Z"></path></svg><p data-dc-tpl="22" class="ft-tag">The world's most accredited TEFL provider</p><div data-dc-tpl="23" class="ft-stars" aria-label="5 out of 5 stars">★★★★★</div><p data-dc-tpl="24" style="margin-top: 16px; font: 400 var(--fl)/1.25 'Runda',system-ui,sans-serif;">Based on 10,167 reviews</p><p data-dc-tpl="25" style="margin-top: 8px; font: 700 var(--fl)/1.25 'Runda',system-ui,sans-serif;">REVIEWS.io</p></div><div data-dc-tpl="26" class="ft-col ft-ac"><input data-dc-tpl="27" type="checkbox" class="ft-chk" id="ft-a1"><label data-dc-tpl="28" for="ft-a1" class="ft-h ft-sum">TEFL Courses<span data-dc-tpl="29" class="ft-chev" aria-hidden="true"></span></label><ul data-dc-tpl="30" class="ft-l ft-body"><li data-dc-tpl="31"><a data-dc-tpl="32" href="#">120-hour course</a></li><li data-dc-tpl="33"><a data-dc-tpl="34" href="#">Level 5 TEFL course</a></li><li data-dc-tpl="35"><a data-dc-tpl="36" href="#">Advanced courses</a></li><li data-dc-tpl="37"><a data-dc-tpl="38" href="#">TEFL course quiz</a></li></ul></div><div data-dc-tpl="39" class="ft-col ft-ac"><input data-dc-tpl="40" type="checkbox" class="ft-chk" id="ft-a2"><label data-dc-tpl="41" for="ft-a2" class="ft-h ft-sum">Resources<span data-dc-tpl="42" class="ft-chev" aria-hidden="true"></span></label><ul data-dc-tpl="43" class="ft-l ft-body"><li data-dc-tpl="44"><a data-dc-tpl="45" href="#">Teach English Abroad</a></li><li data-dc-tpl="46"><a data-dc-tpl="47" href="#">Teach English Online</a></li><li data-dc-tpl="48"><a data-dc-tpl="49" href="#">EFL Teacher</a></li><li data-dc-tpl="50"><a data-dc-tpl="51" href="#">Jobs Centre</a></li><li data-dc-tpl="52"><a data-dc-tpl="53" href="#">Blog</a></li><li data-dc-tpl="54"><a data-dc-tpl="55" href="#">FAQs</a></li></ul></div><div data-dc-tpl="56" class="ft-col ft-ac"><input data-dc-tpl="57" type="checkbox" class="ft-chk" id="ft-a3"><label data-dc-tpl="58" for="ft-a3" class="ft-h ft-sum">Company<span data-dc-tpl="59" class="ft-chev" aria-hidden="true"></span></label><ul data-dc-tpl="60" class="ft-l ft-body"><li data-dc-tpl="61"><a data-dc-tpl="62" href="#">About</a></li><li data-dc-tpl="63"><a data-dc-tpl="64" href="#">Accreditation</a></li><li data-dc-tpl="65"><a data-dc-tpl="66" href="#">Contact</a></li><li data-dc-tpl="67"><a data-dc-tpl="68" href="#">Careers</a></li></ul></div><div data-dc-tpl="69" class="ft-col ft-contact"><h3 data-dc-tpl="70" class="ft-h">Contact us</h3><p data-dc-tpl="71" class="ft-ph">+44 330 808 9138</p><p data-dc-tpl="72" class="ft-ph">+353 1 270 7964</p><p data-dc-tpl="73" class="ft-ph" style="margin-bottom: 0px;"><a data-dc-tpl="74" href="#">info@tefl.org</a></p><h3 data-dc-tpl="75" class="ft-h" style="margin-top: clamp(32px, 3.9vw, 56px); margin-bottom: clamp(10px, 1.1vw, 16px);">Follow us</h3><div data-dc-tpl="76" class="ft-soc"><a data-dc-tpl="77" href="#" aria-label="Instagram"><svg data-dc-tpl="78" viewBox="0 0 24 24" class="ft-ic" aria-hidden="true" style="fill: none; stroke: currentcolor; stroke-width: 2;"><rect data-dc-tpl="79" x="3" y="3" width="18" height="18" rx="5"></rect><circle data-dc-tpl="80" cx="12" cy="12" r="4"></circle><circle data-dc-tpl="81" cx="17.3" cy="6.7" r="1" fill="currentColor"></circle></svg></a><a data-dc-tpl="82" href="#" aria-label="TikTok"><svg data-dc-tpl="83" viewBox="0 0 24 24" class="ft-ic" aria-hidden="true" style="fill: none; stroke: currentcolor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round;"><path data-dc-tpl="84" d="M14 3v11.5a3.5 3.5 0 11-3.5-3.5M14 3c.4 2.6 2 4.2 5 4.5"></path></svg></a><a data-dc-tpl="85" href="#" aria-label="LinkedIn"><svg data-dc-tpl="86" viewBox="0 0 24 24" class="ft-ic" aria-hidden="true" style="fill: none; stroke: currentcolor; stroke-width: 2; stroke-linecap: round;"><rect data-dc-tpl="87" x="3" y="3" width="18" height="18" rx="3"></rect><path data-dc-tpl="88" d="M8 10.5V17M8 7.5v.1M12 17v-6.5M12 13c0-2 1.2-2.6 2.5-2.6S17 11.3 17 13v4"></path></svg></a><a data-dc-tpl="89" href="#" aria-label="YouTube"><svg data-dc-tpl="90" viewBox="0 0 24 24" class="ft-ic" aria-hidden="true" style="fill: none; stroke: currentcolor; stroke-width: 2; stroke-linejoin: round;"><rect data-dc-tpl="91" x="2.5" y="5.5" width="19" height="13" rx="4"></rect><path data-dc-tpl="92" d="M10 9.5l5 2.5-5 2.5z" fill="currentColor"></path></svg></a><a data-dc-tpl="93" href="#" aria-label="Facebook"><svg data-dc-tpl="94" viewBox="0 0 24 24" class="ft-ic" aria-hidden="true" style="fill: none; stroke: currentcolor; stroke-width: 2; stroke-linecap: round;"><circle data-dc-tpl="95" cx="12" cy="12" r="9.5"></circle><path data-dc-tpl="96" d="M13.5 21v-8h2.5M10.5 13H16M13.5 13V10c0-1.5.8-2.2 2.2-2.2H16"></path></svg></a></div></div></div><div data-dc-tpl="97" class="ft-acc"><span data-dc-tpl="98" style="font: 700 var(--fh)/1.25 'Omnes',system-ui,sans-serif; letter-spacing: 0.02em; text-transform: uppercase;">Accredited by:</span><span data-dc-tpl="99" class="ft-l1">Training Qualifications UK</span><span data-dc-tpl="100" class="ft-l1">AQC</span><span data-dc-tpl="101" class="ft-l1">DEAC</span><span data-dc-tpl="102" class="ft-l1">BAC</span><span data-dc-tpl="103" class="ft-l1">CPD Member</span></div><div data-dc-tpl="104" class="ft-legal"><span data-dc-tpl="105">© 2026 The TEFL Org. All rights reserved.</span><span data-dc-tpl="106" style="display: flex; flex-wrap: wrap; gap: 16px 40px;"><a data-dc-tpl="107" href="#">Terms &amp; Conditions</a><a data-dc-tpl="108" href="#">Privacy &amp; Cookie policy</a><a data-dc-tpl="109" href="#">Contact Us</a></span></div></div></div></footer></div></main></div></div></div>
+
+
+
+
+</body>
+</html>
