@@ -1,0 +1,5 @@
+/* Clone-only helpers: interactions the Nuxt runtime used to handle */
+ul.accordion .question { cursor: pointer; }
+ul.accordion .answer { display: none; }
+ul.accordion .question.active + .answer { display: block; }
+.ssr-carousel-track { transition: transform .35s ease; }
