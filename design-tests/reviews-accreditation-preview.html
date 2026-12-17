@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TEFL Org pages: desktop and mobile preview</title>
+<style>
+body{margin:0;font:15px/1.4 system-ui,sans-serif;background:#F4FAF9;color:#1C6758}
+header{display:flex;gap:16px;align-items:center;padding:16px 24px;background:#fff;border-bottom:1px solid #D5ECE7}
+header strong{margin-right:auto}
+button{font:inherit;padding:8px 16px;border-radius:999px;border:2px solid #1C6758;background:#fff;color:#1C6758;cursor:pointer}
+button[aria-pressed="true"]{background:#1C6758;color:#fff}
+main{display:flex;gap:32px;padding:24px;align-items:flex-start;justify-content:center;width:max-content;margin:0 auto}
+figure{margin:0}
+figcaption{margin-bottom:8px;font-weight:700}
+.desk{width:1440px;height:900px;transform:scale(.6);transform-origin:0 0}
+.desk-wrap{width:864px;height:540px;overflow:hidden;border-radius:12px;box-shadow:0 4px 20px rgba(57,86,116,.15);background:#fff}
+.mob{width:393px;height:852px;border:0;border-radius:24px;box-shadow:0 4px 20px rgba(57,86,116,.15);background:#fff}
+iframe{border:0}
+</style>
+</head>
+<body>
+<header><strong>Preview</strong>
+<button type="button" data-page="reviews" aria-pressed="true">Reviews page</button>
+<button type="button" data-page="accreditation" aria-pressed="false">Accreditation page</button></header>
+<main>
+<figure><figcaption>Desktop, 1440px (shown at 60%)</figcaption><div class="desk-wrap"><iframe class="desk" id="desk" title="Desktop preview" src="reviews-accreditation/reviews/index.html"></iframe></div></figure>
+<figure><figcaption>Mobile, 393px</figcaption><iframe class="mob" id="mob" title="Mobile preview" src="reviews-accreditation/reviews/index.html"></iframe></figure>
+</main>
+<script>
+function previewUrl(page) {
+  var src = 'reviews-accreditation/' + page + '/index.html';
+  if (location.hostname === 'htmlpreview.github.io') {
+    src = 'https://htmlpreview.github.io/?' + new URL(src, document.baseURI).href;
+  }
+  return src;
+}
+document.querySelectorAll('button[data-page]').forEach(function (b) {
+  b.addEventListener('click', function () {
+    document.querySelectorAll('button[data-page]').forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
+    var src = previewUrl(b.dataset.page);
+    document.getElementById('desk').src = src;
+    document.getElementById('mob').src = src;
+  });
+});
+function fitPreview() {
+  var main = document.querySelector('main');
+  main.style.zoom = '1';
+  var scale = Math.min(1, (window.innerWidth - 16) / main.offsetWidth);
+  main.style.zoom = scale;
+}
+window.addEventListener('resize', fitPreview);
+fitPreview();
+</script>
+</body>
+</html>
