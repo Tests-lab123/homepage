@@ -1,0 +1,75 @@
+/* Reviews page blocks (prefix r-). Builds on blocks.css and the Basics board. */
+@font-face{font-family:"Runda";font-weight:700;src:url("ds/tefl/fonts/Runda-Bold.woff2") format("woff2")}
+.b button.b-btn,.b button.b-arrow,.b button.r-more{border:0;cursor:pointer;font-family:'Omnes',system-ui,sans-serif}
+.b button.b-btn--outline-navy{background:transparent}
+.b button.b-btn--outline-navy:hover{background:#E9F5F7}
+.b button.b-btn--navy:hover{background:#2C4560}
+.b button.b-arrow--white:hover{background:#F4FAF9}
+.b button:focus-visible{outline:3px solid #8FA8C0;outline-offset:0}
+.b button.b-arrow:disabled{background:#F4FAF9!important;color:#A9B1B7!important;box-shadow:none!important;cursor:default}
+
+/* grey photo placeholder (current library rule) */
+.r-ph{display:grid;place-items:center;background:#E8EAEB;color:#7A848C;font:400 16px/1.3 'Runda',system-ui,sans-serif;text-align:center}
+
+/* section head with controls on the right */
+.r-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:24px 40px;margin-bottom:clamp(28px,3vw,48px)}
+.r-head-txt{display:flex;flex-direction:column;gap:12px;max-width:760px}
+.r-ctrl{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.r-chips{display:flex;gap:12px;flex-wrap:wrap}
+
+/* slider: track moves on desktop, scrolls sideways on mobile */
+.r-view{overflow:hidden;margin:-8px -8px 0;padding:8px}
+.r-track{display:flex;gap:26px;align-items:flex-start;transition:transform .35s ease}
+.r-track>*{flex:0 0 calc((100% - 52px)/3);min-width:0}
+.r-foot{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:28px}
+.r-count{font:400 16px/1.3 'Runda',system-ui,sans-serif;color:#50565B}
+
+/* grad story card */
+.r-gcard{display:flex;flex-direction:column;border-radius:36px;overflow:hidden;background:#D5ECE7}
+.r-gbody{display:flex;flex-direction:column;align-items:flex-start;gap:10px;padding:28px 32px 32px}
+.r-name{font:700 clamp(20px,1.6vw,24px)/1.15 'Omnes',system-ui,sans-serif;color:#1C6758}
+.r-course{font:400 16px/1.3 'Runda',system-ui,sans-serif;color:#50565B}
+.r-loc{display:inline-flex;align-items:center;gap:8px;min-height:32px;padding:4px 14px 4px 10px;border-radius:999px;background:#fff;font:400 15px/1.25 'Runda',system-ui,sans-serif;color:#000}
+.r-loc svg{width:18px;height:18px;flex:none;fill:none;stroke:#2EA18B;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.r-quote{position:relative;margin-top:6px;font:400 clamp(16px,1.2vw,18px)/1.45 'Runda',system-ui,sans-serif;color:#000;white-space:pre-line}
+.r-clamp{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:5;overflow:hidden}
+.r-clamp6{-webkit-line-clamp:6}
+.r-qmark{height:40px;color:#FBC14A;font:700 84px/1 'Omnes',system-ui,sans-serif}
+.b button.r-more{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0;background:none;color:#1C6758;font:700 16px/1 'Omnes',system-ui,sans-serif;text-decoration:underline;text-underline-offset:3px}
+.b button.r-more:hover{color:#165346;text-decoration-thickness:2px}
+.b button.r-more:focus-visible{outline:3px solid #8FD3C5}
+
+/* rating stars, partial fill via --p */
+.r-stars{display:inline-block;width:130px;height:24px;flex:none;background:linear-gradient(90deg,#FBC14A var(--p,100%),#E6DDC6 var(--p,100%));-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 24'%3E%3Cpath d='M12 2.5l2.9 6.2 6.8.8-5 4.7 1.3 6.7L12 17.5 6 20.9l1.3-6.7-5-4.7 6.8-.8z'/%3E%3C/svg%3E") left/26px 24px repeat-x;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 24'%3E%3Cpath d='M12 2.5l2.9 6.2 6.8.8-5 4.7 1.3 6.7L12 17.5 6 20.9l1.3-6.7-5-4.7 6.8-.8z'/%3E%3C/svg%3E") left/26px 24px repeat-x}
+.r-stars--sm{width:100px;height:18px;-webkit-mask-size:20px 18px;mask-size:20px 18px}
+
+/* platform score tiles */
+.r-tiles{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1px;overflow:hidden;background:#E6DDC6}
+.r-tile{display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px;padding:32px 20px;background:#FEF8EC}
+.r-plat{font:700 18px/1.2 'Omnes',system-ui,sans-serif;color:#395674}
+.r-score{display:flex;align-items:baseline;gap:6px;font:900 clamp(44px,3.6vw,60px)/1 'Omnes',system-ui,sans-serif;color:#1C6758}
+.r-score small{font:400 18px/1 'Runda',system-ui,sans-serif;color:#50565B}
+
+/* review card (feed + course reviews) */
+.r-rcard{display:flex;flex-direction:column;align-items:flex-start;gap:14px;padding:clamp(24px,2.2vw,32px);border-radius:28px;background:#fff}
+.r-rcard--cream{background:#FEF8EC}
+.r-meta{display:flex;flex-direction:column;gap:2px;margin-top:auto;padding-top:8px}
+.r-meta strong{font:700 18px/1.25 'Runda',system-ui,sans-serif;color:#000}
+.r-meta span{font:400 15px/1.3 'Runda',system-ui,sans-serif;color:#50565B}
+
+@media (max-width:1100px){.r-tiles{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:700px){
+.r-view{overflow:visible;margin:0;padding:0}
+.r-track{transform:none!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;margin-inline:calc(-1 * clamp(24px,8vw,236px));padding:4px clamp(24px,8vw,236px) 16px;scroll-padding-inline:clamp(24px,8vw,236px)}
+.r-track>*{flex:0 0 min(80%,300px);scroll-snap-align:start}
+.r-arrows,.r-count{display:none!important}
+.r-foot{justify-content:flex-start;margin-top:12px}
+.r-gcard{border-radius:20px}
+.r-gbody{padding:20px 20px 24px}
+.r-tiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;border-radius:20px}
+.r-tiles>:last-child{grid-column:1/-1}
+.r-tile{padding:20px}
+.r-rcard{border-radius:20px}
+.r-chips{flex-wrap:nowrap;gap:8px}
+.r-chips .b-btn{padding:0 16px;font-size:16px}
+}
